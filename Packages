@@ -85,13 +85,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/jellylockrevived.png
 SileoDepiction: https://tudor11pm.github.io/depictions/jellylockrevived.json
 Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 444
-Filename: debs/com.tudor.jellylockrevived_1.0.0_iphoneos-arm.deb
-Size: 41144
-MD5sum: cfb0c9a44881e34fcdf934ff8509864e
-SHA1: 572b4e869262b45022e65ff27ad8350b60b6571f
-SHA256: 78b1eeea48a5e4f3020471a19f66c931ca9f321e6b5b4cedd1461cad4aaca513
+Version: 1.0.1
+Installed-Size: 476
+Filename: debs/com.tudor.jellylockrevived_1.0.1_iphoneos-arm.deb
+Size: 45130
+MD5sum: 78717dab19b7e9d9cf211aeff6afb600
+SHA1: 4d6870d5763fab05197fd48c777da74498694625
+SHA256: cde10aec6dc7586dce2d10e78baca170baad6d3ddf6de8d395a6ba68cbea55f3
 
 Package: com.tudor.jellylockrevived
 Name: JellyLock Revived
@@ -105,13 +105,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/jellylockrevived.png
 SileoDepiction: https://tudor11pm.github.io/depictions/jellylockrevived.json
 Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 444
-Filename: debs/com.tudor.jellylockrevived_1.0.0_iphoneos-arm64.deb
-Size: 41244
-MD5sum: 48ae9ee082d32a179c0eeb0da628f379
-SHA1: 23f2a1cd187c68668aebd075ce1e0526fa4f2983
-SHA256: 4cca3b18cc6ccfbc0b3b4a063f66de0a972c7bc463f7bbc9fee0b47cf183ad8d
+Version: 1.0.1
+Installed-Size: 476
+Filename: debs/com.tudor.jellylockrevived_1.0.1_iphoneos-arm64.deb
+Size: 45338
+MD5sum: 4ffc2bd4613adc529b0a27828338cebb
+SHA1: 726f995a04243ce3487e07fec8fcb8c8372d25e3
+SHA256: 5348ab9ead92706fa5cf7b6e469306b803ad04a26077835fde400d298d4a0c17
 
 Package: com.tudor.jellylockrevived
 Name: JellyLock Revived
@@ -125,10 +125,10 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/jellylockrevived.png
 SileoDepiction: https://tudor11pm.github.io/depictions/jellylockrevived.json
 Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 444
-Filename: debs/com.tudor.jellylockrevived_1.0.0_iphoneos-arm64e.deb
-Size: 41168
-MD5sum: 8ebbe1feb028b6e4bbd6c4d5190982e2
-SHA1: ff6d546205ff9fc6d99cbc0b35e8f9c25bc3b9ec
-SHA256: f348ee12bc4f79ed8b657c2c0e6fc91718a8f13ca929ee88620ecf2b156668a8
+Version: 1.0.1
+Installed-Size: 476
+Filename: debs/com.tudor.jellylockrevived_1.0.1_iphoneos-arm64e.deb
+Size: 45270
+MD5sum: c1ff58d22a6fa14f35c92136c1c31af5
+SHA1: eea229c4cbb26c3d840439dcf94cdf953e4e1fe8
+SHA256: 407a42cc8932a8d58e5e90c8925d0ae2befb11f304449006163cba66b576a26a
