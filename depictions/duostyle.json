@@ -13,35 +13,14 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/duostyle-1.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/duostyle-1.jpg?2",
               "accessibilityText": "Duo Style 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/duostyle-2.jpg",
-              "accessibilityText": "Duo Style 2"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/duostyle-3.jpg",
-              "accessibilityText": "Duo Style 3"
             }
           ]
         },
         {
-          "class": "DepictionSpacerView",
-          "spacing": 16
-        },
-        {
-          "class": "DepictionImageView",
-          "URL": "https://tudor11pm.github.io/depictions/images/duostyle.png",
-          "width": 640,
-          "height": 208,
-          "cornerRadius": 14,
-          "alignment": 1,
-          "xPadding": 32
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "The iPhone Duo status bar on any iPhone: battery, Wi-Fi and signal in one ring.\n\n- Battery as a ring, with a bolt while charging\n- Wi-Fi in the middle, or 5G and LTE without Wi-Fi\n- Mobile signal as four dots\n- On the Home Screen, in apps and on the Lock Screen\n- Green while charging, yellow in Low Power Mode, red below 20%\n- Size and position settings with a live preview\n- No respring needed for changes"
+          "markdown": "The iPhone Duo status bar on any iPhone: battery, Wi-Fi and signal in one ring.\n\nThe ring turns green while charging, yellow in Low Power Mode and red under 20%. Size and position have a live preview."
         },
         {
           "class": "DepictionSeparatorView"
@@ -111,7 +90,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.2.1**\n\n- Sits in the middle of the space next to the notch\n\n**1.2.0**\n\n- Also on the Lock Screen, with a switch for it\n\n**1.1.0**\n\n- New name. Your settings come along\n- The battery percentage is gone, the ring is closed\n\n**1.0.1**\n\n- Larger, with a size setting\n\n**1.0.0**\n\n- First release"
+          "markdown": "**1.2.1**\n\n- Sits in the middle of the space next to the notch\n\n**1.2.0**\n\n- Also on the Lock Screen\n\n**1.1.0**\n\n- New name. The percentage is gone, the ring is closed\n\n**1.0.0**\n\n- First release"
         }
       ]
     }

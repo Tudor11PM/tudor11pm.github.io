@@ -8,23 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionScreenshotsView",
-          "itemCornerRadius": 15,
-          "itemSize": "{160, 346}",
-          "screenshots": [
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/perapp-1.jpg",
-              "accessibilityText": "Per App settings 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/perapp-2.jpg",
-              "accessibilityText": "Per App settings 2"
-            }
-          ]
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "Every app gets its own settings while it is open. When you leave it, everything goes back.\n\n- Brightness and volume\n- Rotation locked or free\n- Light or dark appearance\n- Low Power Mode on or off\n- Never dim, for reading and recipes\n- Night Shift off, for photos\n- Learns: change the brightness or the volume in such an app and it remembers\n\nThis is a test version and works without a key. Later it will cost $2.49, once.\n\nThe pictures are drawings."
+          "markdown": "Every app gets its own settings while it is open. When you leave it, everything goes back.\n\nBrightness, volume, rotation, dark mode, Low Power Mode, Night Shift and never dim. Change something in such an app and it remembers.\n\nThis is a test version and works without a key. Later it will cost $2.49, once.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

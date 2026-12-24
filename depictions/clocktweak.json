@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Adds seconds to the clock in the status bar.\n\n- In every app and on the Home Screen\n- Follows your 12-hour or 24-hour setting\n- Nothing to set up"
+          "markdown": "Adds seconds to the clock in the status bar.\n\nEverywhere, and it follows your 12-hour or 24-hour setting. Nothing to set up."
         },
         {
           "class": "DepictionSeparatorView"

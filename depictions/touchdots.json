@@ -8,23 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionScreenshotsView",
-          "itemCornerRadius": 15,
-          "itemSize": "{160, 346}",
-          "screenshots": [
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/touchdots-1.jpg",
-              "accessibilityText": "Touch Dots 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/touchdots-2.jpg",
-              "accessibilityText": "Touch Dots 2"
-            }
-          ]
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "Shows your fingers in screen recordings.\n\n- A dot under every finger, in every app\n- Only while you record, or always\n- Glass, solid or ring, in any color and size\n- Ripple when you let go, and a trail if you like\n\nThe pictures are drawings."
+          "markdown": "Shows your fingers in screen recordings.\n\nA dot under every finger, only while you record or always. Glass, solid or ring, in any color and size.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

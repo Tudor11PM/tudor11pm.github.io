@@ -8,23 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionScreenshotsView",
-          "itemCornerRadius": 15,
-          "itemSize": "{160, 346}",
-          "screenshots": [
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/netspeed-1.jpg",
-              "accessibilityText": "Net Speed 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/netspeed-2.jpg",
-              "accessibilityText": "Net Speed 2"
-            }
-          ]
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "Download and upload speed in the status bar.\n\n- Under the clock on iPhones with a notch, beside it on the others\n- Both, or only one of them, in bytes or bits\n- Hides when nothing happens\n- Own colors for both directions\n- Counts what you used today and in the last 30 days, mobile data and Wi-Fi\n\nThe pictures are drawings."
+          "markdown": "Download and upload speed in the status bar.\n\nBoth or one of them, in bytes or bits. It hides when nothing happens. It also counts what you used today and in the last 30 days.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

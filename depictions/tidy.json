@@ -8,23 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionScreenshotsView",
-          "itemCornerRadius": 15,
-          "itemSize": "{160, 346}",
-          "screenshots": [
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/tidy-1.jpg",
-              "accessibilityText": "Tidy 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/tidy-2.jpg",
-              "accessibilityText": "Tidy 2"
-            }
-          ]
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "17 switches for the things you never look at. No respring needed.\n\n- Home Screen: dock background, app names, red badges, page dots, search button, folder backgrounds\n- Lock Screen: flashlight and camera, Swipe Up to Open, lock symbol, page dots, Control Center line, No Older Notifications\n- Everywhere: home bar, back button in the status bar, notification background, Control Center tiles\n\nThe pictures are drawings."
+          "markdown": "17 switches for the things you never look at. No respring needed.\n\nDock background, app names, red badges, page dots, flashlight and camera on the Lock Screen, the home bar and more.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

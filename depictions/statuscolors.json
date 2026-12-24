@@ -8,23 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionScreenshotsView",
-          "itemCornerRadius": 15,
-          "itemSize": "{160, 346}",
-          "screenshots": [
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/statuscolors-1.jpg",
-              "accessibilityText": "Status Colors 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/statuscolors-2.jpg",
-              "accessibilityText": "Status Colors 2"
-            }
-          ]
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "Color for clock, signal, Wi-Fi and battery in the status bar.\n\n- Gradient from left to right, standing still or moving\n- Rainbow\n- The color of your battery level: green, yellow, red\n- Or one color for each icon\n- 14 color sets and your own colors\n- Leaves the black icons of bright apps alone, so that you can read them\n\nThe pictures are drawings."
+          "markdown": "Color for clock, signal, Wi-Fi and battery in the status bar.\n\nA gradient, a rainbow, the color of the battery level, or one color for each icon. Black icons of bright apps stay readable.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

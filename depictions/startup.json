@@ -8,23 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionScreenshotsView",
-          "itemCornerRadius": 15,
-          "itemSize": "{160, 346}",
-          "screenshots": [
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/startup-1.jpg",
-              "accessibilityText": "Startup 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/startup-2.jpg",
-              "accessibilityText": "Startup 2"
-            }
-          ]
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "Your own hello after every jailbreak.\n\n- Writes your text by hand, in color\n- Eight kinds of writing, 14 color sets and your own colors\n- Four chimes, made only for this: Dawn, Bells, Deep and Retro\n- Once after a jailbreak, or after every respring\n- Tap the screen to skip it\n\nThe pictures are drawings."
+          "markdown": "Your own hello after every jailbreak.\n\nYour text, written by hand, with a chime. Once after a jailbreak or after every respring. Tap the screen to skip it.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

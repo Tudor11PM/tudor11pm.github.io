@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Tap an empty spot to get things done.\n\n- Double tap, triple tap or tap with two fingers\n- Separate settings for Home Screen and Lock Screen\n- Lock, Flashlight, Screenshot, Control Center, Notification Center, App Switcher, Reachability, music, Dark Mode, Low Power Mode, Rotation Lock, Wi-Fi, Bluetooth, Airplane Mode and Respring\n- Or open any app\n- Icons, widgets and notifications work as before"
+          "markdown": "Tap an empty spot to get things done.\n\nDouble tap, triple tap or two fingers, with separate settings for Home Screen and Lock Screen. Each one can lock, take a screenshot, open Control Center or any app, and more. Icons and widgets work as before."
         },
         {
           "class": "DepictionSeparatorView"

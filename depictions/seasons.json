@@ -13,26 +13,18 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/seasons-1.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/seasons-1.jpg?2",
               "accessibilityText": "Seasons 1"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/seasons-2.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/seasons-2.jpg?2",
               "accessibilityText": "Seasons 2"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/seasons-3.jpg",
-              "accessibilityText": "Seasons 3"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/seasons-4.jpg",
-              "accessibilityText": "Seasons 4"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Snow that settles on your icons, and something for every other time of the year.\n\n- Snow piles up on icons and dock. Shake the iPhone and it falls off\n- Christmas with string lights that twinkle\n- Petals in spring, fireflies in summer, leaves in autumn\n- Extra days: New Year, Valentine's Day and Halloween. Or rain, whenever you like\n- Follows the calendar by itself, or stays with what you choose\n- In front of and behind the icons, on the Lock Screen and the Home Screen\n- Only moves while you can see it, rests in Low Power Mode\n\nSnow, petals, leaves and lights are drawn with the code of the tweak."
+          "markdown": "Snow that settles on your icons, and something for every other time of the year.\n\nChristmas lights, petals, fireflies and leaves, by the calendar or by your choice. It rests in Low Power Mode.\n\nSnow, petals, leaves and lights are drawn with the code of the tweak."
         },
         {
           "class": "DepictionSeparatorView"

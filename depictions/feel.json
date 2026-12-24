@@ -8,19 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionScreenshotsView",
-          "itemCornerRadius": 15,
-          "itemSize": "{160, 346}",
-          "screenshots": [
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/feel-1.jpg",
-              "accessibilityText": "Feel 1"
-            }
-          ]
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "Vibrations and sounds for what you touch.\n\n- Unlock and lock, passcode keys, apps, folders, pages, Control Center and volume buttons\n- Six kinds of vibration for each of them, or none\n- Five sounds: Click, Pop, Wood, Drop and Glass\n- Strength and loudness\n\nThe pictures are drawings."
+          "markdown": "Vibrations and sounds for what you touch.\n\nUnlock, passcode keys, apps, folders, pages and Control Center. Six kinds of vibration and five sounds, with strength and loudness.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

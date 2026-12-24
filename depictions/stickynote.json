@@ -13,18 +13,14 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/stickynote-1.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/stickynote-1.jpg?2",
               "accessibilityText": "Sticky Note 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/stickynote-2.jpg",
-              "accessibilityText": "Sticky Note 2"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A paper note on your Lock Screen.\n\n- Tick lines off with a tap\n- Every Day: the list starts over each morning, for habits and pills\n- Hold the note to move it anywhere\n- Seven papers, six kinds of writing, size and tilt\n- Fades out while a notification or the music player needs its place\n\nThe pictures are drawings."
+          "markdown": "A paper note on your Lock Screen.\n\nTick lines off with a tap. In Every Day mode the list starts over each morning. Hold the note to move it.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

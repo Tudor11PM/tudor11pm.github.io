@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A jelly ring on your Lock Screen. Hold it, drag to an app, let go. Or tap the ring, then tap an app.\n\n- Up to six slots: any app, Unlock or Flashlight\n- Ring that stretches and wobbles as you drag\n- Colour, size, position, wobble and dim settings\n- Moves out of the way of notifications\n- Changes apply without a respring\n\nInspired by the original JellyLock by Max Katzmann. All code is new."
+          "markdown": "A jelly ring on your Lock Screen. Hold it, drag to an app, let go. Or tap the ring, then tap an app.\n\nUp to six slots: any app, Unlock or Flashlight. Color, size, position and wobble are yours to set. Inspired by the original JellyLock by Max Katzmann. All code is new."
         },
         {
           "class": "DepictionSeparatorView"

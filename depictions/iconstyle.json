@@ -13,30 +13,18 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-1.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-1.jpg?2",
               "accessibilityText": "Icon Style look 1"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-2.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-2.jpg?2",
               "accessibilityText": "Icon Style look 2"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-3.jpg",
-              "accessibilityText": "Icon Style look 3"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-4.jpg",
-              "accessibilityText": "Icon Style look 4"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-5.jpg",
-              "accessibilityText": "Icon Style look 5"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Dark, tinted, clear and neon icons for every app.\n\n- Six looks: Dark, Tinted, Clear, Smoke, Neon and Mono\n- Works on every app by itself, no theme needed\n- Any tint color\n- Neon in the color of each icon or in one color\n- Folders, dock and App Library too\n- Clock with light hands\n- Keep the original icon of the apps you choose\n- Hide app names\n- Changes show right away\n\nThe pictures are drawn with the code of the tweak, with made up apps."
+          "markdown": "Dark, tinted, clear and neon icons for every app, without a theme.\n\nSix looks and any tint color. Folders, dock and App Library follow. You can keep the original icon of some apps and hide the names."
         },
         {
           "class": "DepictionSeparatorView"

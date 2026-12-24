@@ -13,26 +13,14 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/chargeup-1.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/chargeup-1.jpg?2",
               "accessibilityText": "Charge Up style 1"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/chargeup-2.jpg",
-              "accessibilityText": "Charge Up style 2"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/chargeup-3.jpg",
-              "accessibilityText": "Charge Up style 3"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/chargeup-4.jpg",
-              "accessibilityText": "Charge Up style 4"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A full screen animation when you plug in.\n\n- Four styles: Ring, Liquid, Lightning and Vortex\n- Shows the percentage and how many watts the charger offers\n- Green, red when the battery is low, or any color you like\n- On the Lock Screen, the Home Screen and in apps\n- Time and background settings\n- Touch the screen to skip it\n- Live preview and a button to try it\n\nThe pictures are drawn with the code of the tweak."
+          "markdown": "A full screen animation when you plug in.\n\nFour styles. It shows the percentage and the watts of the charger. Touch the screen to skip it."
         },
         {
           "class": "DepictionSeparatorView"

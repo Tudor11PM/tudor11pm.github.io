@@ -13,30 +13,18 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/edgeglow-1.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/edgeglow-1.jpg?2",
               "accessibilityText": "Edge Glow 1"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/edgeglow-2.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/edgeglow-2.jpg?2",
               "accessibilityText": "Edge Glow 2"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/edgeglow-3.jpg",
-              "accessibilityText": "Edge Glow 3"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/edgeglow-4.jpg",
-              "accessibilityText": "Edge Glow 4"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/edgeglow-5.jpg",
-              "accessibilityText": "Edge Glow 5"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "The edges of the screen light up when something happens.\n\n- For notifications, incoming calls and plugging in\n- In the color of the app, in all colors of the rainbow, in one of 14 color sets or in your own colors\n- Five styles: Flow, Pulse, Comets, Waves and Sparkles\n- On the Lock Screen, the Home Screen and in apps\n- Follows the round corners and the notch\n- Width, brightness and time settings\n- Choose the apps that may glow, respects Focus\n- Live preview and a button to try it\n\nThe pictures are drawn with the code of the tweak."
+          "markdown": "The edges of the screen light up when something happens.\n\nFor notifications, calls and plugging in. Five styles, any color, and it follows the corners and the notch. You choose which apps may glow."
         },
         {
           "class": "DepictionSeparatorView"

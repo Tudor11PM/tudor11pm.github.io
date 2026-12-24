@@ -13,26 +13,18 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-1.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-1.jpg?2",
               "accessibilityText": "Living Notch 1"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-2.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-2.jpg?2",
               "accessibilityText": "Living Notch 2"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-3.jpg",
-              "accessibilityText": "Living Notch 3"
-            },
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-4.jpg",
-              "accessibilityText": "Living Notch 4"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A Dynamic Island for iPhones that have none. It grows out of the notch.\n\n- Music with cover, title, progress and buttons\n- A small cover beside the notch while something plays. Touch it to open the player\n- Charging and low battery\n- Silent switch, instead of the pill of iOS\n- Headphones with their name and battery\n- An edge in the color of the album cover\n- On iPhones with a Home button it drops down as a pill\n- Hides on the Lock Screen and when you turn the iPhone\n\nThis is a test version and works without a key. Later it will cost $2.99, once.\n\nThe pictures are drawings."
+          "markdown": "A Dynamic Island for iPhones that have none. It grows out of the notch.\n\nMusic with cover and buttons, charging, the silent switch and headphones. On iPhones with a Home button it drops down as a pill.\n\nThis is a test version and works without a key. Later it will cost $2.99, once.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"

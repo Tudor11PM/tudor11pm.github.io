@@ -8,19 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionScreenshotsView",
-          "itemCornerRadius": 15,
-          "itemSize": "{160, 346}",
-          "screenshots": [
-            {
-              "url": "https://tudor11pm.github.io/depictions/images/clearall-1.jpg",
-              "accessibilityText": "Clear All 1"
-            }
-          ]
-        },
-        {
           "class": "DepictionMarkdownView",
-          "markdown": "Closes every app with one tap.\n\n- A button in the app switcher, with the number of apps and the free memory\n- The app that plays music stays open\n- A list of apps that are never closed\n- Glass or red, left, center or right, as high as you like\n\nThe pictures are drawings."
+          "markdown": "Closes every app with one tap.\n\nA button in the app switcher. The app that plays music stays open, and so do the ones on your list.\n\nThe pictures are drawings."
         },
         {
           "class": "DepictionSeparatorView"
