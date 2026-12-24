@@ -1,0 +1,92 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#6F8F8A",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/tally-1.jpg",
+              "accessibilityText": "Tally 1"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/tally-2.jpg",
+              "accessibilityText": "Tally 2"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "You got your phone out of jail. Now it counts the days, more or less.\n\nEvery time you unlock it, there is one more mark on the wall of your Lock Screen. In chalk, scratched, in pencil or with a marker. New marks are drawn while you look, and at midnight the wall is clean again.\n\nTap the marks for the number. The settings show the last seven days.\n\nThe pictures are drawings, not screenshots."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Compatibility",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Rootful, Rootless, RootHide",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Version",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Released",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 24, 2026",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

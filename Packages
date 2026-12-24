@@ -1413,3 +1413,678 @@ Size: 35566
 MD5sum: 746ce5af6dc33c5c8fecbb6f3186be08
 SHA1: 71611d1c1f9017cb3d70c59c498443fb3f011af1
 SHA256: 6ef00efbb91347af1376ba06a5e3eb6f1cd677039073985af47e681d4b2c28c0
+
+Package: com.tudor.tearoff
+Name: Tear-Off
+Description: A calendar block for the Lock Screen, one page a day
+ Every morning yesterday's page is still there. Pull it off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tearoff.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tearoff.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 524
+Filename: debs/com.tudor.tearoff_1.0.0_iphoneos-arm.deb
+Size: 71156
+MD5sum: 4bbf6acc2439ea51657e51a42959e1bc
+SHA1: 8cce4d7359fda0c8bc82a3568d99f84fc075f9ca
+SHA256: 42f2f12bc1aa92128bf4175e30edad439d334e15e352507cae88dfea8d59ed64
+
+Package: com.tudor.tearoff
+Name: Tear-Off
+Description: A calendar block for the Lock Screen, one page a day
+ Every morning yesterday's page is still there. Pull it off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tearoff.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tearoff.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 524
+Filename: debs/com.tudor.tearoff_1.0.0_iphoneos-arm64.deb
+Size: 71262
+MD5sum: 89ac55861e79f81acb728fa1b1745034
+SHA1: 172458be45bad88004d9b7dfb72989061df8619a
+SHA256: 6ec35e164c0aa842eefb0b472e2581058fdd9cb5f9d1e8905e31d83d1b010506
+
+Package: com.tudor.tearoff
+Name: Tear-Off
+Description: A calendar block for the Lock Screen, one page a day
+ Every morning yesterday's page is still there. Pull it off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tearoff.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tearoff.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 524
+Filename: debs/com.tudor.tearoff_1.0.0_iphoneos-arm64e.deb
+Size: 71310
+MD5sum: 93feca0d665129de1317b3dd1f834aec
+SHA1: 65e71294c4c30f59f614c13bb473741d3cf23fe2
+SHA256: 73616b98712c61b38914a026583e6a7e3f1f40eb05fb80c175dbad297662e556
+
+Package: com.tudor.tally
+Name: Tally
+Description: A mark on the wall for every time you unlock
+ Scratched into the Lock Screen while you look. Every day starts with a clean wall.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tally.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.tally_1.0.0_iphoneos-arm.deb
+Size: 63492
+MD5sum: 9ec058120346160092667153557aeec8
+SHA1: 988c7d35753508aa34e6e8d56ee35850b0be41dc
+SHA256: 20e2ccdb46f2b4f7acae6fc1e2b6cf57e6dec98f1065c98b05961bd75630e28b
+
+Package: com.tudor.tally
+Name: Tally
+Description: A mark on the wall for every time you unlock
+ Scratched into the Lock Screen while you look. Every day starts with a clean wall.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tally.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.tally_1.0.0_iphoneos-arm64.deb
+Size: 63410
+MD5sum: 2a896e5fca9f156f6fcb20f2344963b8
+SHA1: 19b4ede0da1e48460d28a009e9bd47b8e5af0f3b
+SHA256: 5af2509a5adb5968ea7b3984e8a8647a16016f0642cdd2fa9ae53cd34c9162e1
+
+Package: com.tudor.tally
+Name: Tally
+Description: A mark on the wall for every time you unlock
+ Scratched into the Lock Screen while you look. Every day starts with a clean wall.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tally.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.tally_1.0.0_iphoneos-arm64e.deb
+Size: 63404
+MD5sum: 325b681454ac22ddbdea2a6d93a1b953
+SHA1: b57715f0bc63973f23844b29c60bf71baa0c4503
+SHA256: 4d7efa2847c5accb073ccd58d5aa9f37bb47c5a74ffb772e4978fa43e85f2429
+
+Package: com.tudor.candle
+Name: Candle
+Description: Your battery as a candle on the Lock Screen
+ It burns down with the battery and grows back while you charge. Tap to blow it out.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/candle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/candle.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.candle_1.0.0_iphoneos-arm.deb
+Size: 61534
+MD5sum: 4d8a010c2c7c867f103793866b5a549d
+SHA1: 10cb341a0a32a7866d03a378e7b832a682aa6010
+SHA256: dc8384fd204c7ee59ba5bcedb3f4fe62ec28f56b4b4c70650bec2c61e2e5cb51
+
+Package: com.tudor.candle
+Name: Candle
+Description: Your battery as a candle on the Lock Screen
+ It burns down with the battery and grows back while you charge. Tap to blow it out.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/candle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/candle.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.candle_1.0.0_iphoneos-arm64.deb
+Size: 61540
+MD5sum: 5faa9ff7981a24f8cce09961676d0244
+SHA1: 61046abd59f18dbedc39925fcca72f87b91d7688
+SHA256: 4cf1cc050e77a2f3875726eaabacd2129a31128bcf5de0cb98c63e694833a69a
+
+Package: com.tudor.candle
+Name: Candle
+Description: Your battery as a candle on the Lock Screen
+ It burns down with the battery and grows back while you charge. Tap to blow it out.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/candle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/candle.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.candle_1.0.0_iphoneos-arm64e.deb
+Size: 61462
+MD5sum: 60083da9a85b792ee1e639fd0439115c
+SHA1: e0cfa6ec2cf8b47261092ff251647c37617bcf14
+SHA256: 94a7cfc402992044e05b298f7ba8d44d37889dafc9d98f92c78c7a7db6b3d4e0
+
+Package: com.tudor.mixtape
+Name: Mixtape
+Description: The player on the Lock Screen becomes a cassette
+ The reels turn with your music and the tape runs from one to the other until the song is over.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/mixtape.png
+SileoDepiction: https://tudor11pm.github.io/depictions/mixtape.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 516
+Filename: debs/com.tudor.mixtape_1.0.0_iphoneos-arm.deb
+Size: 67940
+MD5sum: ef385b1192024b2c61ffe3835b829246
+SHA1: 5536e2afb89164e7b01bec6696e09986559c8822
+SHA256: a7dbce56ccd0e94edf24d0b472239f5fcd30dc182afd6d3d1d652e684800ee7b
+
+Package: com.tudor.mixtape
+Name: Mixtape
+Description: The player on the Lock Screen becomes a cassette
+ The reels turn with your music and the tape runs from one to the other until the song is over.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/mixtape.png
+SileoDepiction: https://tudor11pm.github.io/depictions/mixtape.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 516
+Filename: debs/com.tudor.mixtape_1.0.0_iphoneos-arm64.deb
+Size: 68056
+MD5sum: efafd59f2cc1adb3d84f6bd736d8de6d
+SHA1: ccdca9b14a848bfd05f8c192c99769f63e391529
+SHA256: c3f8d23b4d7824ada40ba7c67131d7b98264d112e6429906e4851a52928d2756
+
+Package: com.tudor.mixtape
+Name: Mixtape
+Description: The player on the Lock Screen becomes a cassette
+ The reels turn with your music and the tape runs from one to the other until the song is over.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/mixtape.png
+SileoDepiction: https://tudor11pm.github.io/depictions/mixtape.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 516
+Filename: debs/com.tudor.mixtape_1.0.0_iphoneos-arm64e.deb
+Size: 68010
+MD5sum: 76ae64ce9bbc95c8c4ca07aa1106cdce
+SHA1: dbb13d98af0afd0a0b270407dcef40ce050069a4
+SHA256: 5a3bde8c6c45a3458c28e28e8077f873d67bca7083b68b31140c3d2e188c241d
+
+Package: com.tudor.prints
+Name: Prints
+Description: A pile of your photos on the Lock Screen
+ Choose up to twelve. Tap the pile and the next one comes up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/prints.png
+SileoDepiction: https://tudor11pm.github.io/depictions/prints.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 528
+Filename: debs/com.tudor.prints_1.0.0_iphoneos-arm.deb
+Size: 67178
+MD5sum: 4705e092b3143dc3223d03027ccebf37
+SHA1: 2a3a250dcdd1087e5c9678d5ca231577604d84f3
+SHA256: ce7475862b8b14252adedcffcd64789d4701ef8164b982621b882dcecf32129d
+
+Package: com.tudor.prints
+Name: Prints
+Description: A pile of your photos on the Lock Screen
+ Choose up to twelve. Tap the pile and the next one comes up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/prints.png
+SileoDepiction: https://tudor11pm.github.io/depictions/prints.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 528
+Filename: debs/com.tudor.prints_1.0.0_iphoneos-arm64.deb
+Size: 67244
+MD5sum: 80fce419a69e7b5cc7182f6ba79879b8
+SHA1: c150855686d4324f3fe370f7732984e6bcb53b29
+SHA256: f6caa4e3f248b12a52649b1b61e5850553ff20a2ff7e2b1b39570f1365039496
+
+Package: com.tudor.prints
+Name: Prints
+Description: A pile of your photos on the Lock Screen
+ Choose up to twelve. Tap the pile and the next one comes up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/prints.png
+SileoDepiction: https://tudor11pm.github.io/depictions/prints.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 528
+Filename: debs/com.tudor.prints_1.0.0_iphoneos-arm64e.deb
+Size: 67164
+MD5sum: fc9317fe00909d13d09c5b1677cca7d6
+SHA1: e559c21dbfcc8db418fcb0064165e36f3766d1d7
+SHA256: b3f402a62e8b3d6107be7b462fa22f8ec195e6f2dbe30fe683c3ea08685e5f1b
+
+Package: com.tudor.doodle
+Name: Doodle
+Description: Draw on your Lock Screen
+ Pens, markers, eraser and undo. What you draw stays on top of the wallpaper.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doodle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doodle.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.doodle_1.0.0_iphoneos-arm.deb
+Size: 57726
+MD5sum: 9ad29d11a32333763f9ff4a7747861f6
+SHA1: 19b129f03991fc00d8c7ada5bfff570e8d3a6dee
+SHA256: fdd28924621b5a1d398ba29affa4d4727c28e4dbb745ea1e5d454cf484d8d843
+
+Package: com.tudor.doodle
+Name: Doodle
+Description: Draw on your Lock Screen
+ Pens, markers, eraser and undo. What you draw stays on top of the wallpaper.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doodle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doodle.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.doodle_1.0.0_iphoneos-arm64.deb
+Size: 57830
+MD5sum: 50f106f72efa32ce9eb8d0049399dcc9
+SHA1: 2d88cdaf08b7e97ec1fb3316a299c65f6dfd3967
+SHA256: 532fe0d9dfd647cb88e607ac729d504e0dc81a649da3638dfce45a40351308c7
+
+Package: com.tudor.doodle
+Name: Doodle
+Description: Draw on your Lock Screen
+ Pens, markers, eraser and undo. What you draw stays on top of the wallpaper.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doodle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doodle.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.doodle_1.0.0_iphoneos-arm64e.deb
+Size: 57892
+MD5sum: 66ac37f2238d6715df71fc12e1ace722
+SHA1: ee54e2771300fe289450762931703d877e3130ac
+SHA256: fe017a4bb813096a407dbd640f7b22c3ad0b359ad7d58320a0f61083a8380ef6
+
+Package: com.tudor.receipt
+Name: Receipt
+Description: Your day on a till slip
+ Once a day the Lock Screen prints what you paid with your time. Pull the slip down to tear it off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/receipt.png
+SileoDepiction: https://tudor11pm.github.io/depictions/receipt.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 536
+Filename: debs/com.tudor.receipt_1.0.0_iphoneos-arm.deb
+Size: 70398
+MD5sum: 8768cab370aeed8e7d066d793bbc93a2
+SHA1: 4cd07a9d5e03db3002dd2f065d484d11bf0c28e9
+SHA256: 76b277b9efee17c74011722ff8fe4874b45e25d3d2b27f35cc0172a19837c5d6
+
+Package: com.tudor.receipt
+Name: Receipt
+Description: Your day on a till slip
+ Once a day the Lock Screen prints what you paid with your time. Pull the slip down to tear it off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/receipt.png
+SileoDepiction: https://tudor11pm.github.io/depictions/receipt.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 536
+Filename: debs/com.tudor.receipt_1.0.0_iphoneos-arm64.deb
+Size: 70550
+MD5sum: 549b4139dfde135b8551c9d9e12b2cf5
+SHA1: 3ef3bd399f477325266c8f63a49ffa689833fcf7
+SHA256: ed95523a0f3bb7a8ce806786471a7a4cc9de8f10acbcc0a11172f3a96ed58e74
+
+Package: com.tudor.receipt
+Name: Receipt
+Description: Your day on a till slip
+ Once a day the Lock Screen prints what you paid with your time. Pull the slip down to tear it off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/receipt.png
+SileoDepiction: https://tudor11pm.github.io/depictions/receipt.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 536
+Filename: debs/com.tudor.receipt_1.0.0_iphoneos-arm64e.deb
+Size: 70462
+MD5sum: fd3bc49f478794081e08fbdc8837f4d9
+SHA1: 6921602159c7dadc0ac208aec3c964ce57ffdeba
+SHA256: c0239e25581316119a64dce158df844569674f37f5d58cc3af48159fccb72ded
+
+Package: com.tudor.windowsill
+Name: Windowsill
+Description: A plant that grows while you leave your phone alone
+ It stands on the Lock Screen and grows while the iPhone is locked. Pick it up all the time and it hangs its head.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/windowsill.png
+SileoDepiction: https://tudor11pm.github.io/depictions/windowsill.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 520
+Filename: debs/com.tudor.windowsill_1.0.0_iphoneos-arm.deb
+Size: 68128
+MD5sum: 79f3a6b8458feaa56e73d75df0c93ffd
+SHA1: 762fb67950ff56f042f4bd2e5c6b3e6d0b34d2c6
+SHA256: c888bdf7c447f42bf4f558305bcf656c21ff0dc97615eb9609f122155a4a37e2
+
+Package: com.tudor.windowsill
+Name: Windowsill
+Description: A plant that grows while you leave your phone alone
+ It stands on the Lock Screen and grows while the iPhone is locked. Pick it up all the time and it hangs its head.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/windowsill.png
+SileoDepiction: https://tudor11pm.github.io/depictions/windowsill.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 520
+Filename: debs/com.tudor.windowsill_1.0.0_iphoneos-arm64.deb
+Size: 68230
+MD5sum: 19750945e517b351a860ac66b085791b
+SHA1: 2c4b534c83629f9bb658611537e008e403062e16
+SHA256: 678333b96c615086d9ab9cf948689ff0413fe02245ae30625426bdbe49912475
+
+Package: com.tudor.windowsill
+Name: Windowsill
+Description: A plant that grows while you leave your phone alone
+ It stands on the Lock Screen and grows while the iPhone is locked. Pick it up all the time and it hangs its head.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/windowsill.png
+SileoDepiction: https://tudor11pm.github.io/depictions/windowsill.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 520
+Filename: debs/com.tudor.windowsill_1.0.0_iphoneos-arm64e.deb
+Size: 68070
+MD5sum: bd88d927e6e5e00f09fccd27bfd32970
+SHA1: ff400c3b4d2188d253f684a5ebfcff898b17c3bc
+SHA256: b015950efb40ce7e9daeddbed21d73b41dcc4dea898b622417cb592348a02b56
+
+Package: com.tudor.badgeshop
+Name: Badge Shop
+Description: Something else than red dots
+ Star stickers, price tags, label tape, a little glass display, a circled number or a scrap of paper.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/badgeshop.png
+SileoDepiction: https://tudor11pm.github.io/depictions/badgeshop.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.badgeshop_1.0.0_iphoneos-arm.deb
+Size: 49848
+MD5sum: f2157429fb1a5d79e2f4bb8399107ead
+SHA1: d2ad15a88e6dae60043e483fad71ca165986b01e
+SHA256: 9bc21c40cc9b87e0c4d1bb3ff51fa7afdc44172f1734a32d44ef64aca3791af0
+
+Package: com.tudor.badgeshop
+Name: Badge Shop
+Description: Something else than red dots
+ Star stickers, price tags, label tape, a little glass display, a circled number or a scrap of paper.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/badgeshop.png
+SileoDepiction: https://tudor11pm.github.io/depictions/badgeshop.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.badgeshop_1.0.0_iphoneos-arm64.deb
+Size: 49848
+MD5sum: dcb05a824fe84e1cdc059fa7702c601b
+SHA1: a88a7e5cd9c9cf81bdda804868e8aa94e81caa2f
+SHA256: 4f0d25ec414e92228ea9c241ecd8a60db2d38a349ca9b3ba8a1b3053df9fb4cd
+
+Package: com.tudor.badgeshop
+Name: Badge Shop
+Description: Something else than red dots
+ Star stickers, price tags, label tape, a little glass display, a circled number or a scrap of paper.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/badgeshop.png
+SileoDepiction: https://tudor11pm.github.io/depictions/badgeshop.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.badgeshop_1.0.0_iphoneos-arm64e.deb
+Size: 49808
+MD5sum: 8887b95a58bcbbd0c1ee28de8f646fb6
+SHA1: 867c3d562a21748333fc147da653dd05e797e065
+SHA256: 47483b2e8e3887285bfa7c3730ffaecf90946c028cd70ead9e4769918b61e9ae
+
+Package: com.tudor.copyshop
+Name: Copy Shop
+Version: 1.0.0
+Architecture: iphoneos-arm
+Installed-Size: 4372
+Description: Black cut-outs on colored paper, straight from the photocopier
+ A theme with pictures for 185 apps. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/copyshop.png
+SileoDepiction: https://tudor11pm.github.io/depictions/copyshop.json
+Filename: debs/com.tudor.copyshop_1.0.0_iphoneos-arm.deb
+Size: 3369930
+MD5sum: 61fd96dfcd4c70e7dd1f1cc20687ab51
+SHA1: c149abaaa3404b42cdccb3a73dd9ebca69f99553
+SHA256: d8b62b5a6cccaf661ffd8cb49b23364a4d5151092a7c654c7df489e114b06f70
+
+Package: com.tudor.copyshop
+Name: Copy Shop
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Installed-Size: 4372
+Description: Black cut-outs on colored paper, straight from the photocopier
+ A theme with pictures for 185 apps. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/copyshop.png
+SileoDepiction: https://tudor11pm.github.io/depictions/copyshop.json
+Filename: debs/com.tudor.copyshop_1.0.0_iphoneos-arm64.deb
+Size: 3369918
+MD5sum: 4392dd23d906604d6171fba23f9cc495
+SHA1: 957eaa812cb83e3f7f8e93b13413d40d9ae4f013
+SHA256: dd709db1cf8b1528223e58c10b1ed9ae7e0c605f8b1ef21a4814670144bc2d4a
+
+Package: com.tudor.copyshop
+Name: Copy Shop
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Installed-Size: 4372
+Description: Black cut-outs on colored paper, straight from the photocopier
+ A theme with pictures for 185 apps. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/copyshop.png
+SileoDepiction: https://tudor11pm.github.io/depictions/copyshop.json
+Filename: debs/com.tudor.copyshop_1.0.0_iphoneos-arm64e.deb
+Size: 3369932
+MD5sum: 89aa13ffe688dcf85876228207e412ed
+SHA1: 533d59730a8e2c11ed4f026fe882e327ec18ef60
+SHA256: 395ef0282075c434408688501e74a8c1434cb60cca10a02e903fb75600a4370b
+
+Package: com.tudor.labelmaker
+Name: Label Maker
+Version: 1.0.0
+Architecture: iphoneos-arm
+Installed-Size: 5704
+Description: Every icon is its own name, punched into plastic tape
+ A theme for 185 apps, in all colors or all red. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/labelmaker.png
+SileoDepiction: https://tudor11pm.github.io/depictions/labelmaker.json
+Filename: debs/com.tudor.labelmaker_1.0.0_iphoneos-arm.deb
+Size: 3737628
+MD5sum: 873345f51b078c9116b4e790cb061185
+SHA1: d6c01c43efafd01fb242b20d28e0c632d899589a
+SHA256: c5afc3e21a6d657d7cbd1f7afdc1b3e275b83025fe9995547da3be387d256564
+
+Package: com.tudor.labelmaker
+Name: Label Maker
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Installed-Size: 5704
+Description: Every icon is its own name, punched into plastic tape
+ A theme for 185 apps, in all colors or all red. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/labelmaker.png
+SileoDepiction: https://tudor11pm.github.io/depictions/labelmaker.json
+Filename: debs/com.tudor.labelmaker_1.0.0_iphoneos-arm64.deb
+Size: 3737446
+MD5sum: a9eb203400e792b509eb7bec654c39ad
+SHA1: 870a2119faf143a14a09249359fb516b7eba2f09
+SHA256: 2760a912366e078f83b3e6f7a07fbae16331a25d2160f40f599d63c0ccba24ee
+
+Package: com.tudor.labelmaker
+Name: Label Maker
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Installed-Size: 5704
+Description: Every icon is its own name, punched into plastic tape
+ A theme for 185 apps, in all colors or all red. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/labelmaker.png
+SileoDepiction: https://tudor11pm.github.io/depictions/labelmaker.json
+Filename: debs/com.tudor.labelmaker_1.0.0_iphoneos-arm64e.deb
+Size: 3737628
+MD5sum: 96c43191ef2fe9c763790441b4b3b762
+SHA1: 8ff7ad669424082a9c9744fb4e1db040d1a53a87
+SHA256: 9bb1ea7ee92754eafdaeabe88f4e0ccedcf1b85ccc4ba5055dd6a8ad52760de6
+
+Package: com.tudor.handheld
+Name: Handheld
+Version: 1.0.0
+Architecture: iphoneos-arm
+Installed-Size: 6156
+Description: 16 by 16 dots on the glass of a pocket game
+ A theme with pictures for 185 apps, in four versions. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/handheld.png
+SileoDepiction: https://tudor11pm.github.io/depictions/handheld.json
+Filename: debs/com.tudor.handheld_1.0.0_iphoneos-arm.deb
+Size: 1523740
+MD5sum: db7c23b29939b6bea97e7158e791a58a
+SHA1: 5bff092028ff8d0f3a6b8ea3ade011208772f3a5
+SHA256: 480e793d0d50c22c2b96bbf195726bbfaf53f58b9e88b37de8996a38221f1220
+
+Package: com.tudor.handheld
+Name: Handheld
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Installed-Size: 6156
+Description: 16 by 16 dots on the glass of a pocket game
+ A theme with pictures for 185 apps, in four versions. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/handheld.png
+SileoDepiction: https://tudor11pm.github.io/depictions/handheld.json
+Filename: debs/com.tudor.handheld_1.0.0_iphoneos-arm64.deb
+Size: 1523432
+MD5sum: 4096c00e36ec862a0ed753e7bd7b6b8e
+SHA1: 05c19661113f9fa9d395b78e70cd58676f2386c1
+SHA256: 8658e9ece6d5ab3f0db1cc7150081df1784b98df1eed4e2325de80a21d8dbf38
+
+Package: com.tudor.handheld
+Name: Handheld
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Installed-Size: 6156
+Description: 16 by 16 dots on the glass of a pocket game
+ A theme with pictures for 185 apps, in four versions. For SnowBoard and LumenBoard.
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Themes
+Icon: https://tudor11pm.github.io/icons/handheld.png
+SileoDepiction: https://tudor11pm.github.io/depictions/handheld.json
+Filename: debs/com.tudor.handheld_1.0.0_iphoneos-arm64e.deb
+Size: 1523742
+MD5sum: d55733888c3aa067d2e46c0bbd5f8816
+SHA1: 9b14ec4d9b474a835e46d09139f5bcf10cabe200
+SHA256: cdd548f01e5f33b025a7d9495da905b55201872709f3107a9c9bef0e5d558fcf

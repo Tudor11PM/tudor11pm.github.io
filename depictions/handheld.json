@@ -1,0 +1,137 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#7E8F5A",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/handheld-1.jpg",
+              "accessibilityText": "Handheld 1"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/handheld-2.jpg",
+              "accessibilityText": "Handheld 2"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/handheld-3.jpg",
+              "accessibilityText": "Handheld 3"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/handheld-4.jpg",
+              "accessibilityText": "Handheld 4"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Little pictures of 16 by 16 dots, the way the pocket games had them.\n\nFour versions: green, amber and blue glass, and Clear, which is only the dots, for bright wallpapers. 185 apps are in it, from Apple's own to Sileo and Filza.\n\nThis is a theme, so you need an app for themes: SnowBoard, or LumenBoard on iOS 17 and later. LumenBoard also works on RootHide. Turn the theme on there and respring."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Wallpaper: Shell",
+          "action": "https://tudor11pm.github.io/wallpapers/handheld-shell.jpg",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Wallpaper: See-Through",
+          "action": "https://tudor11pm.github.io/wallpapers/handheld-smoke.jpg",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Wallpaper: Glass",
+          "action": "https://tudor11pm.github.io/wallpapers/handheld-glass.jpg",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Compatibility",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Rootful, Rootless, RootHide",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Version",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Released",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 24, 2026",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Needs",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "SnowBoard or LumenBoard",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
