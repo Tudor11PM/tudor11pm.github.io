@@ -202,63 +202,6 @@ MD5sum: 4e5717a07669838ef2294a86842481bb
 SHA1: ac24ffecd54bad02ca68501c4968bdcefdbc0c29
 SHA256: 62076e36494af740402b76e858ab2c00fed6f3115a01388af7b3cef8d26ef7ca
 
-Package: com.tudor.fantasticduo
-Name: Fantastic Duo
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticduo.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 444
-Filename: debs/com.tudor.fantasticduo_1.0.0_iphoneos-arm.deb
-Size: 44338
-MD5sum: d8a11669561f841ee3491f0707ba30e4
-SHA1: 5af23e25de4cc1aa373bc76b30e6601237fc22ba
-SHA256: f5ffb6017b7d871188b86243f355e20592199430352b3e9995e4505da1e40405
-
-Package: com.tudor.fantasticduo
-Name: Fantastic Duo
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticduo.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 444
-Filename: debs/com.tudor.fantasticduo_1.0.0_iphoneos-arm64.deb
-Size: 44450
-MD5sum: 322fd6f0da2dba924034f83388590e4b
-SHA1: 341e714bc22141851c451e385e63636cb7833a39
-SHA256: f8cb432a3cd48d320e6ae5d4841d34dfba664f37df7bf35f38ef652661213b64
-
-Package: com.tudor.fantasticduo
-Name: Fantastic Duo
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticduo.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 444
-Filename: debs/com.tudor.fantasticduo_1.0.0_iphoneos-arm64e.deb
-Size: 44342
-MD5sum: 7dea6aa4973339510592be8007600849
-SHA1: 4b29a70be724ad5620b2215a0f760068393c20f6
-SHA256: d88c251542fb2e792741617c54882ac59c334ab74b5866bc7011500e63f26368
-
 Package: com.tudor.clocktweak
 Name: ClockTweak
 Description: Adds seconds to the status bar clock
@@ -306,3 +249,60 @@ Size: 6944
 MD5sum: 9e29e0e811d6b72f22a2fc900975ef1e
 SHA1: aefcbef2734a3dbabf6e3bccaea0d09978e6d96d
 SHA256: 1fb32d2e52af208c077b2dc8263163f7ba4c07645da5bd8bfbcb4234d4b9fc14
+
+Package: com.tudor.fantasticduo
+Name: Fantastic Duo
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticduo.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 444
+Filename: debs/com.tudor.fantasticduo_1.0.1_iphoneos-arm.deb
+Size: 44292
+MD5sum: 87193c21cf549c209140283fd33a32f5
+SHA1: 13d45c35fff832ca082c0ace4cb326397c6d711c
+SHA256: 7fb0762b80e54f857444b1ba4c17480953fb599673a47f7a62f08587cc2f1469
+
+Package: com.tudor.fantasticduo
+Name: Fantastic Duo
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticduo.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 444
+Filename: debs/com.tudor.fantasticduo_1.0.1_iphoneos-arm64.deb
+Size: 44442
+MD5sum: 451864f902a4c01eb9d6f2ca9cbc9994
+SHA1: a9e77cad828d55746c28b8a0972d0e3f4c30d2a6
+SHA256: 0f2282dd98a0cbd342c5bbec0b329a8302f791fff4236f3c1ba828683472f0cb
+
+Package: com.tudor.fantasticduo
+Name: Fantastic Duo
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticduo.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 444
+Filename: debs/com.tudor.fantasticduo_1.0.1_iphoneos-arm64e.deb
+Size: 44428
+MD5sum: d01f92c815f07834e2e21f6a3d14a1a6
+SHA1: 34d85440ed396f738d72cb77b7ca56d8bc8c248d
+SHA256: 3331ef9d5d725192628648963e865e7ace1e60907a7d9b6b9f0d894d89bc20e5
