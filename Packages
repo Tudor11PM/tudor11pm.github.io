@@ -211,72 +211,6 @@ MD5sum: c1ee2cceb222e07aa199faa9d359ddce
 SHA1: abf2fa527385f19b76924a2a7e641d05806360fb
 SHA256: 9189f8f482bbdda12d79c2699e817c1fa243da553fc498196f75d7bb602da2b1
 
-Package: com.tudor.duostyle
-Name: Duo Style
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Provides: com.tudor.fantasticduo
-Conflicts: com.tudor.fantasticduo
-Replaces: com.tudor.fantasticduo
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/duostyle.png
-SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
-Architecture: iphoneos-arm
-Version: 1.1.0
-Installed-Size: 444
-Filename: debs/com.tudor.duostyle_1.1.0_iphoneos-arm.deb
-Size: 45184
-MD5sum: d3695dcef6468a54a82f6f5c6c7f85e9
-SHA1: 359624921e70cfb8d7e6ac363e5c186ec5f555c3
-SHA256: 652970bf3723b15b2d53e4cb26d26b7c560ff857447ef533ea126c08967c49e1
-
-Package: com.tudor.duostyle
-Name: Duo Style
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Provides: com.tudor.fantasticduo
-Conflicts: com.tudor.fantasticduo
-Replaces: com.tudor.fantasticduo
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/duostyle.png
-SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
-Architecture: iphoneos-arm64
-Version: 1.1.0
-Installed-Size: 444
-Filename: debs/com.tudor.duostyle_1.1.0_iphoneos-arm64.deb
-Size: 45244
-MD5sum: cfcbf113ecb8539146a5e54c1d5575f1
-SHA1: 0707649a757e4d0417b9af505a4d1c0b56eae7bc
-SHA256: f46e3e1c9d48f3d781b7c62b6e987540fc4d14dfd1a861f89698da49e877dadf
-
-Package: com.tudor.duostyle
-Name: Duo Style
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Provides: com.tudor.fantasticduo
-Conflicts: com.tudor.fantasticduo
-Replaces: com.tudor.fantasticduo
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/duostyle.png
-SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
-Architecture: iphoneos-arm64e
-Version: 1.1.0
-Installed-Size: 444
-Filename: debs/com.tudor.duostyle_1.1.0_iphoneos-arm64e.deb
-Size: 45230
-MD5sum: 8ea98413714aca2434a34f99cd5bcf67
-SHA1: c2e3a8dd6888c479744070dfe9b6fa0f9e59d1e5
-SHA256: 90b6b80c67beffd008199becfd6055f4df698a3f40d5b79d4b396c213c775fbe
-
 Package: com.tudor.edgeglow
 Name: Edge Glow
 Description: The edges of the screen light up for notifications and calls
@@ -558,3 +492,69 @@ Size: 7006
 MD5sum: e58ec22a26073a603e444c8133f283bd
 SHA1: a9d6977de5678154f50f313c0ce7c81068645d5f
 SHA256: d5a51dd6faeee1c14eb14b666fe2ab4502a09b9ad3b1c129dc75b6ee0dccb1aa
+
+Package: com.tudor.duostyle
+Name: Duo Style
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Provides: com.tudor.fantasticduo
+Conflicts: com.tudor.fantasticduo
+Replaces: com.tudor.fantasticduo
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/duostyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
+Architecture: iphoneos-arm
+Version: 1.2.0
+Installed-Size: 448
+Filename: debs/com.tudor.duostyle_1.2.0_iphoneos-arm.deb
+Size: 45824
+MD5sum: 39c0cc4bd025365599c955acd2b308d6
+SHA1: 1a2f09344cb2bc90fc9834ee3125d6dfa0f6e54e
+SHA256: 7507d0fc9f22c697fcc9f4404f0e570b6e371516fdf551d549b69db3b9e0a60e
+
+Package: com.tudor.duostyle
+Name: Duo Style
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Provides: com.tudor.fantasticduo
+Conflicts: com.tudor.fantasticduo
+Replaces: com.tudor.fantasticduo
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/duostyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 448
+Filename: debs/com.tudor.duostyle_1.2.0_iphoneos-arm64.deb
+Size: 45944
+MD5sum: 28209a66e00a2cba8a26da01e9a633b2
+SHA1: 52d68ac6926ff56862cce57dae89c65a22686593
+SHA256: 7b5f76f8cf3fccc1f27eb8e57ac63d1b82798024a761eef169f86b0cd1a902d3
+
+Package: com.tudor.duostyle
+Name: Duo Style
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Provides: com.tudor.fantasticduo
+Conflicts: com.tudor.fantasticduo
+Replaces: com.tudor.fantasticduo
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/duostyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Installed-Size: 448
+Filename: debs/com.tudor.duostyle_1.2.0_iphoneos-arm64e.deb
+Size: 45928
+MD5sum: 427e76e60168b63876308398e2296860
+SHA1: 5f96b0e005bb74012e4395179bf39ebcaf93221b
+SHA256: ae44d0b11200dd817501bdce52223e1d2e15e7db169d3339cbf5d55ffb435387
