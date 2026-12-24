@@ -145,62 +145,365 @@ MD5sum: 343be7de54aa3ec5313074878591f4a7
 SHA1: 2edbc9694e664ec1e0bc1863b523d5a7c478b3e8
 SHA256: 4a16421a3b8aca7fcffa4a54ea30bf9396f72d1f76f01706e630afc19f6fb499
 
-Package: com.tudor.fantasticlive
-Name: Fantastic Live
+Package: com.tudor.glowywallpapers
+Name: Glowy Wallpapers
 Description: Glowing live wallpapers for the Lock Screen and Home Screen
- Six animated effects or your own video. Colors can follow the album cover.
+ Sixteen animated styles or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Provides: com.tudor.fantasticlive
+Conflicts: com.tudor.fantasticlive
+Replaces: com.tudor.fantasticlive
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
+SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
+Architecture: iphoneos-arm
+Version: 1.1.0
+Installed-Size: 768
+Filename: debs/com.tudor.glowywallpapers_1.1.0_iphoneos-arm.deb
+Size: 112158
+MD5sum: b073bdccf5e5de94b6f89d37ce271ef2
+SHA1: 2aba440ff5b0f62ae400dbf6ca64bd06b7b70750
+SHA256: 7105d2e3d998cb64570ec2a5537df70c99f7dec125a9b9493a3ed6d433e49d43
+
+Package: com.tudor.glowywallpapers
+Name: Glowy Wallpapers
+Description: Glowing live wallpapers for the Lock Screen and Home Screen
+ Sixteen animated styles or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Provides: com.tudor.fantasticlive
+Conflicts: com.tudor.fantasticlive
+Replaces: com.tudor.fantasticlive
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
+SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 768
+Filename: debs/com.tudor.glowywallpapers_1.1.0_iphoneos-arm64.deb
+Size: 112012
+MD5sum: fa46b0ad6a8078f7a5e7d92c1c3777d3
+SHA1: 3261597eb48b7e876b628e56e1a3e38a64a1da0c
+SHA256: e708ac3458534457fd257202d6f42092a5f051be9f403bd5047217e66451ca02
+
+Package: com.tudor.glowywallpapers
+Name: Glowy Wallpapers
+Description: Glowing live wallpapers for the Lock Screen and Home Screen
+ Sixteen animated styles or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Provides: com.tudor.fantasticlive
+Conflicts: com.tudor.fantasticlive
+Replaces: com.tudor.fantasticlive
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
+SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 768
+Filename: debs/com.tudor.glowywallpapers_1.1.0_iphoneos-arm64e.deb
+Size: 112188
+MD5sum: c1ee2cceb222e07aa199faa9d359ddce
+SHA1: abf2fa527385f19b76924a2a7e641d05806360fb
+SHA256: 9189f8f482bbdda12d79c2699e817c1fa243da553fc498196f75d7bb602da2b1
+
+Package: com.tudor.duostyle
+Name: Duo Style
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Provides: com.tudor.fantasticduo
+Conflicts: com.tudor.fantasticduo
+Replaces: com.tudor.fantasticduo
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/duostyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
+Architecture: iphoneos-arm
+Version: 1.1.0
+Installed-Size: 444
+Filename: debs/com.tudor.duostyle_1.1.0_iphoneos-arm.deb
+Size: 45184
+MD5sum: d3695dcef6468a54a82f6f5c6c7f85e9
+SHA1: 359624921e70cfb8d7e6ac363e5c186ec5f555c3
+SHA256: 652970bf3723b15b2d53e4cb26d26b7c560ff857447ef533ea126c08967c49e1
+
+Package: com.tudor.duostyle
+Name: Duo Style
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Provides: com.tudor.fantasticduo
+Conflicts: com.tudor.fantasticduo
+Replaces: com.tudor.fantasticduo
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/duostyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 444
+Filename: debs/com.tudor.duostyle_1.1.0_iphoneos-arm64.deb
+Size: 45244
+MD5sum: cfcbf113ecb8539146a5e54c1d5575f1
+SHA1: 0707649a757e4d0417b9af505a4d1c0b56eae7bc
+SHA256: f46e3e1c9d48f3d781b7c62b6e987540fc4d14dfd1a861f89698da49e877dadf
+
+Package: com.tudor.duostyle
+Name: Duo Style
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Provides: com.tudor.fantasticduo
+Conflicts: com.tudor.fantasticduo
+Replaces: com.tudor.fantasticduo
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/duostyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/duostyle.json
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 444
+Filename: debs/com.tudor.duostyle_1.1.0_iphoneos-arm64e.deb
+Size: 45230
+MD5sum: 8ea98413714aca2434a34f99cd5bcf67
+SHA1: c2e3a8dd6888c479744070dfe9b6fa0f9e59d1e5
+SHA256: 90b6b80c67beffd008199becfd6055f4df698a3f40d5b79d4b396c213c775fbe
+
+Package: com.tudor.edgeglow
+Name: Edge Glow
+Description: The edges of the screen light up for notifications and calls
+ In the color of the app, on the Lock Screen and in apps. Five styles.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticlive.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticlive.json
+Icon: https://tudor11pm.github.io/icons/edgeglow.png
+SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
 Architecture: iphoneos-arm
 Version: 1.0.0
-Installed-Size: 596
-Filename: debs/com.tudor.fantasticlive_1.0.0_iphoneos-arm.deb
-Size: 81690
-MD5sum: 1b9bbea23a5b0da4e34863ebec055e2e
-SHA1: f23c107952a1014d2d8f5e6f2e9609483f11c741
-SHA256: 7da0aea94c49b61fa457679d05c7e9c1334d51b861b3711df7ea88036ae00aba
+Installed-Size: 616
+Filename: debs/com.tudor.edgeglow_1.0.0_iphoneos-arm.deb
+Size: 86906
+MD5sum: a193ef870e311fe8431e6e1d3c4a7c92
+SHA1: 94b4040316894cd6c63ff252bd563a40b02850f7
+SHA256: a495e05b458231e5d286edcda78ed63cfe20119e0297e358a55eb8636ee9e13e
 
-Package: com.tudor.fantasticlive
-Name: Fantastic Live
-Description: Glowing live wallpapers for the Lock Screen and Home Screen
- Six animated effects or your own video. Colors can follow the album cover.
+Package: com.tudor.edgeglow
+Name: Edge Glow
+Description: The edges of the screen light up for notifications and calls
+ In the color of the app, on the Lock Screen and in apps. Five styles.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticlive.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticlive.json
+Icon: https://tudor11pm.github.io/icons/edgeglow.png
+SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
 Architecture: iphoneos-arm64
 Version: 1.0.0
-Installed-Size: 596
-Filename: debs/com.tudor.fantasticlive_1.0.0_iphoneos-arm64.deb
-Size: 81776
-MD5sum: 5b4361ebbaaaa8cd8dc05d3a16f6c343
-SHA1: a0532590c9f91c592e17159347141bf294fac7ad
-SHA256: e3907977348e3c1888f97fc63bc28a61a175fa67157058739b5bd121a961486f
+Installed-Size: 616
+Filename: debs/com.tudor.edgeglow_1.0.0_iphoneos-arm64.deb
+Size: 86900
+MD5sum: 29cd47bb156410ff9e2d2558b0680899
+SHA1: 0f5e173b9827a724928fb4a20e0f9e9e2714348e
+SHA256: 736555ff1a942a092ab6d734ca37c1f006f719f4f60a35ab749df72837bfa783
 
-Package: com.tudor.fantasticlive
-Name: Fantastic Live
-Description: Glowing live wallpapers for the Lock Screen and Home Screen
- Six animated effects or your own video. Colors can follow the album cover.
+Package: com.tudor.edgeglow
+Name: Edge Glow
+Description: The edges of the screen light up for notifications and calls
+ In the color of the app, on the Lock Screen and in apps. Five styles.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticlive.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticlive.json
+Icon: https://tudor11pm.github.io/icons/edgeglow.png
+SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
 Architecture: iphoneos-arm64e
 Version: 1.0.0
-Installed-Size: 596
-Filename: debs/com.tudor.fantasticlive_1.0.0_iphoneos-arm64e.deb
-Size: 81628
-MD5sum: 4e5717a07669838ef2294a86842481bb
-SHA1: ac24ffecd54bad02ca68501c4968bdcefdbc0c29
-SHA256: 62076e36494af740402b76e858ab2c00fed6f3115a01388af7b3cef8d26ef7ca
+Installed-Size: 616
+Filename: debs/com.tudor.edgeglow_1.0.0_iphoneos-arm64e.deb
+Size: 86654
+MD5sum: 7fe8d8b1d9ec7b5d23f0aea7311e8713
+SHA1: 70c18478b79223b99361942eb58eda997df31298
+SHA256: 1dd521420380a29abbcd95bc51ecb6c91a1b3a394fc209a9733e28ea4ca26c32
+
+Package: com.tudor.chargeup
+Name: Charge Up
+Description: A full screen animation when you plug in
+ Liquid, ring, lightning or vortex, with percentage and charger watts.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/chargeup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 640
+Filename: debs/com.tudor.chargeup_1.0.0_iphoneos-arm.deb
+Size: 91568
+MD5sum: 69c3af0bbd1226981d133599d6c89881
+SHA1: 41ab3746b96b153171c8a0a9c983af8091a6f5b9
+SHA256: 6769cc379f9df0721ce27c98e617c6f8cf134b63554986466a7b1866090cf8d2
+
+Package: com.tudor.chargeup
+Name: Charge Up
+Description: A full screen animation when you plug in
+ Liquid, ring, lightning or vortex, with percentage and charger watts.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/chargeup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 640
+Filename: debs/com.tudor.chargeup_1.0.0_iphoneos-arm64.deb
+Size: 91710
+MD5sum: c0ea8ea03b9a1c832cddf3e48e928d98
+SHA1: cc013fc1a5f0f692ace3efdf519bbb489ac70340
+SHA256: 516f75de24471b9f303adb11dd1b97c32328239cbda3fd3e6b4cda1e60858be6
+
+Package: com.tudor.chargeup
+Name: Charge Up
+Description: A full screen animation when you plug in
+ Liquid, ring, lightning or vortex, with percentage and charger watts.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/chargeup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 640
+Filename: debs/com.tudor.chargeup_1.0.0_iphoneos-arm64e.deb
+Size: 91582
+MD5sum: 4bfe66471c684bdb97e2c3c24111c8ac
+SHA1: 3ec59f4ae789c46637bb50d2e773049c2792ba60
+SHA256: e5ee82dc279fbae8450ce037139453b005e7b82fde80e0ed426beff06208bac2
+
+Package: com.tudor.iconstyle
+Name: Icon Style
+Description: Dark, tinted, clear and neon app icons
+ Restyles every icon by itself, no theme needed. Your icons stay as they are.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/iconstyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 548
+Filename: debs/com.tudor.iconstyle_1.0.0_iphoneos-arm.deb
+Size: 77486
+MD5sum: 57bd466f7955fdfa483c25543201235e
+SHA1: 6d085e8d3d63ae135d0e1a8e6418cde0c608281e
+SHA256: 308bdb94f30a910cf7af284b95923f7f09dc312af4a77e2b44b0877f84029390
+
+Package: com.tudor.iconstyle
+Name: Icon Style
+Description: Dark, tinted, clear and neon app icons
+ Restyles every icon by itself, no theme needed. Your icons stay as they are.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/iconstyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 548
+Filename: debs/com.tudor.iconstyle_1.0.0_iphoneos-arm64.deb
+Size: 77552
+MD5sum: 525e4e54b865cee82ef85a367690456a
+SHA1: b48a5205cd809bb776503de97bf7e5690b3d55c2
+SHA256: 89a6666b70cdfa547f133045e6ba8691d3fa371b67ee25b33383c8ab68e6bc3c
+
+Package: com.tudor.iconstyle
+Name: Icon Style
+Description: Dark, tinted, clear and neon app icons
+ Restyles every icon by itself, no theme needed. Your icons stay as they are.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/iconstyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 548
+Filename: debs/com.tudor.iconstyle_1.0.0_iphoneos-arm64e.deb
+Size: 77528
+MD5sum: ca6fff6d001df9f26665b8cbf53c8730
+SHA1: 2bb8f1e287fd5fcdcef173049e225f91b8c8a15b
+SHA256: ec6238b0beeea549cb990790ff4756cf61871c59a7fdd0b5aeb832749ca33d71
+
+Package: com.tudor.quicktaps
+Name: Quick Taps
+Description: Double tap an empty spot to lock, and much more
+ Taps on the Home Screen and Lock Screen that run an action or open an app.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/quicktaps.png
+SileoDepiction: https://tudor11pm.github.io/depictions/quicktaps.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 440
+Filename: debs/com.tudor.quicktaps_1.0.0_iphoneos-arm.deb
+Size: 50768
+MD5sum: ec2af9cb673652b6b8bd7442b0556bdb
+SHA1: 4435db3a07938be83ba89d1fc4c5895d92d23990
+SHA256: 1da0b7d5574a4f10779a17fcf3d8de3b5ec319b097a3c1f9e4b5a40efef9c7d9
+
+Package: com.tudor.quicktaps
+Name: Quick Taps
+Description: Double tap an empty spot to lock, and much more
+ Taps on the Home Screen and Lock Screen that run an action or open an app.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/quicktaps.png
+SileoDepiction: https://tudor11pm.github.io/depictions/quicktaps.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 440
+Filename: debs/com.tudor.quicktaps_1.0.0_iphoneos-arm64.deb
+Size: 50766
+MD5sum: cec11266ceb9444c14999280040589b9
+SHA1: 38e4365f8b5f5993948ba7956bb214b6ec9765ce
+SHA256: 5a86a2a90f826973afddf94e2361c43da0efb2d5c0f004aa3fc44a48902a41e3
+
+Package: com.tudor.quicktaps
+Name: Quick Taps
+Description: Double tap an empty spot to lock, and much more
+ Taps on the Home Screen and Lock Screen that run an action or open an app.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/quicktaps.png
+SileoDepiction: https://tudor11pm.github.io/depictions/quicktaps.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 440
+Filename: debs/com.tudor.quicktaps_1.0.0_iphoneos-arm64e.deb
+Size: 50678
+MD5sum: d4e2eb8ac9f173cf2d99a025fbe905f0
+SHA1: c71e13e574ad01c691edeb775fbb2e43027e7352
+SHA256: 7262373a2ae611dc13e7fbb6df30909ea6e7f75ef28baa90627d431cae1c4a9d
 
 Package: com.tudor.clocktweak
 Name: ClockTweak
@@ -209,14 +512,16 @@ Depends: mobilesubstrate, firmware (>= 14.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/clocktweak.png
+SileoDepiction: https://tudor11pm.github.io/depictions/clocktweak.json
 Architecture: iphoneos-arm
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 172
-Filename: debs/com.tudor.clocktweak_1.0.1_iphoneos-arm.deb
-Size: 6944
-MD5sum: 09b7f9f5083999059f3177ef15795476
-SHA1: acf1ecece4eb2c7880ac7f05a99877dacc9e7a1f
-SHA256: 5a43464fa89247200d97b277c4c4859bd7a174b4e13d203f11284c8b7dde595c
+Filename: debs/com.tudor.clocktweak_1.0.2_iphoneos-arm.deb
+Size: 6992
+MD5sum: d7b0c50db4e917ff1d74f555e06fd332
+SHA1: 845762e45af00cec249abf56e77d4a0952c676d1
+SHA256: 1fa8ad5cb0e70ffc9e5f5d4374b65d3c899bd6e9b97e5ec440931edd6f79e7c3
 
 Package: com.tudor.clocktweak
 Name: ClockTweak
@@ -225,14 +530,16 @@ Depends: mobilesubstrate, firmware (>= 15.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/clocktweak.png
+SileoDepiction: https://tudor11pm.github.io/depictions/clocktweak.json
 Architecture: iphoneos-arm64
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 172
-Filename: debs/com.tudor.clocktweak_1.0.1_iphoneos-arm64.deb
-Size: 7030
-MD5sum: 3e5babae2f846e240e1aec65fd9dfb30
-SHA1: aa0a781a6c724e6f702c452b7d43723d06c957d4
-SHA256: 6faf22cf2ade5378ea0c6cd97fd3e7398cea4f1ae1055e469bfaf9ae95d8cff8
+Filename: debs/com.tudor.clocktweak_1.0.2_iphoneos-arm64.deb
+Size: 7064
+MD5sum: 65d0104446b8f759d638287c88b16d1f
+SHA1: 8f2f7ee430cab3a9ce25e10e17124a63a59963e2
+SHA256: 2894f640511995e9be06edf4187a4d35436e6a77e77eb90b13140d571f686474
 
 Package: com.tudor.clocktweak
 Name: ClockTweak
@@ -241,68 +548,13 @@ Depends: mobilesubstrate, firmware (>= 15.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/clocktweak.png
+SileoDepiction: https://tudor11pm.github.io/depictions/clocktweak.json
 Architecture: iphoneos-arm64e
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 172
-Filename: debs/com.tudor.clocktweak_1.0.1_iphoneos-arm64e.deb
-Size: 6944
-MD5sum: 9e29e0e811d6b72f22a2fc900975ef1e
-SHA1: aefcbef2734a3dbabf6e3bccaea0d09978e6d96d
-SHA256: 1fb32d2e52af208c077b2dc8263163f7ba4c07645da5bd8bfbcb4234d4b9fc14
-
-Package: com.tudor.fantasticduo
-Name: Fantastic Duo
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticduo.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
-Architecture: iphoneos-arm
-Version: 1.0.1
-Installed-Size: 444
-Filename: debs/com.tudor.fantasticduo_1.0.1_iphoneos-arm.deb
-Size: 44292
-MD5sum: 87193c21cf549c209140283fd33a32f5
-SHA1: 13d45c35fff832ca082c0ace4cb326397c6d711c
-SHA256: 7fb0762b80e54f857444b1ba4c17480953fb599673a47f7a62f08587cc2f1469
-
-Package: com.tudor.fantasticduo
-Name: Fantastic Duo
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticduo.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
-Architecture: iphoneos-arm64
-Version: 1.0.1
-Installed-Size: 444
-Filename: debs/com.tudor.fantasticduo_1.0.1_iphoneos-arm64.deb
-Size: 44442
-MD5sum: 451864f902a4c01eb9d6f2ca9cbc9994
-SHA1: a9e77cad828d55746c28b8a0972d0e3f4c30d2a6
-SHA256: 0f2282dd98a0cbd342c5bbec0b329a8302f791fff4236f3c1ba828683472f0cb
-
-Package: com.tudor.fantasticduo
-Name: Fantastic Duo
-Description: The iPhone Duo status bar on any iPhone
- Battery, Wi-Fi and signal in one ring.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/fantasticduo.png
-SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
-Architecture: iphoneos-arm64e
-Version: 1.0.1
-Installed-Size: 444
-Filename: debs/com.tudor.fantasticduo_1.0.1_iphoneos-arm64e.deb
-Size: 44428
-MD5sum: d01f92c815f07834e2e21f6a3d14a1a6
-SHA1: 34d85440ed396f738d72cb77b7ca56d8bc8c248d
-SHA256: 3331ef9d5d725192628648963e865e7ace1e60907a7d9b6b9f0d894d89bc20e5
+Filename: debs/com.tudor.clocktweak_1.0.2_iphoneos-arm64e.deb
+Size: 7006
+MD5sum: e58ec22a26073a603e444c8133f283bd
+SHA1: a9d6977de5678154f50f313c0ce7c81068645d5f
+SHA256: d5a51dd6faeee1c14eb14b666fe2ab4502a09b9ad3b1c129dc75b6ee0dccb1aa

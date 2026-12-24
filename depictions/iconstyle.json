@@ -1,0 +1,104 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#FF7A2F",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-1.jpg",
+              "accessibilityText": "Icon Style look 1"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-2.jpg",
+              "accessibilityText": "Icon Style look 2"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-3.jpg",
+              "accessibilityText": "Icon Style look 3"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-4.jpg",
+              "accessibilityText": "Icon Style look 4"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/iconstyle-5.jpg",
+              "accessibilityText": "Icon Style look 5"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Dark, tinted, clear and neon icons for every app.\n\n- Six looks: Dark, Tinted, Clear, Smoke, Neon and Mono\n- Works on every app by itself, no theme needed\n- Any tint color\n- Neon in the color of each icon or in one color\n- Folders, dock and App Library too\n- Clock with light hands\n- Keep the original icon of the apps you choose\n- Hide app names\n- Changes show right away\n\nThe pictures are drawn with the code of the tweak, with made up apps."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Compatibility",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Rootful, Rootless, RootHide",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Version",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Released",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 24, 2026",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

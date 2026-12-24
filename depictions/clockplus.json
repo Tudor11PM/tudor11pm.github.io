@@ -19,7 +19,9 @@
           "class": "DepictionMarkdownView",
           "markdown": "ClockPlus replaces the stock Lock Screen time with a clean, typographic clock you control down to the pixel. Move it anywhere, colour every element separately, and open your Lock Screen with a greeting that knows your name."
         },
-        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionHeaderView",
           "title": "Features"
@@ -29,21 +31,84 @@
           "useRawFormat": false,
           "markdown": "- Free X and Y positioning, plus left / centre / right alignment\n- Separate colours for the time, the date and the greeting, with a built-in RGBA picker\n- Live seconds, on a toggle, plus tap the clock to reveal them for a moment\n- 24-hour time always shown with four digits (16:49, 01:00), or 12-hour with optional leading zero\n- Greeting that follows the time of day and the day of the week, using the name you set\n- Unicode date patterns, uppercase option, custom fonts, weights and letter spacing\n- Glow or drop shadow, blurred or tinted backdrop, fade-in animation\n- Most settings apply instantly, no respring needed"
         },
-        { "class": "DepictionSeparatorView" },
         {
-          "class": "DepictionTableTextView",
-          "title": "Compatibility",
-          "text": "iOS 14 and later"
+          "class": "DepictionSeparatorView"
         },
         {
-          "class": "DepictionTableTextView",
-          "title": "Jailbreaks",
-          "text": "Rootful, rootless and roothide"
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Compatibility",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Rootful, Rootless, RootHide",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
         },
         {
-          "class": "DepictionTableTextView",
-          "title": "Developer",
-          "text": "Tudor11PM"
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Version",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "1.1.0",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Released",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 24, 2026",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Developer",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Tudor11PM",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,142 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#7333FF",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-1.jpg",
+              "accessibilityText": "Glowy Wallpapers style 1"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-2.jpg",
+              "accessibilityText": "Glowy Wallpapers style 2"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-3.jpg",
+              "accessibilityText": "Glowy Wallpapers style 3"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-4.jpg",
+              "accessibilityText": "Glowy Wallpapers style 4"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-5.jpg",
+              "accessibilityText": "Glowy Wallpapers style 5"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-6.jpg",
+              "accessibilityText": "Glowy Wallpapers style 6"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-7.jpg",
+              "accessibilityText": "Glowy Wallpapers style 7"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-8.jpg",
+              "accessibilityText": "Glowy Wallpapers style 8"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-9.jpg",
+              "accessibilityText": "Glowy Wallpapers style 9"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-10.jpg",
+              "accessibilityText": "Glowy Wallpapers style 10"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-11.jpg",
+              "accessibilityText": "Glowy Wallpapers style 11"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/glowywallpapers-12.jpg",
+              "accessibilityText": "Glowy Wallpapers style 12"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Glowing live wallpapers for the Lock Screen and Home Screen.\n\n- 16 styles: Aurora, Neon Edge, Silk, Nebula, Neon Waves, Bokeh, Lava, Retro Sun, Fireflies, Neon Rain, Galaxy, Water, Honeycomb, Snow, Light Speed and Album Cover\n- Or a video from your photos\n- Surprise Me: a new style every time the screen turns on\n- Different wallpapers for Lock Screen and Home Screen\n- 14 color sets, or your own three colors\n- Follows music: faster, in the colors of the album cover\n- Gallery with live previews, no respring needed\n- Only moves while you can see it, pauses in Low Power Mode\n\nThe pictures are drawn with the code of the tweak."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Compatibility",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Rootful, Rootless, RootHide",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Version",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "1.1.0",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Released",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 24, 2026",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.0**\n\n- New name. Your settings and videos come along\n- Ten new styles: Lava, Retro Sun, Fireflies, Neon Rain, Galaxy, Water, Honeycomb, Snow, Light Speed and Album Cover\n- Gallery with live previews\n- Surprise Me\n- Your own colors, and five more color sets\n- Neon Edge follows the corners of your screen\n\n**1.0.0**\n\n- First release"
+        }
+      ]
+    }
+  ]
+}
