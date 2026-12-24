@@ -145,6 +145,120 @@ MD5sum: 343be7de54aa3ec5313074878591f4a7
 SHA1: 2edbc9694e664ec1e0bc1863b523d5a7c478b3e8
 SHA256: 4a16421a3b8aca7fcffa4a54ea30bf9396f72d1f76f01706e630afc19f6fb499
 
+Package: com.tudor.fantasticlive
+Name: Fantastic Live
+Description: Glowing live wallpapers for the Lock Screen and Home Screen
+ Six animated effects or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticlive.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticlive.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 596
+Filename: debs/com.tudor.fantasticlive_1.0.0_iphoneos-arm.deb
+Size: 81690
+MD5sum: 1b9bbea23a5b0da4e34863ebec055e2e
+SHA1: f23c107952a1014d2d8f5e6f2e9609483f11c741
+SHA256: 7da0aea94c49b61fa457679d05c7e9c1334d51b861b3711df7ea88036ae00aba
+
+Package: com.tudor.fantasticlive
+Name: Fantastic Live
+Description: Glowing live wallpapers for the Lock Screen and Home Screen
+ Six animated effects or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticlive.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticlive.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 596
+Filename: debs/com.tudor.fantasticlive_1.0.0_iphoneos-arm64.deb
+Size: 81776
+MD5sum: 5b4361ebbaaaa8cd8dc05d3a16f6c343
+SHA1: a0532590c9f91c592e17159347141bf294fac7ad
+SHA256: e3907977348e3c1888f97fc63bc28a61a175fa67157058739b5bd121a961486f
+
+Package: com.tudor.fantasticlive
+Name: Fantastic Live
+Description: Glowing live wallpapers for the Lock Screen and Home Screen
+ Six animated effects or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticlive.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticlive.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 596
+Filename: debs/com.tudor.fantasticlive_1.0.0_iphoneos-arm64e.deb
+Size: 81628
+MD5sum: 4e5717a07669838ef2294a86842481bb
+SHA1: ac24ffecd54bad02ca68501c4968bdcefdbc0c29
+SHA256: 62076e36494af740402b76e858ab2c00fed6f3115a01388af7b3cef8d26ef7ca
+
+Package: com.tudor.fantasticduo
+Name: Fantastic Duo
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticduo.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 444
+Filename: debs/com.tudor.fantasticduo_1.0.0_iphoneos-arm.deb
+Size: 44338
+MD5sum: d8a11669561f841ee3491f0707ba30e4
+SHA1: 5af23e25de4cc1aa373bc76b30e6601237fc22ba
+SHA256: f5ffb6017b7d871188b86243f355e20592199430352b3e9995e4505da1e40405
+
+Package: com.tudor.fantasticduo
+Name: Fantastic Duo
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticduo.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 444
+Filename: debs/com.tudor.fantasticduo_1.0.0_iphoneos-arm64.deb
+Size: 44450
+MD5sum: 322fd6f0da2dba924034f83388590e4b
+SHA1: 341e714bc22141851c451e385e63636cb7833a39
+SHA256: f8cb432a3cd48d320e6ae5d4841d34dfba664f37df7bf35f38ef652661213b64
+
+Package: com.tudor.fantasticduo
+Name: Fantastic Duo
+Description: The iPhone Duo status bar on any iPhone
+ Battery, Wi-Fi and signal in one ring.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fantasticduo.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fantasticduo.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 444
+Filename: debs/com.tudor.fantasticduo_1.0.0_iphoneos-arm64e.deb
+Size: 44342
+MD5sum: 7dea6aa4973339510592be8007600849
+SHA1: 4b29a70be724ad5620b2215a0f760068393c20f6
+SHA256: d88c251542fb2e792741617c54882ac59c334ab74b5866bc7011500e63f26368
+
 Package: com.tudor.clocktweak
 Name: ClockTweak
 Description: Adds seconds to the status bar clock
@@ -153,13 +267,13 @@ Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
 Architecture: iphoneos-arm
-Version: 1.0.0
+Version: 1.0.1
 Installed-Size: 172
-Filename: debs/com.tudor.clocktweak_1.0.0_iphoneos-arm.deb
-Size: 6452
-MD5sum: 0a81ef922230ac7e20f87db6cc2cdb49
-SHA1: 78d7f603eaab70375f36bf3fa766e0a18df1164c
-SHA256: affa5b28176cbcf6901600c1511c956a03d2f5d4d5b60675f31a941bbfbd4233
+Filename: debs/com.tudor.clocktweak_1.0.1_iphoneos-arm.deb
+Size: 6944
+MD5sum: 09b7f9f5083999059f3177ef15795476
+SHA1: acf1ecece4eb2c7880ac7f05a99877dacc9e7a1f
+SHA256: 5a43464fa89247200d97b277c4c4859bd7a174b4e13d203f11284c8b7dde595c
 
 Package: com.tudor.clocktweak
 Name: ClockTweak
@@ -169,13 +283,13 @@ Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 1.0.0
+Version: 1.0.1
 Installed-Size: 172
-Filename: debs/com.tudor.clocktweak_1.0.0_iphoneos-arm64.deb
-Size: 6538
-MD5sum: bf8c0c3cd2ec0d160bdcc48b595ad168
-SHA1: 98b258430d20c771409b950d2fee4660393da4e1
-SHA256: 6a2e7b28e10521490530b928148e1ca97b2ad524a32bcafe4ed12ee88b1d3786
+Filename: debs/com.tudor.clocktweak_1.0.1_iphoneos-arm64.deb
+Size: 7030
+MD5sum: 3e5babae2f846e240e1aec65fd9dfb30
+SHA1: aa0a781a6c724e6f702c452b7d43723d06c957d4
+SHA256: 6faf22cf2ade5378ea0c6cd97fd3e7398cea4f1ae1055e469bfaf9ae95d8cff8
 
 Package: com.tudor.clocktweak
 Name: ClockTweak
@@ -185,10 +299,10 @@ Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
 Architecture: iphoneos-arm64e
-Version: 1.0.0
+Version: 1.0.1
 Installed-Size: 172
-Filename: debs/com.tudor.clocktweak_1.0.0_iphoneos-arm64e.deb
-Size: 6470
-MD5sum: b6017d1caee6e47a368b56775b7ed6c0
-SHA1: 817ae00ca49f2264731544e2253fee928829ac68
-SHA256: f5870462b297f63263361f26a9f6820ac660ceba9ec3f329bff4bc1d25a1e925
+Filename: debs/com.tudor.clocktweak_1.0.1_iphoneos-arm64e.deb
+Size: 6944
+MD5sum: 9e29e0e811d6b72f22a2fc900975ef1e
+SHA1: aefcbef2734a3dbabf6e3bccaea0d09978e6d96d
+SHA256: 1fb32d2e52af208c077b2dc8263163f7ba4c07645da5bd8bfbcb4234d4b9fc14
