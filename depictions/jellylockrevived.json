@@ -1,0 +1,18 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#5A4FCF",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        { "class": "DepictionMarkdownView", "markdown": "A jelly ring on your Lock Screen. Hold it, drag to an app, let go.\n\n- Up to six slots: any app, Unlock or Flashlight\n- Ring that stretches and wobbles as you drag\n- Colour, size, position, wobble and dim settings\n- Changes apply without a respring\n\nInspired by the original JellyLock by Max Katzmann. All code is new." },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionTableTextView", "title": "Rootful", "text": "iOS 14 and later" },
+        { "class": "DepictionTableTextView", "title": "Rootless and RootHide", "text": "iOS 15 and later" },
+        { "class": "DepictionTableTextView", "title": "Version", "text": "1.0.0" }
+      ]
+    }
+  ]
+}

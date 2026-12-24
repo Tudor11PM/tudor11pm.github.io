@@ -9,6 +9,9 @@ Author: Tudor Stefan
 Section: Tweaks
 Filename: debs/com.tudor.clockplus_1.0.0-13+debug_iphoneos-arm64.deb
 Size: 250598
+MD5sum: 69128319c183f796c1fc7c764f1a7349
+SHA1: 563df5dd0b56f24663d3400949f9234dafd21418
+SHA256: 937d9d1dd06b01f3b59d262cf28dd5976c77d30d611c8368d1ba59301164f339
 
 Package: com.tudor.clockplus
 Name: ClockPlus
@@ -21,6 +24,9 @@ Author: Tudor Stefan
 Section: Tweaks
 Filename: debs/com.tudor.clockplus_1.0.0-14+debug_iphoneos-arm.deb
 Size: 250480
+MD5sum: 49de6a3e522c118ed0ad7b3554a63879
+SHA1: 9f7b20c1ff92796cfa7c164ba34140072357a71a
+SHA256: 75c7a20f17ef782e57f828663f0c3862ee070b525d42891216532a0953809a6d
 
 Package: com.tudor.hellotweak
 Name: HelloTweak
@@ -33,6 +39,9 @@ Author: Tudor Stefan
 Section: Tweaks
 Filename: debs/com.tudor.hellotweak_0.0.1-1+debug_iphoneos-arm.deb
 Size: 5718
+MD5sum: 00dfb553c4a8c70820204644ddb98670
+SHA1: 691d0a7af2dd689d989aee69319144c80ff08766
+SHA256: 2ee28862ab519d94c63abcc113d2b5528b9c809a1f67a6017b7aee34bba04357
 
 Package: com.tudor.hellotweak
 Name: HelloTweak
@@ -45,6 +54,9 @@ Author: Tudor Stefan
 Section: Tweaks
 Filename: debs/com.tudor.hellotweak_0.0.1-2+debug_iphoneos-arm64.deb
 Size: 5802
+MD5sum: e3e19fd1b62fb869e9c37220c620ec72
+SHA1: bc90c5daacbcfe4db2393ed40e569abc1c058711
+SHA256: 8803c34125bc8548da61f2872c4b4f0ee396ce5a34b6f7c3694d03a7ee1965c4
 
 Package: com.tudor.clocktweak
 Name: ClockTweak
@@ -57,3 +69,66 @@ Author: Tudor Stefan
 Section: Tweaks
 Filename: debs/com.tudor.clocktweak_0.0.1-3+debug_iphoneos-arm64.deb
 Size: 6476
+MD5sum: 11ff4474332104d6f4a88cd49c9f267f
+SHA1: acf8901dfcbd91cc48604ab562a14ea84a4e127e
+SHA256: 0c307cb314207604eac4441adb44b10cbb3ef2f53211d8019ae8a03476d20bff
+
+Package: com.tudor.jellylockrevived
+Name: JellyLock Revived
+Description: Lock Screen launcher with a jelly ring
+ Hold the ring, drag to an app, let go. Up to six apps or actions.
+ Inspired by the original JellyLock by Max Katzmann. All code is new.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/jellylockrevived.png
+SileoDepiction: https://tudor11pm.github.io/depictions/jellylockrevived.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 444
+Filename: debs/com.tudor.jellylockrevived_1.0.0_iphoneos-arm.deb
+Size: 41144
+MD5sum: cfb0c9a44881e34fcdf934ff8509864e
+SHA1: 572b4e869262b45022e65ff27ad8350b60b6571f
+SHA256: 78b1eeea48a5e4f3020471a19f66c931ca9f321e6b5b4cedd1461cad4aaca513
+
+Package: com.tudor.jellylockrevived
+Name: JellyLock Revived
+Description: Lock Screen launcher with a jelly ring
+ Hold the ring, drag to an app, let go. Up to six apps or actions.
+ Inspired by the original JellyLock by Max Katzmann. All code is new.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/jellylockrevived.png
+SileoDepiction: https://tudor11pm.github.io/depictions/jellylockrevived.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 444
+Filename: debs/com.tudor.jellylockrevived_1.0.0_iphoneos-arm64.deb
+Size: 41244
+MD5sum: 48ae9ee082d32a179c0eeb0da628f379
+SHA1: 23f2a1cd187c68668aebd075ce1e0526fa4f2983
+SHA256: 4cca3b18cc6ccfbc0b3b4a063f66de0a972c7bc463f7bbc9fee0b47cf183ad8d
+
+Package: com.tudor.jellylockrevived
+Name: JellyLock Revived
+Description: Lock Screen launcher with a jelly ring
+ Hold the ring, drag to an app, let go. Up to six apps or actions.
+ Inspired by the original JellyLock by Max Katzmann. All code is new.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/jellylockrevived.png
+SileoDepiction: https://tudor11pm.github.io/depictions/jellylockrevived.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 444
+Filename: debs/com.tudor.jellylockrevived_1.0.0_iphoneos-arm64e.deb
+Size: 41168
+MD5sum: 8ebbe1feb028b6e4bbd6c4d5190982e2
+SHA1: ff6d546205ff9fc6d99cbc0b35e8f9c25bc3b9ec
+SHA256: f348ee12bc4f79ed8b657c2c0e6fc91718a8f13ca929ee88620ecf2b156668a8
