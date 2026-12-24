@@ -1,0 +1,61 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://tudor11pm.github.io/icons/clockplus.png",
+  "tintColor": "#4A4E69",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "ClockPlus"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "A Lock Screen clock, exactly where you want it."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "ClockPlus replaces the stock Lock Screen time with a clean, typographic clock you control down to the pixel. Move it anywhere, colour every element separately, and open your Lock Screen with a greeting that knows your name."
+        },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Features"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useRawFormat": false,
+          "markdown": "- Free X and Y positioning, plus left / centre / right alignment\n- Separate colours for the time, the date and the greeting, with a built-in RGBA picker\n- Live seconds, on a toggle, plus tap the clock to reveal them for a moment\n- 24-hour time always shown with four digits (16:49, 01:00), or 12-hour with optional leading zero\n- Greeting that follows the time of day and the day of the week, using the name you set\n- Unicode date patterns, uppercase option, custom fonts, weights and letter spacing\n- Glow or drop shadow, blurred or tinted backdrop, fade-in animation\n- Most settings apply instantly, no respring needed"
+        },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 14 and later"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreaks",
+          "text": "Rootful, rootless and roothide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "Tudor11PM"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.0**\n\n- Never draws over the stock clock again\n- Keeps ticking\n- Hides correctly on Camera and passcode\n- Settings show up on rootless\n- RootHide package\n\n**1.0.0**\n\n- Initial release"
+        }
+      ]
+    }
+  ]
+}

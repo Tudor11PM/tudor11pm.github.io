@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ClockPlus</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f7f7f8; --fg:#16161a; --muted:#6b6b76; --card:#fff; --line:#e5e5ea; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e0e11; --fg:#f2f2f5; --muted:#9a9aa5; --card:#17171c; --line:#2a2a31; } }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:28px 20px 48px; background:var(--bg); color:var(--fg);
+         font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:640px; margin:0 auto; }
+  header { text-align:center; margin-bottom:28px; }
+  header img { width:96px; height:96px; border-radius:22px; display:block; margin:0 auto 14px; }
+  h1 { font-size:28px; margin:0 0 4px; letter-spacing:-0.02em; }
+  .sub { color:var(--muted); margin:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; margin:16px 0; }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted); margin:0 0 10px; }
+  ul { margin:0; padding-left:20px; }
+  li { margin:6px 0; }
+  dl { display:grid; grid-template-columns:auto 1fr; gap:6px 16px; margin:0; }
+  dt { color:var(--muted); }
+  dd { margin:0; text-align:right; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="https://tudor11pm.github.io/icons/clockplus.png" alt="ClockPlus">
+    <h1>ClockPlus</h1>
+    <p class="sub">A Lock Screen clock, exactly where you want it.</p>
+  </header>
+
+  <div class="card">
+    <p style="margin:0">ClockPlus replaces the stock Lock Screen time with a clean, typographic clock you control down to the pixel. Move it anywhere, colour every element separately, and open your Lock Screen with a greeting that knows your name.</p>
+  </div>
+
+  <div class="card">
+    <h2>Features</h2>
+    <ul>
+      <li>Free X and Y positioning, plus left / centre / right alignment</li>
+      <li>Separate colours for the time, the date and the greeting, with a built-in RGBA picker</li>
+      <li>Live seconds on a toggle, plus tap the clock to reveal them for a moment</li>
+      <li>24-hour time always shown with four digits (16:49, 01:00)</li>
+      <li>Greeting that follows the time of day and the day of the week</li>
+      <li>Unicode date patterns, custom fonts, weights and letter spacing</li>
+      <li>Glow or drop shadow, blurred or tinted backdrop, fade-in animation</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Information</h2>
+    <dl>
+      <dt>Version</dt><dd>1.0.0</dd>
+      <dt>Compatibility</dt><dd>iOS 14+</dd>
+      <dt>Jailbreaks</dt><dd>Rootful, rootless, roothide</dd>
+      <dt>Developer</dt><dd>Tudor11PM</dd>
+    </dl>
+  </div>
+</div>
+</body>
+</html>
