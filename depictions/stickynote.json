@@ -1,0 +1,92 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#E8B81E",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/stickynote-1.jpg",
+              "accessibilityText": "Sticky Note 1"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/stickynote-2.jpg",
+              "accessibilityText": "Sticky Note 2"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "A paper note on your Lock Screen.\n\n- Tick lines off with a tap\n- Every Day: the list starts over each morning, for habits and pills\n- Hold the note to move it anywhere\n- Seven papers, six kinds of writing, size and tilt\n- Fades out while a notification or the music player needs its place\n\nThe pictures are drawings."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Compatibility",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Rootful, Rootless, RootHide",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Version",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Released",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 24, 2026",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

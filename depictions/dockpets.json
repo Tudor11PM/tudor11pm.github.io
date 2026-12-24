@@ -1,0 +1,115 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#7C8CF8",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/dockpets-1.jpg",
+              "accessibilityText": "Dock Pets 1"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/dockpets-2.jpg",
+              "accessibilityText": "Dock Pets 2"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/dockpets-3.jpg",
+              "accessibilityText": "Dock Pets 3"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Little animals that live on your dock.\n\n- Ten pets: Cat, Dog, Bunny, Fox, Panda, Penguin, Duck, Dino, Ghost and Slime\n- Up to three at the same time, with names and own colors\n- They walk, sit, sleep and visit each other\n- Tap one to stroke it, hold it to pick it up and drop it\n- They dance to your music and jump when a notification comes\n- They sleep at night and when the battery is low\n- Size, speed and how lively they are\n\nThis is a test version and works without a key. Later it will cost $1.99, once.\n\nThe pets are drawn with the code of the tweak."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Compatibility",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Rootful, Rootless, RootHide",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Version",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "0.9.0",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Released",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 24, 2026",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Price",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Free during the test",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

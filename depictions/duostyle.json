@@ -77,7 +77,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "1.2.0",
+              "text": "1.2.1",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -111,7 +111,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.2.0**\n\n- Also on the Lock Screen, with a switch for it\n\n**1.1.0**\n\n- New name. Your settings come along\n- The battery percentage is gone, the ring is closed\n\n**1.0.1**\n\n- Larger, with a size setting\n\n**1.0.0**\n\n- First release"
+          "markdown": "**1.2.1**\n\n- Sits in the middle of the space next to the notch\n\n**1.2.0**\n\n- Also on the Lock Screen, with a switch for it\n\n**1.1.0**\n\n- New name. Your settings come along\n- The battery percentage is gone, the ring is closed\n\n**1.0.1**\n\n- Larger, with a size setting\n\n**1.0.0**\n\n- First release"
         }
       ]
     }
