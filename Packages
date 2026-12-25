@@ -2023,63 +2023,6 @@ MD5sum: 5b4b40ba399a475290ba9e0e73b32a45
 SHA1: 985fc1a6de6d0940fa387a8cca675c09a06fecf7
 SHA256: c768122d85e7070ed8da6477fa11b503af81cd262ec9387ca3699b7c43ff3d3c
 
-Package: com.tudor.dockpets
-Name: Dock Pets
-Description: Little animals that live on your dock
- Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/dockpets.png
-SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
-Architecture: iphoneos-arm
-Version: 0.9.1
-Installed-Size: 652
-Filename: debs/com.tudor.dockpets_0.9.1_iphoneos-arm.deb
-Size: 94694
-MD5sum: d7da8b1a31df97f5d513c945919c0b60
-SHA1: c8d985ec32176421e469de1ec89cc502a0ee857e
-SHA256: 0eb159ec9d5330f03e17366d8423b510733ff6c7754385f392d6f1ef8b870d76
-
-Package: com.tudor.dockpets
-Name: Dock Pets
-Description: Little animals that live on your dock
- Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/dockpets.png
-SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
-Architecture: iphoneos-arm64
-Version: 0.9.1
-Installed-Size: 652
-Filename: debs/com.tudor.dockpets_0.9.1_iphoneos-arm64.deb
-Size: 94592
-MD5sum: 893b3bcf5495a1ed4aa15252036b1d6f
-SHA1: 5c8cea451d71dbbfe06aac17752a5689dc85e43f
-SHA256: 2493abdee0126ba899a3878742cc64d079062366d507bfddd50734237d36604c
-
-Package: com.tudor.dockpets
-Name: Dock Pets
-Description: Little animals that live on your dock
- Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/dockpets.png
-SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
-Architecture: iphoneos-arm64e
-Version: 0.9.1
-Installed-Size: 652
-Filename: debs/com.tudor.dockpets_0.9.1_iphoneos-arm64e.deb
-Size: 94694
-MD5sum: 168fbd66cdd0c57519f348127474a05f
-SHA1: 572f1d902e72d9e99cd2d1a45f4dd9e4d660ea15
-SHA256: 21379b485e9b4c450d5073ae04d4ced4a5d331f4c18683dc412dfaf3c7ccdf79
-
 Package: com.tudor.chargeup
 Name: Charge Up
 Description: A full screen animation when you plug in
@@ -2658,3 +2601,60 @@ Size: 236848
 MD5sum: 816285b22895e4c016f02d92b3f0e795
 SHA1: 552ef4a330e8427206387eaa4ebd1fcf6a902756
 SHA256: e47a6d4ae239c580cc26e6c2fa76fdae5ddfbbd8d7289775994f8035f467ad72
+
+Package: com.tudor.dockpets
+Name: Dock Pets
+Description: Little animals that live on your dock
+ Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dockpets.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
+Architecture: iphoneos-arm
+Version: 0.9.2
+Installed-Size: 652
+Filename: debs/com.tudor.dockpets_0.9.2_iphoneos-arm.deb
+Size: 96682
+MD5sum: 802bbef754a68481824d8f9fd8744e73
+SHA1: 28e29c9eb52c127a5f13b530a28a87a42c8dff1c
+SHA256: c940d9db4cb943b7bec89b38f49cb7f4d20c1db83e15042d4d9d2c6012724d4a
+
+Package: com.tudor.dockpets
+Name: Dock Pets
+Description: Little animals that live on your dock
+ Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dockpets.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
+Architecture: iphoneos-arm64
+Version: 0.9.2
+Installed-Size: 652
+Filename: debs/com.tudor.dockpets_0.9.2_iphoneos-arm64.deb
+Size: 96840
+MD5sum: 858639f1acc783094154a4543c8bc5a5
+SHA1: a37072adac430a64defb19e27f3435d04dd0794d
+SHA256: 54ae04a834c4964835c88fe85935d9f2c285eae915191764ee810d00afd435c6
+
+Package: com.tudor.dockpets
+Name: Dock Pets
+Description: Little animals that live on your dock
+ Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dockpets.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
+Architecture: iphoneos-arm64e
+Version: 0.9.2
+Installed-Size: 652
+Filename: debs/com.tudor.dockpets_0.9.2_iphoneos-arm64e.deb
+Size: 96398
+MD5sum: ec2118c9df10d65f64f55f4975251497
+SHA1: 247ec8710ea0337c3e490638e86c8d50c182bb98
+SHA256: 55b159b4949b15b65cc69630fb3e2b78fa76e66025d5952ec2ea4819abe68331

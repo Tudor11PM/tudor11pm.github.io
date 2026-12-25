@@ -60,7 +60,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "0.9.1",
+              "text": "0.9.2",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
