@@ -15,6 +15,10 @@
             {
               "url": "https://tudor11pm.github.io/depictions/images/aod-1.jpg",
               "accessibilityText": "AOD 1"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/aod-2.jpg",
+              "accessibilityText": "AOD 2"
             }
           ]
         },
@@ -56,7 +60,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "1.0.0",
+              "text": "1.0.1",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -81,6 +85,16 @@
               "margins": "{12, 16, 12, 16}"
             }
           ]
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.1**\n\n- Only While Charging and Turn Off After use the switch of Apple itself"
         }
       ]
     }
