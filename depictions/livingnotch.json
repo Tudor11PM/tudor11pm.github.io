@@ -13,22 +13,22 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-1.jpg?4",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-1.jpg?5",
               "accessibilityText": "Living Notch 1"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-2.jpg?4",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-2.jpg?5",
               "accessibilityText": "Living Notch 2"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-3.jpg?4",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-3.jpg?5",
               "accessibilityText": "Living Notch 3"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Your notch becomes a Dynamic Island.\n\nCalls and the low battery alert grow out of it. Music, directions from Apple Maps, timers, Live Activities and recordings stay beside it, two at a time. Charging, the silent switch and headphones show up for a moment. Touch one for its app, hold it for more.\n\nAn iPhone with a Home button gets a pill of its own.\n\nThis is a test version and works without a key. Later it will cost $2.99, once."
+          "markdown": "Your notch becomes a Dynamic Island.\n\nOn iOS 17 it is the real one. Apple leaves it switched off on these iPhones, here it wakes up around the notch: calls with the time and the moving bars, Face ID in apps, music, timers, directions, Live Activities, charging, low battery, the silent switch and the volume of the ringer. Two things fit at a time. Touch one for its app, hold it for more.\n\nOn iOS 14 to 16, and on an iPhone with a Home button, Living Notch draws an island of its own.\n\nThis is a test version and works without a key. Later it will cost $2.99, once."
         },
         {
           "class": "DepictionSeparatorView"
@@ -64,7 +64,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "0.9.4",
+              "text": "0.9.5",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -117,7 +117,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**0.9.4**\n\n- Directions from Apple Maps, timers, Live Activities (iOS 17), screen and voice recordings\n- Two things at the same time, one on each side\n- A touch on the call opens the call\n- No second pill of iOS behind the clock\n- An island of its own on iPhones that only pretend to have a notch\n\n**0.9.3**\n\n- Apps open at once"
+          "markdown": "**0.9.5**\n\n- iOS 17: Apple's own Dynamic Island around the notch, with its pictures and animations\n- Face ID in apps moves up into the notch\n- The volume of the ringer is in the notch, and nothing of iOS shows up a second time\n- Time and moving bars during a call\n- Every part can be switched off\n\n**0.9.4**\n\n- Directions from Apple Maps, timers, Live Activities (iOS 17), screen and voice recordings\n- Two things at the same time, one on each side\n- A touch on the call opens the call\n- No second pill of iOS behind the clock\n- An island of its own on iPhones that only pretend to have a notch\n\n**0.9.3**\n\n- Apps open at once"
         }
       ]
     }

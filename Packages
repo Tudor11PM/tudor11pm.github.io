@@ -2776,7 +2776,7 @@ SHA256: 556e9df7f7fc41da0f16f62d95c894577f4695a0b64c45acb330ff9d653cc0a5
 Package: com.tudor.livingnotch
 Name: Living Notch
 Description: Your notch as a Dynamic Island
- Calls, directions, timers, music, recordings, charging and more grow out of the notch.
+ Calls, Face ID, directions, timers, music, charging, the silent switch and more grow out of the notch.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
@@ -2784,18 +2784,18 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm
-Version: 0.9.4
-Installed-Size: 884
-Filename: debs/com.tudor.livingnotch_0.9.4_iphoneos-arm.deb
-Size: 152070
-MD5sum: 8029ee7fae1ff5dbbc5f40c0e1015ee7
-SHA1: e036ab6d19b953e6f3be3e3a7adc84f2bd7c77bc
-SHA256: c819f58c2235d44d81417b0533451a256ba396d2e949c811c94d3ccc2fb7a71d
+Version: 0.9.5
+Installed-Size: 1144
+Filename: debs/com.tudor.livingnotch_0.9.5_iphoneos-arm.deb
+Size: 166516
+MD5sum: abdb896b81f5347c9a9902fe0a35b530
+SHA1: ee71c5f2d529a19af75f2e51f0d374c0b1b514e1
+SHA256: 89988cae969acc931d87f3755cd8153e1004e13a73130bed8bead7e0dbcceee7
 
 Package: com.tudor.livingnotch
 Name: Living Notch
 Description: Your notch as a Dynamic Island
- Calls, directions, timers, music, recordings, charging and more grow out of the notch.
+ Calls, Face ID, directions, timers, music, charging, the silent switch and more grow out of the notch.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
@@ -2803,18 +2803,18 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm64
-Version: 0.9.4
-Installed-Size: 884
-Filename: debs/com.tudor.livingnotch_0.9.4_iphoneos-arm64.deb
-Size: 152740
-MD5sum: fa91331e9e35dc02c6383e6f5294416a
-SHA1: fa26eac1fd4d7337d181d46603c4f6e3e79f8a17
-SHA256: a17a5c1bacc9f1e3be126b4974a27b9c2b46f91ac7bb0f3f2ae551d5f14e2f04
+Version: 0.9.5
+Installed-Size: 1144
+Filename: debs/com.tudor.livingnotch_0.9.5_iphoneos-arm64.deb
+Size: 166672
+MD5sum: b0cdde052274dc5643310aaaefd9bc96
+SHA1: 15c4cdb5a624d5f46ae3a92a89c3fe86bb0c8569
+SHA256: eafd7781907b57d22d1bda8ff34bf75f44bf4eb57a69e95ad2ae5ae72a574262
 
 Package: com.tudor.livingnotch
 Name: Living Notch
 Description: Your notch as a Dynamic Island
- Calls, directions, timers, music, recordings, charging and more grow out of the notch.
+ Calls, Face ID, directions, timers, music, charging, the silent switch and more grow out of the notch.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
@@ -2822,13 +2822,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm64e
-Version: 0.9.4
-Installed-Size: 884
-Filename: debs/com.tudor.livingnotch_0.9.4_iphoneos-arm64e.deb
-Size: 152172
-MD5sum: ce9010cf7b741801709d6254ad6e73fe
-SHA1: b96ef8158c93b759493b6bd3c5d4659bb6678b12
-SHA256: c7dc4b39fa471a3bb2cd428da4ceba4b27ac7e2769c9947fec90f06225362c5b
+Version: 0.9.5
+Installed-Size: 1144
+Filename: debs/com.tudor.livingnotch_0.9.5_iphoneos-arm64e.deb
+Size: 167232
+MD5sum: 54a98f4eb7b4fd71ce18e9e8bf1e8308
+SHA1: 17d386e3a3af24568c351e53097e2b1dba422ed7
+SHA256: 164f5168ea67df783241816ea28fcb290b79be26efa0622208ec8065b9025b63
 
 Package: com.tudor.aod
 Name: AOD
@@ -2841,13 +2841,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/aod.png
 SileoDepiction: https://tudor11pm.github.io/depictions/aod.json
 Architecture: iphoneos-arm
-Version: 1.0.1
-Installed-Size: 384
-Filename: debs/com.tudor.aod_1.0.1_iphoneos-arm.deb
-Size: 42562
-MD5sum: d201c6968c3e483d1a0920930a1bf90b
-SHA1: ebd81f116ce15ae199550c4486a384be0ee64557
-SHA256: 8af709b00c68512fe58148658ef06570c4ce6b4ed71dfaf6bc2429e525023e37
+Version: 1.0.2
+Installed-Size: 420
+Filename: debs/com.tudor.aod_1.0.2_iphoneos-arm.deb
+Size: 48376
+MD5sum: 2afdffcab0baf06975d16e2f017db2a3
+SHA1: 2c0d8721c2197d5c8e364fe02edb8818c2260d2d
+SHA256: 2f5b4c2816778dbf7360ae6fe4efb7350797746be5fb3c3def5f0288c249e621
 
 Package: com.tudor.aod
 Name: AOD
@@ -2860,13 +2860,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/aod.png
 SileoDepiction: https://tudor11pm.github.io/depictions/aod.json
 Architecture: iphoneos-arm64
-Version: 1.0.1
-Installed-Size: 384
-Filename: debs/com.tudor.aod_1.0.1_iphoneos-arm64.deb
-Size: 42680
-MD5sum: 711cc40cc316e0b812ed7fec074c073e
-SHA1: 06c215ea1189677316255a988073e510bf2820a3
-SHA256: 40af641841fbc0a70482b30ecfc0ec75d5f9a62de3b7fb2407c2ebf3eb2e4884
+Version: 1.0.2
+Installed-Size: 420
+Filename: debs/com.tudor.aod_1.0.2_iphoneos-arm64.deb
+Size: 48478
+MD5sum: 1d42a67470e0088067f818de05ab36fe
+SHA1: 6e766ec4d84d5fd88688bc4dea91e1d75139aed9
+SHA256: 8dbcfc382935bdd37183075930f18b8a5afc3290ecac79263aae0910e2abafab
 
 Package: com.tudor.aod
 Name: AOD
@@ -2879,10 +2879,10 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/aod.png
 SileoDepiction: https://tudor11pm.github.io/depictions/aod.json
 Architecture: iphoneos-arm64e
-Version: 1.0.1
-Installed-Size: 384
-Filename: debs/com.tudor.aod_1.0.1_iphoneos-arm64e.deb
-Size: 42636
-MD5sum: 60209d8e718950e306b1d864c3063544
-SHA1: 052adb7d8904b24c8f292bfe68ca4781d4478a94
-SHA256: f65f0f1a3bd932b47ff56401b99a2b45798f69488e962f67949414bf61f3ebb7
+Version: 1.0.2
+Installed-Size: 420
+Filename: debs/com.tudor.aod_1.0.2_iphoneos-arm64e.deb
+Size: 48400
+MD5sum: 49746225c2652ee86e2c0904d346ae1b
+SHA1: 318b501d47c2f966d2bd2cce76880911975a0a1d
+SHA256: a32e5eb1def1433565da365a067d0b72f3172de9dfde7b627240b1e825b8c93f

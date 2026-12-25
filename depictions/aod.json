@@ -13,18 +13,18 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/aod-1.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/aod-1.jpg?2",
               "accessibilityText": "AOD 1"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/aod-2.jpg",
+              "url": "https://tudor11pm.github.io/depictions/images/aod-2.jpg?2",
               "accessibilityText": "AOD 2"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "The Always-On Display of the iPhone Pro, on iPhones that never got it.\n\nIt is Apple's own: the Lock Screen dims and stays, with the clock, your widgets, notifications, music and wallpaper. Lift the iPhone, touch it or press the side button and it is back.\n\nNeeds iOS 16 or later and looks best on an OLED display. It costs more battery than on a Pro, so it can also run only while charging, or turn off by itself."
+          "markdown": "The Always-On Display of the iPhone Pro, on iPhones that never got it.\n\nIt is Apple's own: the Lock Screen turns dark and stays, with the clock, your widgets, notifications and music. Keep your wallpaper or make it black. Lift the iPhone, touch it or press the side button and it is back.\n\nSnow and live wallpapers of other tweaks turn dark with it and go on. Needs iOS 16 or later and looks best on an OLED display. It costs more battery than on a Pro, so it can also run only while charging, or turn off by itself."
         },
         {
           "class": "DepictionSeparatorView"
@@ -60,7 +60,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "1.0.1",
+              "text": "1.0.2",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -94,7 +94,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0.1**\n\n- Only While Charging and Turn Off After use the switch of Apple itself"
+          "markdown": "**1.0.2**\n\n- The display itself gets darker now, slowly, like on a Pro\n- Background: your wallpaper or black\n- Wallpapers of other tweaks turn dark too, and their snow goes on\n- No second home bar for those who hide it\n\n**1.0.1**\n\n- Only While Charging and Turn Off After use the switch of Apple itself"
         }
       ]
     }
