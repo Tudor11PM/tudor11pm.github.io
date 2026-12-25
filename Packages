@@ -2088,3 +2088,459 @@ Size: 1523742
 MD5sum: d55733888c3aa067d2e46c0bbd5f8816
 SHA1: 9b14ec4d9b474a835e46d09139f5bcf10cabe200
 SHA256: cdd548f01e5f33b025a7d9495da905b55201872709f3107a9c9bef0e5d558fcf
+
+Package: com.tudor.loosechange
+Name: Loose Change
+Description: What was in your pocket, on the Lock Screen
+ Coins, a button, a marble. They slide around when you tilt the iPhone.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/loosechange.png
+SileoDepiction: https://tudor11pm.github.io/depictions/loosechange.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 492
+Filename: debs/com.tudor.loosechange_1.0.0_iphoneos-arm.deb
+Size: 69338
+MD5sum: 841d71b5751253329eb7a5015e781fc4
+SHA1: ca34d8eeecda61551967e144f6dc09ddf1e33510
+SHA256: d39adf38a47090223f44f6c4001a3e33ee9f37de1b9e1a723f3b786b07948eb4
+
+Package: com.tudor.loosechange
+Name: Loose Change
+Description: What was in your pocket, on the Lock Screen
+ Coins, a button, a marble. They slide around when you tilt the iPhone.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/loosechange.png
+SileoDepiction: https://tudor11pm.github.io/depictions/loosechange.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 492
+Filename: debs/com.tudor.loosechange_1.0.0_iphoneos-arm64.deb
+Size: 69526
+MD5sum: 9f0c7a6889045a9b2c2a4b116b7231c7
+SHA1: 133e989bf11fd639225daabc2f9246a01d08d20d
+SHA256: abc643b8fcebf53fe6288d971efe7da23776dc2a0d8da75d3079730f07058621
+
+Package: com.tudor.loosechange
+Name: Loose Change
+Description: What was in your pocket, on the Lock Screen
+ Coins, a button, a marble. They slide around when you tilt the iPhone.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/loosechange.png
+SileoDepiction: https://tudor11pm.github.io/depictions/loosechange.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 492
+Filename: debs/com.tudor.loosechange_1.0.0_iphoneos-arm64e.deb
+Size: 69388
+MD5sum: 21cc735003f87524f697a28447f20834
+SHA1: 70b96f700c1f407e616d542cc7e76d25e90cc2e2
+SHA256: d7f13ee038122e53e927a7ce437fb690ddc613b8d1c4150bec4ff5979e728d9b
+
+Package: com.tudor.bubblewrap
+Name: Bubble Wrap
+Description: A piece of bubble wrap for the Lock Screen
+ Pop it while you wait. There is always a new piece.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/bubblewrap.png
+SileoDepiction: https://tudor11pm.github.io/depictions/bubblewrap.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 496
+Filename: debs/com.tudor.bubblewrap_1.0.0_iphoneos-arm.deb
+Size: 72634
+MD5sum: 009b8711378dc894b01b141b0ed1aa6d
+SHA1: 870baa3c06ff240bcc3e4c5b6736ed2b1497a2be
+SHA256: bd571adb63e08d5deb7f2138855c65c5499fbb5aab37083ea09259c76a089e4c
+
+Package: com.tudor.bubblewrap
+Name: Bubble Wrap
+Description: A piece of bubble wrap for the Lock Screen
+ Pop it while you wait. There is always a new piece.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/bubblewrap.png
+SileoDepiction: https://tudor11pm.github.io/depictions/bubblewrap.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 496
+Filename: debs/com.tudor.bubblewrap_1.0.0_iphoneos-arm64.deb
+Size: 72606
+MD5sum: c0dfa69f356e28357d84f0b8e62717c3
+SHA1: bb8dc099f0457cd986dea62c4701621c4bbebd36
+SHA256: e55f210850d41a4238d73d0a63334400e3bba315c33186ac1f506c9ed1d1262d
+
+Package: com.tudor.bubblewrap
+Name: Bubble Wrap
+Description: A piece of bubble wrap for the Lock Screen
+ Pop it while you wait. There is always a new piece.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/bubblewrap.png
+SileoDepiction: https://tudor11pm.github.io/depictions/bubblewrap.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 496
+Filename: debs/com.tudor.bubblewrap_1.0.0_iphoneos-arm64e.deb
+Size: 72506
+MD5sum: 2e2a2e5aad8aab3380c7f576a74073cf
+SHA1: 612118e1c756c0653ed87186d13a7a39a616acb3
+SHA256: 8ff3fbd57cf0e65be2dfc592c583a01a90549031bcaa2ea1a60920cdbf480434
+
+Package: com.tudor.fortune
+Name: Fortune
+Description: One fortune cookie a day, on the Lock Screen
+ Tap it, it breaks, and there is a slip in it. The next one comes tomorrow.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fortune.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fortune.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.fortune_1.0.0_iphoneos-arm.deb
+Size: 69504
+MD5sum: 8cb93822873d712942f24abfe4f69537
+SHA1: bab1865b525bd3e82627d83407afcbd5d1444e49
+SHA256: 2a0f9904ac555b4bfb246059684a9fc66dd725a47ebf421a3c70ca53a267438c
+
+Package: com.tudor.fortune
+Name: Fortune
+Description: One fortune cookie a day, on the Lock Screen
+ Tap it, it breaks, and there is a slip in it. The next one comes tomorrow.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fortune.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fortune.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.fortune_1.0.0_iphoneos-arm64.deb
+Size: 69604
+MD5sum: 21f1117d8a5198e0f6a2c03265bac639
+SHA1: 2b7cb7ff979042cdf4ed3710200521c6795ef5ee
+SHA256: 1813e0145a1d1dae7a92f8634ab3b86c49ca6b92427b61d19da55771f737e2f4
+
+Package: com.tudor.fortune
+Name: Fortune
+Description: One fortune cookie a day, on the Lock Screen
+ Tap it, it breaks, and there is a slip in it. The next one comes tomorrow.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fortune.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fortune.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.fortune_1.0.0_iphoneos-arm64e.deb
+Size: 69576
+MD5sum: f24924f41ac07e54e074c69924930bd2
+SHA1: 2f60aa5b3988f4fd628ff79c359228d19d240af6
+SHA256: a13f0e61cde6e3c2f03d894ffdfa938cb94a94c859ad849014ca2b51a671528f
+
+Package: com.tudor.snowglobe
+Name: Snow Globe
+Description: Shake the iPhone and it snows
+ A glass globe on the Lock Screen, with a cabin, a town, a fox or a lighthouse in it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/snowglobe.png
+SileoDepiction: https://tudor11pm.github.io/depictions/snowglobe.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.snowglobe_1.0.0_iphoneos-arm.deb
+Size: 68752
+MD5sum: 240d8f70c311a8725cf6f8a7daba0420
+SHA1: fcd6b42bd6ba9876f3f949c19f905ab1611d25a1
+SHA256: 687f201afd0bbe26fae60da55cb77c9d49435a4fde50d6a208e145dcb22864a8
+
+Package: com.tudor.snowglobe
+Name: Snow Globe
+Description: Shake the iPhone and it snows
+ A glass globe on the Lock Screen, with a cabin, a town, a fox or a lighthouse in it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/snowglobe.png
+SileoDepiction: https://tudor11pm.github.io/depictions/snowglobe.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.snowglobe_1.0.0_iphoneos-arm64.deb
+Size: 68870
+MD5sum: 0f3093ffd1f1c5b744bb9fde7be5eb6a
+SHA1: c817d9446d10f7687ab6e98fb2161a4126f06b51
+SHA256: ee545a5c3cb001cd77dbe377b046da95e729b68baedd8ec1c83ad7d53095c992
+
+Package: com.tudor.snowglobe
+Name: Snow Globe
+Description: Shake the iPhone and it snows
+ A glass globe on the Lock Screen, with a cabin, a town, a fox or a lighthouse in it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/snowglobe.png
+SileoDepiction: https://tudor11pm.github.io/depictions/snowglobe.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.snowglobe_1.0.0_iphoneos-arm64e.deb
+Size: 68692
+MD5sum: 620dc8f5d16e54b0853f78f42aa4f325
+SHA1: d2540c2dea5f472ff54749802465686a5a931f6a
+SHA256: c63d78589f552d8f37ab211d000f0827e7f1eadcbfbc246de0241fa2d789cee3
+
+Package: com.tudor.housefly
+Name: Housefly
+Description: There is a fly on your screen
+ It walks around, cleans its legs and is gone before your finger is there. Also as a ladybird, a bee or a moth.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/housefly.png
+SileoDepiction: https://tudor11pm.github.io/depictions/housefly.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 512
+Filename: debs/com.tudor.housefly_1.0.0_iphoneos-arm.deb
+Size: 65586
+MD5sum: b9207da16d132a87b526dbc38813506c
+SHA1: a040ab96e55fb4c743701da574a25a11b144caa5
+SHA256: d262453ed14cf9363e3892823bf1e9198884c0e77d100d2e3835530cad5d08fb
+
+Package: com.tudor.housefly
+Name: Housefly
+Description: There is a fly on your screen
+ It walks around, cleans its legs and is gone before your finger is there. Also as a ladybird, a bee or a moth.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/housefly.png
+SileoDepiction: https://tudor11pm.github.io/depictions/housefly.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 512
+Filename: debs/com.tudor.housefly_1.0.0_iphoneos-arm64.deb
+Size: 65754
+MD5sum: 5731ee43be8eaf0f8489ea875758b353
+SHA1: da537ae08cd67b8decf590683ac76be94ef05d54
+SHA256: 70ca0a94868ee8f0575d7bead0208b520d5cf8df2d51ad944e3b6c0394b9719e
+
+Package: com.tudor.housefly
+Name: Housefly
+Description: There is a fly on your screen
+ It walks around, cleans its legs and is gone before your finger is there. Also as a ladybird, a bee or a moth.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/housefly.png
+SileoDepiction: https://tudor11pm.github.io/depictions/housefly.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 512
+Filename: debs/com.tudor.housefly_1.0.0_iphoneos-arm64e.deb
+Size: 65634
+MD5sum: e201ea90c6d49e660bc7c13687ac269a
+SHA1: e619b05cf606ccfc0b3698f04f8e74628e4e88a7
+SHA256: df6207d9ce672c4cdc72b3b2b556221c46d1244b694713eadbe87220237b9d81
+
+Package: com.tudor.shelf
+Name: Shelf
+Description: Your dock is a shelf
+ Oak, walnut, marble, steel, brick, glass or an old plank. The icons stand on it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/shelf.png
+SileoDepiction: https://tudor11pm.github.io/depictions/shelf.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.shelf_1.0.0_iphoneos-arm.deb
+Size: 47480
+MD5sum: ac7847cb2550dddd229964303e6e10bc
+SHA1: 7972804669974ae23ac8e7324db48ff56956599c
+SHA256: db82d55f14afa5ddb93dcca05b07940da0857ffc8c74b949f507b7eab34ad2ae
+
+Package: com.tudor.shelf
+Name: Shelf
+Description: Your dock is a shelf
+ Oak, walnut, marble, steel, brick, glass or an old plank. The icons stand on it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/shelf.png
+SileoDepiction: https://tudor11pm.github.io/depictions/shelf.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.shelf_1.0.0_iphoneos-arm64.deb
+Size: 47570
+MD5sum: 5bdc4918b8c62a47a094cf1f2acb6eed
+SHA1: f757f9ba3245e1673735f5f397514a3df34a0fa0
+SHA256: 15444b2724b98df15f32600f6c1ac76714d69fb329e01a33c8cea07ebad18d63
+
+Package: com.tudor.shelf
+Name: Shelf
+Description: Your dock is a shelf
+ Oak, walnut, marble, steel, brick, glass or an old plank. The icons stand on it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/shelf.png
+SileoDepiction: https://tudor11pm.github.io/depictions/shelf.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.shelf_1.0.0_iphoneos-arm64e.deb
+Size: 47464
+MD5sum: b2f20493a85caf54279981b640971015
+SHA1: f9cc7f9e29feeb483e9472441acc9e0e44c60bd6
+SHA256: ee102694181cd4892b7610028d067cb226780432054bdc2aa6805ae09c1b6c86
+
+Package: com.tudor.knob
+Name: Knob
+Description: The volume is a knob
+ It comes in from the edge, next to the buttons, and turns while you press them.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/knob.png
+SileoDepiction: https://tudor11pm.github.io/depictions/knob.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.knob_1.0.0_iphoneos-arm.deb
+Size: 55514
+MD5sum: 8350333be7462782081d20b87d788f0a
+SHA1: 9de55f861aea25e62a866d163eaf1db97a724afe
+SHA256: 428b6d2d3ead1f7f11e401d18900cd0f7798e88a01863b50b5c783e3a2ebe887
+
+Package: com.tudor.knob
+Name: Knob
+Description: The volume is a knob
+ It comes in from the edge, next to the buttons, and turns while you press them.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/knob.png
+SileoDepiction: https://tudor11pm.github.io/depictions/knob.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.knob_1.0.0_iphoneos-arm64.deb
+Size: 55626
+MD5sum: fd473e80e2af624eac180785f49883f5
+SHA1: 1dea898638c00ae502793654417a8dd9ef4f2cf4
+SHA256: 1d7c70d8da90171709ecc32bc66e3c40edcbe53d2b5561da3d280c465c5b5b76
+
+Package: com.tudor.knob
+Name: Knob
+Description: The volume is a knob
+ It comes in from the edge, next to the buttons, and turns while you press them.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/knob.png
+SileoDepiction: https://tudor11pm.github.io/depictions/knob.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.knob_1.0.0_iphoneos-arm64e.deb
+Size: 55516
+MD5sum: 8f4666b764a3b842aedcdeaaa1679898
+SHA1: 5c2a68fbc5a1a8a16d98f99fee38383a1233532c
+SHA256: 404d1f3f3a66384f11686c1aca689f86cf3c4f109ccfe7612c5bdd3ce1bb4ce9
+
+Package: com.tudor.typewriter
+Name: Typewriter
+Description: Other keys for your passcode
+ Typewriter keys, a calculator, the wheels of an old meter, wooden blocks or arcade buttons.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/typewriter.png
+SileoDepiction: https://tudor11pm.github.io/depictions/typewriter.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.typewriter_1.0.0_iphoneos-arm.deb
+Size: 54518
+MD5sum: fa11b158119a3a433f13fd47c266529b
+SHA1: bd6262452f81e53df4b990df5bed3bf4556ddfc4
+SHA256: 4892e36c460cfaaada4837dfe077894b46366154aaef4de919bf2f32aa483d76
+
+Package: com.tudor.typewriter
+Name: Typewriter
+Description: Other keys for your passcode
+ Typewriter keys, a calculator, the wheels of an old meter, wooden blocks or arcade buttons.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/typewriter.png
+SileoDepiction: https://tudor11pm.github.io/depictions/typewriter.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.typewriter_1.0.0_iphoneos-arm64.deb
+Size: 54592
+MD5sum: 18f4608f488722161840f3caee1172f0
+SHA1: 5efdbfc66f444d4017578ac2779c1806bce73d97
+SHA256: c16b483be1497ec71033131bf5c565d05d72e99efbc7246b782f0548d6378fcc
+
+Package: com.tudor.typewriter
+Name: Typewriter
+Description: Other keys for your passcode
+ Typewriter keys, a calculator, the wheels of an old meter, wooden blocks or arcade buttons.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/typewriter.png
+SileoDepiction: https://tudor11pm.github.io/depictions/typewriter.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.tudor.typewriter_1.0.0_iphoneos-arm64e.deb
+Size: 54480
+MD5sum: 0b5b68e0d42676df382593d30ebbf539
+SHA1: 04a43d4a6f3722ac523b71a17ef7c9b4753bc5bb
+SHA256: dd931519d28e148f2239ad2afcda43a763d575258ba5c1515a8d7eacac78ba4e
