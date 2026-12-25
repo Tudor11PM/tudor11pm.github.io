@@ -2829,3 +2829,60 @@ Size: 93772
 MD5sum: 838be71c6bcbdffb47334471ecd54e0f
 SHA1: c687312b3d548c6563c0596b17dadece8625c386
 SHA256: 556e9df7f7fc41da0f16f62d95c894577f4695a0b64c45acb330ff9d653cc0a5
+
+Package: com.tudor.aod
+Name: AOD
+Description: The Always-On Display of the iPhone
+ The Lock Screen stays there, dimmed, with the clock, widgets, notifications and wallpaper. The one that Apple made, on iPhones that never got it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/aod.png
+SileoDepiction: https://tudor11pm.github.io/depictions/aod.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 384
+Filename: debs/com.tudor.aod_1.0.0_iphoneos-arm.deb
+Size: 42084
+MD5sum: bf4b1696661ffe58e85a14a2adf96ee4
+SHA1: 9c714f9124c037f38e1837f8f7681833d1229dd6
+SHA256: 605886c993f0b7f27cd6f4603fc6164c1cc8b3302746d8a3584e9d1c66d26a29
+
+Package: com.tudor.aod
+Name: AOD
+Description: The Always-On Display of the iPhone
+ The Lock Screen stays there, dimmed, with the clock, widgets, notifications and wallpaper. The one that Apple made, on iPhones that never got it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/aod.png
+SileoDepiction: https://tudor11pm.github.io/depictions/aod.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 384
+Filename: debs/com.tudor.aod_1.0.0_iphoneos-arm64.deb
+Size: 42158
+MD5sum: a5787f1cd17b660bd09812529ed891b8
+SHA1: 42b9891ff29a272fa670188bd63196b94e27fef7
+SHA256: 1d56a13a6827e91e62099b60bab7c633bfc2c91202ae3d0045cd4838dbad3ed2
+
+Package: com.tudor.aod
+Name: AOD
+Description: The Always-On Display of the iPhone
+ The Lock Screen stays there, dimmed, with the clock, widgets, notifications and wallpaper. The one that Apple made, on iPhones that never got it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/aod.png
+SileoDepiction: https://tudor11pm.github.io/depictions/aod.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 384
+Filename: debs/com.tudor.aod_1.0.0_iphoneos-arm64e.deb
+Size: 42106
+MD5sum: 0c33b2f8278582e0688cdcca8476cb6a
+SHA1: 8afbaba7d9e4d72928693b02984a455d2a1fb432
+SHA256: fdf2e48859c06ae5d02e875d1dfe2840f954baecc9156c23693e603f05f8372e
