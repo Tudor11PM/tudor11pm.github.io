@@ -7,7 +7,7 @@ permissions:
 concurrency: { group: lab, cancel-in-progress: true }
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 175
     steps:
       - uses: actions/checkout@v4
