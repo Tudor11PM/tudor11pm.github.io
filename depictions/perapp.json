@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Every app gets its own settings while it is open. When you leave it, everything goes back.\n\nBrightness, volume, rotation, dark mode, Low Power Mode, Night Shift and never dim. Change something in such an app and it remembers.\n\nThis is a test version and works without a key. Later it will cost $2.49, once.\n\nThe pictures are drawings."
+          "markdown": "Every app gets its own settings while it is open. When you leave it, everything goes back.\n\nBrightness, volume, rotation, dark mode, Low Power Mode, Night Shift and never dim. Change something in such an app and it remembers.\n\nThis is a test version and works without a key. Later it will cost $2.49, once."
         },
         {
           "class": "DepictionSeparatorView"

@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Your own hello after every jailbreak.\n\nYour text, written by hand, with a chime. Once after a jailbreak or after every respring. Tap the screen to skip it.\n\nThe pictures are drawings."
+          "markdown": "Your own hello after every jailbreak.\n\nYour text, written by hand, with a chime. Once after a jailbreak or after every respring. Tap the screen to skip it."
         },
         {
           "class": "DepictionSeparatorView"

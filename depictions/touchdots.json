@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Shows your fingers in screen recordings.\n\nA dot under every finger, only while you record or always. Glass, solid or ring, in any color and size.\n\nThe pictures are drawings."
+          "markdown": "Shows your fingers in screen recordings.\n\nA dot under every finger, only while you record or always. Glass, solid or ring, in any color and size."
         },
         {
           "class": "DepictionSeparatorView"

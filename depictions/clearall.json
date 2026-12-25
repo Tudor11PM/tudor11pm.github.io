@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Closes every app with one tap.\n\nA button in the app switcher. The app that plays music stays open, and so do the ones on your list.\n\nThe pictures are drawings."
+          "markdown": "Closes every app with one tap.\n\nA button in the app switcher. The app that plays music stays open, and so do the ones on your list."
         },
         {
           "class": "DepictionSeparatorView"

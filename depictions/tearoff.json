@@ -24,7 +24,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A calendar block for your Lock Screen. In the morning yesterday's page is still on it. Pull it down and it comes off.\n\nToday's page stays on, you can only look under it. The block gets thinner until New Year, and if you were away for a week, the whole week falls at once.\n\nFour kinds of paper, four bindings, any size. Hold the block to move it. It steps aside for notifications.\n\nThe pictures are drawings, not screenshots."
+          "markdown": "A calendar block for your Lock Screen. In the morning yesterday's page is still on it. Pull it down and it comes off.\n\nToday's page stays on, you can only look under it. The block gets thinner until New Year, and if you were away for a week, the whole week falls at once.\n\nFour kinds of paper, four bindings, any size. Hold the block to move it. It steps aside for notifications."
         },
         {
           "class": "DepictionSeparatorView"

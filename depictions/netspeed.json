@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Download and upload speed in the status bar.\n\nBoth or one of them, in bytes or bits. It hides when nothing happens. It also counts what you used today and in the last 30 days.\n\nThe pictures are drawings."
+          "markdown": "Download and upload speed in the status bar.\n\nBoth or one of them, in bytes or bits. It hides when nothing happens. It also counts what you used today and in the last 30 days."
         },
         {
           "class": "DepictionSeparatorView"

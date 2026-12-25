@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Color for clock, signal, Wi-Fi and battery in the status bar.\n\nA gradient, a rainbow, the color of the battery level, or one color for each icon. Black icons of bright apps stay readable.\n\nThe pictures are drawings."
+          "markdown": "Color for clock, signal, Wi-Fi and battery in the status bar.\n\nA gradient, a rainbow, the color of the battery level, or one color for each icon. Black icons of bright apps stay readable."
         },
         {
           "class": "DepictionSeparatorView"

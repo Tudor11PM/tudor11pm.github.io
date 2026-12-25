@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Face ID, Touch ID or a PIN for the apps you choose.\n\nAn app stays covered however it is opened, and it is hidden in the app switcher. Settings and Phone can never be locked, so you cannot lock yourself out.\n\nThis is a test version and works without a key. Later it will cost $2.99, once.\n\nThe pictures are drawings."
+          "markdown": "Face ID, Touch ID or a PIN for the apps you choose.\n\nAn app stays covered however it is opened, and it is hidden in the app switcher. Settings and Phone can never be locked, so you cannot lock yourself out.\n\nThis is a test version and works without a key. Later it will cost $2.99, once."
         },
         {
           "class": "DepictionSeparatorView"

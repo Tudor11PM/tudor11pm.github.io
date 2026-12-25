@@ -20,7 +20,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A paper note on your Lock Screen.\n\nTick lines off with a tap. In Every Day mode the list starts over each morning. Hold the note to move it.\n\nThe pictures are drawings."
+          "markdown": "A paper note on your Lock Screen.\n\nTick lines off with a tap. In Every Day mode the list starts over each morning. Hold the note to move it."
         },
         {
           "class": "DepictionSeparatorView"

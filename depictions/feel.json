@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Vibrations and sounds for what you touch.\n\nUnlock, passcode keys, apps, folders, pages and Control Center. Six kinds of vibration and five sounds, with strength and loudness.\n\nThe pictures are drawings."
+          "markdown": "Vibrations and sounds for what you touch.\n\nUnlock, passcode keys, apps, folders, pages and Control Center. Six kinds of vibration and five sounds, with strength and loudness."
         },
         {
           "class": "DepictionSeparatorView"

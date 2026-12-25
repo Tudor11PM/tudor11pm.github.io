@@ -24,7 +24,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Other keys for your passcode: typewriter, calculator, the wheels of an old meter, wooden blocks or arcade buttons.\n\nOnly the looks change. iOS still does everything with the passcode, the tweak never sees it.\n\nThe pictures are drawings, not screenshots."
+          "markdown": "Other keys for your passcode: typewriter, calculator, the wheels of an old meter, wooden blocks or arcade buttons.\n\nOnly the looks change. iOS still does everything with the passcode, the tweak never sees it."
         },
         {
           "class": "DepictionSeparatorView"

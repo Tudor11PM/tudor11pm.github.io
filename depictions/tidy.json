@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "17 switches for the things you never look at. No respring needed.\n\nDock background, app names, red badges, page dots, flashlight and camera on the Lock Screen, the home bar and more.\n\nThe pictures are drawings."
+          "markdown": "17 switches for the things you never look at. No respring needed.\n\nDock background, app names, red badges, page dots, flashlight and camera on the Lock Screen, the home bar and more."
         },
         {
           "class": "DepictionSeparatorView"

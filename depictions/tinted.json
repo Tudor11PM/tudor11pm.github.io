@@ -20,7 +20,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Notifications in the color of their app.\n\nIt finds the color in the icon by itself. Four styles, or one color of your own for all of them.\n\nThis is a test version and works without a key. Later it will cost $1.99, once.\n\nThe pictures are drawings."
+          "markdown": "Notifications in the color of their app.\n\nIt finds the color in the icon by itself. Four styles, or one color of your own for all of them.\n\nThis is a test version and works without a key. Later it will cost $1.99, once."
         },
         {
           "class": "DepictionSeparatorView"

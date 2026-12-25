@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Round screen corners for iPhones with a Home button.\n\nThe same curve that Apple uses, on every screen. As round as you like, in black, white or your own color.\n\nThe pictures are drawings."
+          "markdown": "Round screen corners for iPhones with a Home button.\n\nThe same curve that Apple uses, on every screen. As round as you like, in black, white or your own color."
         },
         {
           "class": "DepictionSeparatorView"
