@@ -36,5 +36,6 @@ if [ -d lab ]; then # tries them in the iPhone simulator, pictures and logs go i
   du -sh "$W/res"
 fi
 cd "$root"
+[ "$(du -sm "$W/res" | cut -f1)" -gt 90 ] && find "$W/res" \( -name '*.mp4' -o -name '*.m4v' \) -delete # a film is not worth the round
 tar -czf - -C "$W/res" . | "$O" cms -encrypt -binary -aes-256-cbc -outform DER -out "$W/answer/result.bin" me.pem
 echo "$run done" > "$W/answer/state.txt"; ls -la "$W/answer"; answer "done"
