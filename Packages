@@ -2716,63 +2716,6 @@ MD5sum: 88d807c537b026e1f84ce4c2c431afed
 SHA1: a88746d5f0bb1a2507478825bb1cdb08cb07b28b
 SHA256: a297e6ef1a0289b54cd76b5b4533eae525ff4adf2fbe9b17371433bc4e419510
 
-Package: com.tudor.freight
-Name: Freight
-Description: Your notifications come by train
- A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/freight.png
-SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
-Architecture: iphoneos-arm
-Version: 0.9.0
-Installed-Size: 628
-Filename: debs/com.tudor.freight_0.9.0_iphoneos-arm.deb
-Size: 93238
-MD5sum: de41cafc4335f843bb4965c896546179
-SHA1: b5862c9cc3f1bb0fb71aa8aaacff38e2e6d92862
-SHA256: 155ad75d7dde5c9186f427a7a9c7c24f587835e057cac70e6f6d01db1d04f4b7
-
-Package: com.tudor.freight
-Name: Freight
-Description: Your notifications come by train
- A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/freight.png
-SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
-Architecture: iphoneos-arm64
-Version: 0.9.0
-Installed-Size: 628
-Filename: debs/com.tudor.freight_0.9.0_iphoneos-arm64.deb
-Size: 93464
-MD5sum: ed009358e2f0bb3a6e2fdffbecdc7a40
-SHA1: 3d7ce33e7bb32f3a2c0b034cd1aa73c467f030bb
-SHA256: dfe3c533409255884ca60cf1085e62a684d82c1d52872d27e1d6025525494acc
-
-Package: com.tudor.freight
-Name: Freight
-Description: Your notifications come by train
- A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/freight.png
-SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
-Architecture: iphoneos-arm64e
-Version: 0.9.0
-Installed-Size: 628
-Filename: debs/com.tudor.freight_0.9.0_iphoneos-arm64e.deb
-Size: 93494
-MD5sum: 91aa320476525866fa85fa6977ef3ff3
-SHA1: 406a1d2e08d5fe29d5a8842aa37eeed1615796f9
-SHA256: 9a9e71f450cf23d5ca68ee8ef19e4b836f6de119ae7eda52e6c7eec63c77cd62
-
 Package: com.tudor.livingnotch
 Name: Living Notch
 Description: Your notch as a Dynamic Island
@@ -2784,13 +2727,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm
-Version: 0.9.2
+Version: 0.9.3
 Installed-Size: 756
-Filename: debs/com.tudor.livingnotch_0.9.2_iphoneos-arm.deb
-Size: 118350
-MD5sum: f148395a728740805a298c2cca571c80
-SHA1: 1ea2a999264a74e238eac1ffcae64897a85e045e
-SHA256: 849984e92a3b20f44181d0060ac5df80b563ddb1ebf84028783af565c1d8e2ca
+Filename: debs/com.tudor.livingnotch_0.9.3_iphoneos-arm.deb
+Size: 118576
+MD5sum: 03da460d517c576f4eba625595fe1df7
+SHA1: 69b82d0212cb9e537d2d7f9bb9dc3cfae9d50379
+SHA256: a35a8147c8e6907a4910ea93895e7ad731183553ea0fd5868a96de6d0146a10a
 
 Package: com.tudor.livingnotch
 Name: Living Notch
@@ -2803,13 +2746,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm64
-Version: 0.9.2
+Version: 0.9.3
 Installed-Size: 756
-Filename: debs/com.tudor.livingnotch_0.9.2_iphoneos-arm64.deb
-Size: 118516
-MD5sum: 2109407306945f91c2aefd5d6ca7a9e8
-SHA1: b535c52c2452634799ea0bb5e2eaf5c62940168c
-SHA256: 8c8e40c8716f7d34477c1827a7374657b8b2fbffd2dc8697d641a37cf038ded8
+Filename: debs/com.tudor.livingnotch_0.9.3_iphoneos-arm64.deb
+Size: 119030
+MD5sum: f1d9d8bc9da9469bc604a2dfd673f146
+SHA1: aab098f4734e4975de27acdaf8899007dc41dcae
+SHA256: 4142623f92ef5c130e7ce095e43bed7e232fb072c5f2964da6a52cbf71cff8de
 
 Package: com.tudor.livingnotch
 Name: Living Notch
@@ -2822,10 +2765,67 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm64e
-Version: 0.9.2
+Version: 0.9.3
 Installed-Size: 756
-Filename: debs/com.tudor.livingnotch_0.9.2_iphoneos-arm64e.deb
-Size: 118564
-MD5sum: 7b2d85f95a75491cafe10c3f25b9a64d
-SHA1: 746b15ffade6ff4685daa87fb2bd29bfb4a77ffe
-SHA256: 7a5905beb87cda3b9a77e4df60597e86b9990b0f3e23e827183f70caf09395a3
+Filename: debs/com.tudor.livingnotch_0.9.3_iphoneos-arm64e.deb
+Size: 118566
+MD5sum: 89ce025ad80e6639abb664bd70173a65
+SHA1: 659a9a9ce4d686e2998f310342bac71653cf51f0
+SHA256: a682b66d5b46e21fc123c69ae5a1b59fbc241edd2d65f31ac0379e12b60774b8
+
+Package: com.tudor.freight
+Name: Freight
+Description: Your notifications come by train
+ A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/freight.png
+SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
+Architecture: iphoneos-arm
+Version: 0.9.1
+Installed-Size: 628
+Filename: debs/com.tudor.freight_0.9.1_iphoneos-arm.deb
+Size: 93706
+MD5sum: ac860e8874403f2764f2f891ffedab47
+SHA1: fe72fe69c6e6a9fabed30ba43b0f05aaf37872cf
+SHA256: ad4e9decc36f220bfd259f022af69eece007d6e7219126260ffd2c7f30f92670
+
+Package: com.tudor.freight
+Name: Freight
+Description: Your notifications come by train
+ A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/freight.png
+SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
+Architecture: iphoneos-arm64
+Version: 0.9.1
+Installed-Size: 628
+Filename: debs/com.tudor.freight_0.9.1_iphoneos-arm64.deb
+Size: 93722
+MD5sum: f049c332adb235f1958ab9e320e4a648
+SHA1: 680f9f44b0b5f2a024e8e19fde67c4afd4b1dfbc
+SHA256: 76b80f5afbcf6d8be72e587328a8a92198f14b46ca579ef17a5bd0d5bddfe895
+
+Package: com.tudor.freight
+Name: Freight
+Description: Your notifications come by train
+ A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/freight.png
+SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
+Architecture: iphoneos-arm64e
+Version: 0.9.1
+Installed-Size: 628
+Filename: debs/com.tudor.freight_0.9.1_iphoneos-arm64e.deb
+Size: 93772
+MD5sum: 838be71c6bcbdffb47334471ecd54e0f
+SHA1: c687312b3d548c6563c0596b17dadece8625c386
+SHA256: 556e9df7f7fc41da0f16f62d95c894577f4695a0b64c45acb330ff9d653cc0a5
