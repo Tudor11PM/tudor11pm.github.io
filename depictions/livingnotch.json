@@ -13,18 +13,22 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-1.jpg?2",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-1.jpg?3",
               "accessibilityText": "Living Notch 1"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-2.jpg?2",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-2.jpg?3",
               "accessibilityText": "Living Notch 2"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-3.jpg?3",
+              "accessibilityText": "Living Notch 3"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A Dynamic Island for iPhones that have none. It grows out of the notch.\n\nMusic with cover and buttons, charging, the silent switch and headphones. On iPhones with a Home button it drops down as a pill.\n\nThis is a test version and works without a key. Later it will cost $2.99, once."
+          "markdown": "Your notch becomes a Dynamic Island.\n\nAn incoming call grows out of it, and so does the low battery alert. Charging, the silent switch and headphones show up beside it. Music leaves its cover and moving bars there: touch them for the app, hold them for the player. The clock and the symbols go aside.\n\nOn iPhones with a Home button it comes down as a pill.\n\nThis is a test version and works without a key. Later it will cost $2.99, once."
         },
         {
           "class": "DepictionSeparatorView"
@@ -60,7 +64,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "0.9.0",
+              "text": "0.9.1",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"

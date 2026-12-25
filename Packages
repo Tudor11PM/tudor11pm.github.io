@@ -265,63 +265,6 @@ MD5sum: 12180a41dbf23b6e5c7bda781b3e63c6
 SHA1: 03d84c3189023777b424450db8662fe86084c720
 SHA256: 1191056a3263e7010d4a5b163645f287bbf9abf4abed2cfd720a13d28c027e74
 
-Package: com.tudor.livingnotch
-Name: Living Notch
-Description: A Dynamic Island for iPhones that have none
- Music with cover and buttons, charging, low battery, silent switch and headphones grow out of the notch.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/livingnotch.png
-SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
-Architecture: iphoneos-arm
-Version: 0.9.0
-Installed-Size: 568
-Filename: debs/com.tudor.livingnotch_0.9.0_iphoneos-arm.deb
-Size: 75834
-MD5sum: 204cbe303d2b3d35dc7d9ac9c6549a19
-SHA1: 888f369ec8f96c2a2e5de1dd51a575ddb7c1d04d
-SHA256: 6ff06e6c3818bcf6604c7e37832d65fa0f27e51a218b94b64420f4e188057f76
-
-Package: com.tudor.livingnotch
-Name: Living Notch
-Description: A Dynamic Island for iPhones that have none
- Music with cover and buttons, charging, low battery, silent switch and headphones grow out of the notch.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/livingnotch.png
-SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
-Architecture: iphoneos-arm64
-Version: 0.9.0
-Installed-Size: 568
-Filename: debs/com.tudor.livingnotch_0.9.0_iphoneos-arm64.deb
-Size: 75962
-MD5sum: bafa6d02eb10942a905a67b8e88ce66c
-SHA1: 4be399ef314e694a7b16b71176a063818264121a
-SHA256: b7776d89cab11f6ea9b5f1b84452b1b226741b8c10e40f7387fb79e5a83a9198
-
-Package: com.tudor.livingnotch
-Name: Living Notch
-Description: A Dynamic Island for iPhones that have none
- Music with cover and buttons, charging, low battery, silent switch and headphones grow out of the notch.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/livingnotch.png
-SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
-Architecture: iphoneos-arm64e
-Version: 0.9.0
-Installed-Size: 568
-Filename: debs/com.tudor.livingnotch_0.9.0_iphoneos-arm64e.deb
-Size: 76092
-MD5sum: b258e94f53c9f3cdc01165615f8431a1
-SHA1: 51e39f2098b55d33029c829c7671dd32afdebd6f
-SHA256: 000ffeea398639a828f9c4ab488ab64a2d70c9e167fe6d23a75014e39010e0ae
-
 Package: com.tudor.applock
 Name: App Lock
 Description: Face ID, Touch ID or a PIN for your apps
@@ -2829,3 +2772,60 @@ Size: 93494
 MD5sum: 91aa320476525866fa85fa6977ef3ff3
 SHA1: 406a1d2e08d5fe29d5a8842aa37eeed1615796f9
 SHA256: 9a9e71f450cf23d5ca68ee8ef19e4b836f6de119ae7eda52e6c7eec63c77cd62
+
+Package: com.tudor.livingnotch
+Name: Living Notch
+Description: Your notch as a Dynamic Island
+ Calls, low battery, charging, the silent switch, headphones and music grow out of the notch.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/livingnotch.png
+SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
+Architecture: iphoneos-arm
+Version: 0.9.1
+Installed-Size: 756
+Filename: debs/com.tudor.livingnotch_0.9.1_iphoneos-arm.deb
+Size: 118012
+MD5sum: edb8a4086a4e002327d5e327c17b130b
+SHA1: 13994dce4c2d2fc8e5d9e3c9dd49a8144343b991
+SHA256: 7c6751dddb384f4be132aba702aa3a1b52b6d3e6b377ca23590082f4524b1698
+
+Package: com.tudor.livingnotch
+Name: Living Notch
+Description: Your notch as a Dynamic Island
+ Calls, low battery, charging, the silent switch, headphones and music grow out of the notch.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/livingnotch.png
+SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
+Architecture: iphoneos-arm64
+Version: 0.9.1
+Installed-Size: 756
+Filename: debs/com.tudor.livingnotch_0.9.1_iphoneos-arm64.deb
+Size: 118406
+MD5sum: 74466b098e3dae785b170e2d1be7cf24
+SHA1: 70844b8a90e4e9581ef4c9cbda4b853dbb263500
+SHA256: b811c1d8eacb4b825889d92383cb42f5c6b8ed14caf5b49bc4952ae82fb1e62d
+
+Package: com.tudor.livingnotch
+Name: Living Notch
+Description: Your notch as a Dynamic Island
+ Calls, low battery, charging, the silent switch, headphones and music grow out of the notch.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/livingnotch.png
+SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
+Architecture: iphoneos-arm64e
+Version: 0.9.1
+Installed-Size: 756
+Filename: debs/com.tudor.livingnotch_0.9.1_iphoneos-arm64e.deb
+Size: 118296
+MD5sum: 83fa3c38c15d7a3ab9bcaffdeaa25e87
+SHA1: b7b650a3356ba4c8e89f1ff5fc7992787351701e
+SHA256: e017c57d6abcff075c4846de413f9391486ed17d89facecd8571c2cfa2b3019b
