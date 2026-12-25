@@ -4,27 +4,27 @@
   "itemCornerRadius": 10,
   "banners": [
     {
-      "url": "https://tudor11pm.github.io/banners/tearoff.jpg",
-      "title": "Tear-Off",
-      "package": "com.tudor.tearoff",
+      "url": "https://tudor11pm.github.io/banners/fishbowl.jpg",
+      "title": "Fishbowl",
+      "package": "com.tudor.fishbowl",
+      "repoName": "Tudor 69"
+    },
+    {
+      "url": "https://tudor11pm.github.io/banners/departures.jpg",
+      "title": "Departures",
+      "package": "com.tudor.departures",
+      "repoName": "Tudor 69"
+    },
+    {
+      "url": "https://tudor11pm.github.io/banners/freight.jpg",
+      "title": "Freight",
+      "package": "com.tudor.freight",
       "repoName": "Tudor 69"
     },
     {
       "url": "https://tudor11pm.github.io/banners/candle.jpg",
       "title": "Candle",
       "package": "com.tudor.candle",
-      "repoName": "Tudor 69"
-    },
-    {
-      "url": "https://tudor11pm.github.io/banners/windowsill.jpg",
-      "title": "Windowsill",
-      "package": "com.tudor.windowsill",
-      "repoName": "Tudor 69"
-    },
-    {
-      "url": "https://tudor11pm.github.io/banners/prints.jpg",
-      "title": "Prints",
-      "package": "com.tudor.prints",
       "repoName": "Tudor 69"
     }
   ]

@@ -2658,3 +2658,174 @@ Size: 96398
 MD5sum: ec2118c9df10d65f64f55f4975251497
 SHA1: 247ec8710ea0337c3e490638e86c8d50c182bb98
 SHA256: 55b159b4949b15b65cc69630fb3e2b78fa76e66025d5952ec2ea4819abe68331
+
+Package: com.tudor.fishbowl
+Name: Fishbowl
+Description: Your dock is an aquarium
+ The water moves when you tilt the iPhone, and it is as high as your battery is full.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fishbowl.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fishbowl.json
+Architecture: iphoneos-arm
+Version: 0.9.0
+Installed-Size: 600
+Filename: debs/com.tudor.fishbowl_0.9.0_iphoneos-arm.deb
+Size: 92644
+MD5sum: 605484554e11120cbcf4aa50f5b51c5e
+SHA1: de5264be0a989f4cdc28432798b53b7ec254c3d6
+SHA256: d9cf312e84b06755d082cc516b569104a2c203993191bce832006f63a83feaed
+
+Package: com.tudor.fishbowl
+Name: Fishbowl
+Description: Your dock is an aquarium
+ The water moves when you tilt the iPhone, and it is as high as your battery is full.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fishbowl.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fishbowl.json
+Architecture: iphoneos-arm64
+Version: 0.9.0
+Installed-Size: 600
+Filename: debs/com.tudor.fishbowl_0.9.0_iphoneos-arm64.deb
+Size: 92784
+MD5sum: 2d1d391fdb5c69b41a93ecb186a0372b
+SHA1: 5076c67bd8d2ee3476306e907a70b2560e82b63f
+SHA256: 10978566f98a018cb11f6bc3ee932f7f009ec2d166c71d32a987fb45dacb0b8c
+
+Package: com.tudor.fishbowl
+Name: Fishbowl
+Description: Your dock is an aquarium
+ The water moves when you tilt the iPhone, and it is as high as your battery is full.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fishbowl.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fishbowl.json
+Architecture: iphoneos-arm64e
+Version: 0.9.0
+Installed-Size: 600
+Filename: debs/com.tudor.fishbowl_0.9.0_iphoneos-arm64e.deb
+Size: 92622
+MD5sum: 1f2ee342c6c2e520e2f06f7bd081a944
+SHA1: 29c3c8991c714b85a64b80b76e4bea1d587799d5
+SHA256: 0cdc87bf5d6500f7dc8330ca388b994ee88a5c595c9c54342360aefd649c1bc7
+
+Package: com.tudor.departures
+Name: Departures
+Description: A station board on the Lock Screen
+ Every letter is a flap that turns: date, battery, music, and the days until your next trip.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/departures.png
+SileoDepiction: https://tudor11pm.github.io/depictions/departures.json
+Architecture: iphoneos-arm
+Version: 0.9.0
+Installed-Size: 636
+Filename: debs/com.tudor.departures_0.9.0_iphoneos-arm.deb
+Size: 88956
+MD5sum: ec25a6c0f25d8778d748eb5a75ba2899
+SHA1: 3ab5ae864decdd1f52abf7b39d0ef2adc618746e
+SHA256: cb7d969084680db62e9c4b93ea67607bf15814995a1a30f4bdafee175f434aca
+
+Package: com.tudor.departures
+Name: Departures
+Description: A station board on the Lock Screen
+ Every letter is a flap that turns: date, battery, music, and the days until your next trip.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/departures.png
+SileoDepiction: https://tudor11pm.github.io/depictions/departures.json
+Architecture: iphoneos-arm64
+Version: 0.9.0
+Installed-Size: 636
+Filename: debs/com.tudor.departures_0.9.0_iphoneos-arm64.deb
+Size: 89000
+MD5sum: 04321d905ee1963be9deab52ad9b5e05
+SHA1: 143e0c099f6be73c6c6bae5da8586857d3c18ec3
+SHA256: 7318e450dad6ed3a1a3bd030b0efc119e549e4a6ad0f4037a24399e68333b937
+
+Package: com.tudor.departures
+Name: Departures
+Description: A station board on the Lock Screen
+ Every letter is a flap that turns: date, battery, music, and the days until your next trip.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/departures.png
+SileoDepiction: https://tudor11pm.github.io/depictions/departures.json
+Architecture: iphoneos-arm64e
+Version: 0.9.0
+Installed-Size: 636
+Filename: debs/com.tudor.departures_0.9.0_iphoneos-arm64e.deb
+Size: 88720
+MD5sum: 88d807c537b026e1f84ce4c2c431afed
+SHA1: a88746d5f0bb1a2507478825bb1cdb08cb07b28b
+SHA256: a297e6ef1a0289b54cd76b5b4533eae525ff4adf2fbe9b17371433bc4e419510
+
+Package: com.tudor.freight
+Name: Freight
+Description: Your notifications come by train
+ A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/freight.png
+SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
+Architecture: iphoneos-arm
+Version: 0.9.0
+Installed-Size: 628
+Filename: debs/com.tudor.freight_0.9.0_iphoneos-arm.deb
+Size: 93238
+MD5sum: de41cafc4335f843bb4965c896546179
+SHA1: b5862c9cc3f1bb0fb71aa8aaacff38e2e6d92862
+SHA256: 155ad75d7dde5c9186f427a7a9c7c24f587835e057cac70e6f6d01db1d04f4b7
+
+Package: com.tudor.freight
+Name: Freight
+Description: Your notifications come by train
+ A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/freight.png
+SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
+Architecture: iphoneos-arm64
+Version: 0.9.0
+Installed-Size: 628
+Filename: debs/com.tudor.freight_0.9.0_iphoneos-arm64.deb
+Size: 93464
+MD5sum: ed009358e2f0bb3a6e2fdffbecdc7a40
+SHA1: 3d7ce33e7bb32f3a2c0b034cd1aa73c467f030bb
+SHA256: dfe3c533409255884ca60cf1085e62a684d82c1d52872d27e1d6025525494acc
+
+Package: com.tudor.freight
+Name: Freight
+Description: Your notifications come by train
+ A little train drives along your dock. Every wagon carries the icon of an app that waits for you.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/freight.png
+SileoDepiction: https://tudor11pm.github.io/depictions/freight.json
+Architecture: iphoneos-arm64e
+Version: 0.9.0
+Installed-Size: 628
+Filename: debs/com.tudor.freight_0.9.0_iphoneos-arm64e.deb
+Size: 93494
+MD5sum: 91aa320476525866fa85fa6977ef3ff3
+SHA1: 406a1d2e08d5fe29d5a8842aa37eeed1615796f9
+SHA256: 9a9e71f450cf23d5ca68ee8ef19e4b836f6de119ae7eda52e6c7eec63c77cd62
