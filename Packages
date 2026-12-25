@@ -88,129 +88,6 @@ MD5sum: 3d316f98264d82e086683f6b4dc69785
 SHA1: 85b70bcd07453b1c7d03568e1c10138272086994
 SHA256: 0855595b3a3fc9296bf5f40ebc69911fc9efd15b9473237c31d68e460bdfc357
 
-Package: com.tudor.clockplus
-Name: ClockPlus
-Description: A fully customisable Lock Screen clock
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor11PM <tudor@tudor11pm.github.io>
-Author: Tudor11PM <tudor@tudor11pm.github.io>
-Section: Tweaks
-Depiction: https://tudor11pm.github.io/depictions/clockplus.html
-SileoDepiction: https://tudor11pm.github.io/depictions/clockplus.json
-Icon: https://tudor11pm.github.io/icons/clockplus.png
-Architecture: iphoneos-arm
-Version: 1.1.0
-Installed-Size: 676
-Filename: debs/com.tudor.clockplus_1.1.0_iphoneos-arm.deb
-Size: 236254
-MD5sum: aeade3b0c401834a9d0b87f8a36f8820
-SHA1: 04aad5fd54168ca6dfb47704ced5ad2f66614dda
-SHA256: bae28a45e45b88c23f2890ffe36d3a3af6cff602e6a20c6dfd43126878dc1ad5
-
-Package: com.tudor.clockplus
-Name: ClockPlus
-Description: A fully customisable Lock Screen clock
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor11PM <tudor@tudor11pm.github.io>
-Author: Tudor11PM <tudor@tudor11pm.github.io>
-Section: Tweaks
-Depiction: https://tudor11pm.github.io/depictions/clockplus.html
-SileoDepiction: https://tudor11pm.github.io/depictions/clockplus.json
-Icon: https://tudor11pm.github.io/icons/clockplus.png
-Architecture: iphoneos-arm64
-Version: 1.1.0
-Installed-Size: 676
-Filename: debs/com.tudor.clockplus_1.1.0_iphoneos-arm64.deb
-Size: 236346
-MD5sum: 7d6aa55d6832efb177b3212779ac0948
-SHA1: f7ee2a00699571cb164371e624c332af145968da
-SHA256: 79c25081af5f7280c7c7d4a2cc2f1319df45c9a491030052d4f7a2bbfa69fbb1
-
-Package: com.tudor.clockplus
-Name: ClockPlus
-Description: A fully customisable Lock Screen clock
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor11PM <tudor@tudor11pm.github.io>
-Author: Tudor11PM <tudor@tudor11pm.github.io>
-Section: Tweaks
-Depiction: https://tudor11pm.github.io/depictions/clockplus.html
-SileoDepiction: https://tudor11pm.github.io/depictions/clockplus.json
-Icon: https://tudor11pm.github.io/icons/clockplus.png
-Architecture: iphoneos-arm64e
-Version: 1.1.0
-Installed-Size: 676
-Filename: debs/com.tudor.clockplus_1.1.0_iphoneos-arm64e.deb
-Size: 236276
-MD5sum: 343be7de54aa3ec5313074878591f4a7
-SHA1: 2edbc9694e664ec1e0bc1863b523d5a7c478b3e8
-SHA256: 4a16421a3b8aca7fcffa4a54ea30bf9396f72d1f76f01706e630afc19f6fb499
-
-Package: com.tudor.glowywallpapers
-Name: Glowy Wallpapers
-Description: Glowing live wallpapers for the Lock Screen and Home Screen
- Sixteen animated styles or your own video. Colors can follow the album cover.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Provides: com.tudor.fantasticlive
-Conflicts: com.tudor.fantasticlive
-Replaces: com.tudor.fantasticlive
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
-SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
-Architecture: iphoneos-arm
-Version: 1.1.0
-Installed-Size: 768
-Filename: debs/com.tudor.glowywallpapers_1.1.0_iphoneos-arm.deb
-Size: 112158
-MD5sum: b073bdccf5e5de94b6f89d37ce271ef2
-SHA1: 2aba440ff5b0f62ae400dbf6ca64bd06b7b70750
-SHA256: 7105d2e3d998cb64570ec2a5537df70c99f7dec125a9b9493a3ed6d433e49d43
-
-Package: com.tudor.glowywallpapers
-Name: Glowy Wallpapers
-Description: Glowing live wallpapers for the Lock Screen and Home Screen
- Sixteen animated styles or your own video. Colors can follow the album cover.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Provides: com.tudor.fantasticlive
-Conflicts: com.tudor.fantasticlive
-Replaces: com.tudor.fantasticlive
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
-SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
-Architecture: iphoneos-arm64
-Version: 1.1.0
-Installed-Size: 768
-Filename: debs/com.tudor.glowywallpapers_1.1.0_iphoneos-arm64.deb
-Size: 112012
-MD5sum: fa46b0ad6a8078f7a5e7d92c1c3777d3
-SHA1: 3261597eb48b7e876b628e56e1a3e38a64a1da0c
-SHA256: e708ac3458534457fd257202d6f42092a5f051be9f403bd5047217e66451ca02
-
-Package: com.tudor.glowywallpapers
-Name: Glowy Wallpapers
-Description: Glowing live wallpapers for the Lock Screen and Home Screen
- Sixteen animated styles or your own video. Colors can follow the album cover.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Provides: com.tudor.fantasticlive
-Conflicts: com.tudor.fantasticlive
-Replaces: com.tudor.fantasticlive
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
-SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
-Architecture: iphoneos-arm64e
-Version: 1.1.0
-Installed-Size: 768
-Filename: debs/com.tudor.glowywallpapers_1.1.0_iphoneos-arm64e.deb
-Size: 112188
-MD5sum: c1ee2cceb222e07aa199faa9d359ddce
-SHA1: abf2fa527385f19b76924a2a7e641d05806360fb
-SHA256: 9189f8f482bbdda12d79c2699e817c1fa243da553fc498196f75d7bb602da2b1
-
 Package: com.tudor.quicktaps
 Name: Quick Taps
 Description: Double tap an empty spot to lock, and much more
@@ -2601,3 +2478,183 @@ Size: 33250
 MD5sum: 031dcd54b41f990fc2af146d02f639b6
 SHA1: 39ecda5dc2517f690c4998eaf87f551f5016acb2
 SHA256: 7f67653eb31bade5489b5ce7f7ca9a1eec85d91331549643255a65b3f24c01f2
+
+Package: com.tudor.filing
+Name: Filing
+Description: Folders that look like something you put things in
+ A manila folder, a cardboard box, a tin, a jeans pocket, a drawer or a paper bag.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/filing.png
+SileoDepiction: https://tudor11pm.github.io/depictions/filing.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.filing_1.0.0_iphoneos-arm.deb
+Size: 46514
+MD5sum: edec9bba7ddae28253ab83368338f59d
+SHA1: c6301c8eae78bc8fdcf1d3c542042827707ce1f8
+SHA256: 26486954890cdb80156fe7c567a07e9b2d075b379bb3ab46b26e28af0436ac96
+
+Package: com.tudor.filing
+Name: Filing
+Description: Folders that look like something you put things in
+ A manila folder, a cardboard box, a tin, a jeans pocket, a drawer or a paper bag.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/filing.png
+SileoDepiction: https://tudor11pm.github.io/depictions/filing.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.filing_1.0.0_iphoneos-arm64.deb
+Size: 46586
+MD5sum: 2c023f925cb4e824c38c0aa8640e98ab
+SHA1: 1e256929c8d11a676bdd2385d8440466701920a6
+SHA256: f2e2df1a07bce24706cd93694261dd9ef2dc0569afa1487490143306d7e363a5
+
+Package: com.tudor.filing
+Name: Filing
+Description: Folders that look like something you put things in
+ A manila folder, a cardboard box, a tin, a jeans pocket, a drawer or a paper bag.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/filing.png
+SileoDepiction: https://tudor11pm.github.io/depictions/filing.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 448
+Filename: debs/com.tudor.filing_1.0.0_iphoneos-arm64e.deb
+Size: 46468
+MD5sum: 85e10bfd6cbe5697fe81d09c9ae37b01
+SHA1: a1e04e9028dea6557977b7c43a5370cbea1dfcd0
+SHA256: a21bc5a6ff6c3a9066af1e0ebf86094196b5a8e12bedd35a1d6a7fab6462966a
+
+Package: com.tudor.glowywallpapers
+Name: Glowy Wallpapers
+Description: Glowing live wallpapers for the Lock Screen and Home Screen
+ Sixteen animated styles or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Provides: com.tudor.fantasticlive
+Conflicts: com.tudor.fantasticlive
+Replaces: com.tudor.fantasticlive
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
+SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
+Architecture: iphoneos-arm
+Version: 1.1.1
+Installed-Size: 752
+Filename: debs/com.tudor.glowywallpapers_1.1.1_iphoneos-arm.deb
+Size: 113654
+MD5sum: 03d50b0636b688b2609a9fe05f48a173
+SHA1: 9727d60d5a1bbeefaa7cf36587c877c241c96eaa
+SHA256: d3cbc81c1e00f2a33502bd8c8006f2864c74822533c7fbc3ab47d49029c8aa1c
+
+Package: com.tudor.glowywallpapers
+Name: Glowy Wallpapers
+Description: Glowing live wallpapers for the Lock Screen and Home Screen
+ Sixteen animated styles or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Provides: com.tudor.fantasticlive
+Conflicts: com.tudor.fantasticlive
+Replaces: com.tudor.fantasticlive
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
+SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 752
+Filename: debs/com.tudor.glowywallpapers_1.1.1_iphoneos-arm64.deb
+Size: 113922
+MD5sum: d4e64bab0f75d6229b7f7cbbbe039b31
+SHA1: 52bd6f34b440e10225b4917356efda80f2194471
+SHA256: 374e714dff95d61caebe062f737cc1cc9d2424ad31c5f7f4aefccde332361e63
+
+Package: com.tudor.glowywallpapers
+Name: Glowy Wallpapers
+Description: Glowing live wallpapers for the Lock Screen and Home Screen
+ Sixteen animated styles or your own video. Colors can follow the album cover.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Provides: com.tudor.fantasticlive
+Conflicts: com.tudor.fantasticlive
+Replaces: com.tudor.fantasticlive
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/glowywallpapers.png
+SileoDepiction: https://tudor11pm.github.io/depictions/glowywallpapers.json
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Installed-Size: 752
+Filename: debs/com.tudor.glowywallpapers_1.1.1_iphoneos-arm64e.deb
+Size: 113902
+MD5sum: aed0a75c165195c3568ac7ac0d49fbed
+SHA1: caf1fc04bd47ac4d21e037afd420ac0c24e699be
+SHA256: a67ef5fcb126e4e807195fc16f2604e494438330c5bf67d9d9776795a90a228c
+
+Package: com.tudor.clockplus
+Name: ClockPlus
+Description: A fully customisable Lock Screen clock
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor11PM <tudor@tudor11pm.github.io>
+Author: Tudor11PM <tudor@tudor11pm.github.io>
+Section: Tweaks
+Depiction: https://tudor11pm.github.io/depictions/clockplus.html
+SileoDepiction: https://tudor11pm.github.io/depictions/clockplus.json
+Icon: https://tudor11pm.github.io/icons/clockplus.png
+Architecture: iphoneos-arm
+Version: 1.1.1
+Installed-Size: 676
+Filename: debs/com.tudor.clockplus_1.1.1_iphoneos-arm.deb
+Size: 236852
+MD5sum: bd33fcd58fed94fbcf539bfd4f863b22
+SHA1: 7483e8650f160ff9f560d958ad9a69a44332b47d
+SHA256: 5ecc064e4e32c2c725693f74c7904c9a3c11763ec7629ea770d368f8b25198ae
+
+Package: com.tudor.clockplus
+Name: ClockPlus
+Description: A fully customisable Lock Screen clock
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor11PM <tudor@tudor11pm.github.io>
+Author: Tudor11PM <tudor@tudor11pm.github.io>
+Section: Tweaks
+Depiction: https://tudor11pm.github.io/depictions/clockplus.html
+SileoDepiction: https://tudor11pm.github.io/depictions/clockplus.json
+Icon: https://tudor11pm.github.io/icons/clockplus.png
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 676
+Filename: debs/com.tudor.clockplus_1.1.1_iphoneos-arm64.deb
+Size: 236954
+MD5sum: ea792fbcaaf7595d23e6185273d6469f
+SHA1: f39717b426e3c496db27fb1f0f257f279fcdce7e
+SHA256: 726abe5ac00060a0349c13e432f5cca479df6310424154e3345e06c524885fc8
+
+Package: com.tudor.clockplus
+Name: ClockPlus
+Description: A fully customisable Lock Screen clock
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor11PM <tudor@tudor11pm.github.io>
+Author: Tudor11PM <tudor@tudor11pm.github.io>
+Section: Tweaks
+Depiction: https://tudor11pm.github.io/depictions/clockplus.html
+SileoDepiction: https://tudor11pm.github.io/depictions/clockplus.json
+Icon: https://tudor11pm.github.io/icons/clockplus.png
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Installed-Size: 676
+Filename: debs/com.tudor.clockplus_1.1.1_iphoneos-arm64e.deb
+Size: 236848
+MD5sum: 816285b22895e4c016f02d92b3f0e795
+SHA1: 552ef4a330e8427206387eaa4ebd1fcf6a902756
+SHA256: e47a6d4ae239c580cc26e6c2fa76fdae5ddfbbd8d7289775994f8035f467ad72
