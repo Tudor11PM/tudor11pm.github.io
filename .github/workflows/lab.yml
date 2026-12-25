@@ -1,13 +1,13 @@
-name: lab
+name: lab3
 on:
   push:
-    branches: [lab]
+    branches: [lab3]
 permissions:
   contents: write
-concurrency: { group: lab, cancel-in-progress: true }
+concurrency: { group: lab3, cancel-in-progress: true }
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 175
     steps:
       - uses: actions/checkout@v4
