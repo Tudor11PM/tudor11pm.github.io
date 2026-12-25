@@ -1,0 +1,15 @@
+name: lab
+on:
+  push:
+    branches: [lab]
+permissions:
+  contents: write
+concurrency: { group: lab, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: bash worker.sh
