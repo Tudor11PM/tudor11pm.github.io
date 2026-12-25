@@ -60,7 +60,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "1.0.0",
+              "text": "1.0.1",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -85,6 +85,16 @@
               "margins": "{12, 16, 12, 16}"
             }
           ]
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0.1**\n\n- Fixes a crash after respring"
         }
       ]
     }

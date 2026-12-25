@@ -60,7 +60,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "1.1.0",
+              "text": "1.1.1",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -94,7 +94,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.1.0**\n\n- New name. Your settings and videos come along\n- Ten new styles, a gallery with live previews and Surprise Me\n- Your own colors\n\n**1.0.0**\n\n- First release"
+          "markdown": "**1.1.1**\n\n- Fixes a crash after respring\n- No longer hidden behind the wallpaper's depth effect\n\n**1.1.0**\n\n- New name. Your settings and videos come along\n- Ten new styles, a gallery with live previews and Surprise Me\n- Your own colors\n\n**1.0.0**\n\n- First release"
         }
       ]
     }

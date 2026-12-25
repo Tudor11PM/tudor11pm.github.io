@@ -211,177 +211,6 @@ MD5sum: c1ee2cceb222e07aa199faa9d359ddce
 SHA1: abf2fa527385f19b76924a2a7e641d05806360fb
 SHA256: 9189f8f482bbdda12d79c2699e817c1fa243da553fc498196f75d7bb602da2b1
 
-Package: com.tudor.edgeglow
-Name: Edge Glow
-Description: The edges of the screen light up for notifications and calls
- In the color of the app, on the Lock Screen and in apps. Five styles.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/edgeglow.png
-SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 616
-Filename: debs/com.tudor.edgeglow_1.0.0_iphoneos-arm.deb
-Size: 86906
-MD5sum: a193ef870e311fe8431e6e1d3c4a7c92
-SHA1: 94b4040316894cd6c63ff252bd563a40b02850f7
-SHA256: a495e05b458231e5d286edcda78ed63cfe20119e0297e358a55eb8636ee9e13e
-
-Package: com.tudor.edgeglow
-Name: Edge Glow
-Description: The edges of the screen light up for notifications and calls
- In the color of the app, on the Lock Screen and in apps. Five styles.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/edgeglow.png
-SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 616
-Filename: debs/com.tudor.edgeglow_1.0.0_iphoneos-arm64.deb
-Size: 86900
-MD5sum: 29cd47bb156410ff9e2d2558b0680899
-SHA1: 0f5e173b9827a724928fb4a20e0f9e9e2714348e
-SHA256: 736555ff1a942a092ab6d734ca37c1f006f719f4f60a35ab749df72837bfa783
-
-Package: com.tudor.edgeglow
-Name: Edge Glow
-Description: The edges of the screen light up for notifications and calls
- In the color of the app, on the Lock Screen and in apps. Five styles.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/edgeglow.png
-SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 616
-Filename: debs/com.tudor.edgeglow_1.0.0_iphoneos-arm64e.deb
-Size: 86654
-MD5sum: 7fe8d8b1d9ec7b5d23f0aea7311e8713
-SHA1: 70c18478b79223b99361942eb58eda997df31298
-SHA256: 1dd521420380a29abbcd95bc51ecb6c91a1b3a394fc209a9733e28ea4ca26c32
-
-Package: com.tudor.chargeup
-Name: Charge Up
-Description: A full screen animation when you plug in
- Liquid, ring, lightning or vortex, with percentage and charger watts.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/chargeup.png
-SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 640
-Filename: debs/com.tudor.chargeup_1.0.0_iphoneos-arm.deb
-Size: 91568
-MD5sum: 69c3af0bbd1226981d133599d6c89881
-SHA1: 41ab3746b96b153171c8a0a9c983af8091a6f5b9
-SHA256: 6769cc379f9df0721ce27c98e617c6f8cf134b63554986466a7b1866090cf8d2
-
-Package: com.tudor.chargeup
-Name: Charge Up
-Description: A full screen animation when you plug in
- Liquid, ring, lightning or vortex, with percentage and charger watts.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/chargeup.png
-SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 640
-Filename: debs/com.tudor.chargeup_1.0.0_iphoneos-arm64.deb
-Size: 91710
-MD5sum: c0ea8ea03b9a1c832cddf3e48e928d98
-SHA1: cc013fc1a5f0f692ace3efdf519bbb489ac70340
-SHA256: 516f75de24471b9f303adb11dd1b97c32328239cbda3fd3e6b4cda1e60858be6
-
-Package: com.tudor.chargeup
-Name: Charge Up
-Description: A full screen animation when you plug in
- Liquid, ring, lightning or vortex, with percentage and charger watts.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/chargeup.png
-SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 640
-Filename: debs/com.tudor.chargeup_1.0.0_iphoneos-arm64e.deb
-Size: 91582
-MD5sum: 4bfe66471c684bdb97e2c3c24111c8ac
-SHA1: 3ec59f4ae789c46637bb50d2e773049c2792ba60
-SHA256: e5ee82dc279fbae8450ce037139453b005e7b82fde80e0ed426beff06208bac2
-
-Package: com.tudor.iconstyle
-Name: Icon Style
-Description: Dark, tinted, clear and neon app icons
- Restyles every icon by itself, no theme needed. Your icons stay as they are.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/iconstyle.png
-SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 548
-Filename: debs/com.tudor.iconstyle_1.0.0_iphoneos-arm.deb
-Size: 77486
-MD5sum: 57bd466f7955fdfa483c25543201235e
-SHA1: 6d085e8d3d63ae135d0e1a8e6418cde0c608281e
-SHA256: 308bdb94f30a910cf7af284b95923f7f09dc312af4a77e2b44b0877f84029390
-
-Package: com.tudor.iconstyle
-Name: Icon Style
-Description: Dark, tinted, clear and neon app icons
- Restyles every icon by itself, no theme needed. Your icons stay as they are.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/iconstyle.png
-SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 548
-Filename: debs/com.tudor.iconstyle_1.0.0_iphoneos-arm64.deb
-Size: 77552
-MD5sum: 525e4e54b865cee82ef85a367690456a
-SHA1: b48a5205cd809bb776503de97bf7e5690b3d55c2
-SHA256: 89a6666b70cdfa547f133045e6ba8691d3fa371b67ee25b33383c8ab68e6bc3c
-
-Package: com.tudor.iconstyle
-Name: Icon Style
-Description: Dark, tinted, clear and neon app icons
- Restyles every icon by itself, no theme needed. Your icons stay as they are.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/iconstyle.png
-SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 548
-Filename: debs/com.tudor.iconstyle_1.0.0_iphoneos-arm64e.deb
-Size: 77528
-MD5sum: ca6fff6d001df9f26665b8cbf53c8730
-SHA1: 2bb8f1e287fd5fcdcef173049e225f91b8c8a15b
-SHA256: ec6238b0beeea549cb990790ff4756cf61871c59a7fdd0b5aeb832749ca33d71
-
 Package: com.tudor.quicktaps
 Name: Quick Taps
 Description: Double tap an empty spot to lock, and much more
@@ -673,120 +502,6 @@ MD5sum: cc0ba56eacf856004229a660a3ca89be
 SHA1: 5acfc2878c70fa352e8790032501d381fb0eb720
 SHA256: 0ebee268a38dc7d0df26b1470860db7de0554a2faa24b3e470af29725cff335a
 
-Package: com.tudor.perapp
-Name: Per App
-Description: Brightness, volume and more for each app
- Rotation, dark mode, Low Power Mode, Night Shift and never dim as well. Everything goes back when you leave the app.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/perapp.png
-SileoDepiction: https://tudor11pm.github.io/depictions/perapp.json
-Architecture: iphoneos-arm
-Version: 0.9.0
-Installed-Size: 472
-Filename: debs/com.tudor.perapp_0.9.0_iphoneos-arm.deb
-Size: 54046
-MD5sum: acedc2698b07303c7fb2675784ec0416
-SHA1: 94113415e203b3bd9a2d9308fd3ff27c6aa69dca
-SHA256: 51cd5b5e160474f56036f5decfcaa53387e02b466d8638ec519eba26ebf8f6a5
-
-Package: com.tudor.perapp
-Name: Per App
-Description: Brightness, volume and more for each app
- Rotation, dark mode, Low Power Mode, Night Shift and never dim as well. Everything goes back when you leave the app.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/perapp.png
-SileoDepiction: https://tudor11pm.github.io/depictions/perapp.json
-Architecture: iphoneos-arm64
-Version: 0.9.0
-Installed-Size: 472
-Filename: debs/com.tudor.perapp_0.9.0_iphoneos-arm64.deb
-Size: 53986
-MD5sum: 35ed4e9314ec89ed8cd7c726c5b0a688
-SHA1: 62e1dfd8a5b3383afc7ce411e53b1417b7f54836
-SHA256: 5477baaeb5dd441b58e6253349ddfd21e10fad23910dd619ecc5b0bc1424d1aa
-
-Package: com.tudor.perapp
-Name: Per App
-Description: Brightness, volume and more for each app
- Rotation, dark mode, Low Power Mode, Night Shift and never dim as well. Everything goes back when you leave the app.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/perapp.png
-SileoDepiction: https://tudor11pm.github.io/depictions/perapp.json
-Architecture: iphoneos-arm64e
-Version: 0.9.0
-Installed-Size: 472
-Filename: debs/com.tudor.perapp_0.9.0_iphoneos-arm64e.deb
-Size: 54106
-MD5sum: c1491fa3c53e3bbac9cfbd4e9241676b
-SHA1: 5bb4601f1f50cb8e11d9231f5a7fa2dfd9eab474
-SHA256: 11e74c2a0efb3f3ff8ddc683ceb1598f79755bf4069311bb1582003c6f548679
-
-Package: com.tudor.dockpets
-Name: Dock Pets
-Description: Little animals that live on your dock
- Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/dockpets.png
-SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
-Architecture: iphoneos-arm
-Version: 0.9.0
-Installed-Size: 652
-Filename: debs/com.tudor.dockpets_0.9.0_iphoneos-arm.deb
-Size: 94700
-MD5sum: aece5a09930ba9aff447f0bf1a2203b3
-SHA1: 359c87bea2cc529e610b91e4deedb79238ce7b0e
-SHA256: 90582fadba6583f85c5478a24bd4cd41c0fac20519c90c8cb60de2c0f3de9e60
-
-Package: com.tudor.dockpets
-Name: Dock Pets
-Description: Little animals that live on your dock
- Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/dockpets.png
-SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
-Architecture: iphoneos-arm64
-Version: 0.9.0
-Installed-Size: 652
-Filename: debs/com.tudor.dockpets_0.9.0_iphoneos-arm64.deb
-Size: 94782
-MD5sum: ef54f24c2c971c715cd131168aeae7d6
-SHA1: 9566f5635dfb40ade439b6cdb52626dc0524a439
-SHA256: 1b170bb1e83d7656825a259d63df1d36d2ccd239e9c0f9ac0ac0294219ceef54
-
-Package: com.tudor.dockpets
-Name: Dock Pets
-Description: Little animals that live on your dock
- Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/dockpets.png
-SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
-Architecture: iphoneos-arm64e
-Version: 0.9.0
-Installed-Size: 652
-Filename: debs/com.tudor.dockpets_0.9.0_iphoneos-arm64e.deb
-Size: 94640
-MD5sum: 585ff6d551776ab6a6f9d06accd87226
-SHA1: 7cd2a9b9d67019a36fbe4206cbb9ea8bf39c420b
-SHA256: d92dacf6d42dfd6551e639d6515258edaeeb1db4a1585e3577afebb1616c6de6
-
 Package: com.tudor.tinted
 Name: Tinted
 Description: Notifications in the color of their app
@@ -901,63 +616,6 @@ MD5sum: df2584f6038610ebc59350171bff8a16
 SHA1: c637debc0afa77aece1dcacbacdfe0c68c27c451
 SHA256: 16b341abdd3b3557f1dfde71ccb3275cf23e3b220f3d2b78116fe4354a0e8a1d
 
-Package: com.tudor.statuscolors
-Name: Status Colors
-Description: Color for the status bar
- A color for each icon, gradients, waves, a rainbow, or the color of your battery level.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/statuscolors.png
-SileoDepiction: https://tudor11pm.github.io/depictions/statuscolors.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 476
-Filename: debs/com.tudor.statuscolors_1.0.0_iphoneos-arm.deb
-Size: 51652
-MD5sum: aacf218035a649c9b499db4a30f3f190
-SHA1: fe58a34ad650db7da7da045a1870d5fbba89aa72
-SHA256: 189e86aae38285b291c37a9ee91f6e2e2695cc2671276f8b4ab2ef5e4d5884dc
-
-Package: com.tudor.statuscolors
-Name: Status Colors
-Description: Color for the status bar
- A color for each icon, gradients, waves, a rainbow, or the color of your battery level.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/statuscolors.png
-SileoDepiction: https://tudor11pm.github.io/depictions/statuscolors.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 476
-Filename: debs/com.tudor.statuscolors_1.0.0_iphoneos-arm64.deb
-Size: 51766
-MD5sum: a9e5576d9b07b10396b285f68bef72ec
-SHA1: c54677fa4893fe23fe0f32631e1047278075c3ef
-SHA256: be5baad80a255fb98c43ee173b35a68ef1adf40de2c0fd45f2084f1e88a5a5b5
-
-Package: com.tudor.statuscolors
-Name: Status Colors
-Description: Color for the status bar
- A color for each icon, gradients, waves, a rainbow, or the color of your battery level.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/statuscolors.png
-SileoDepiction: https://tudor11pm.github.io/depictions/statuscolors.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 476
-Filename: debs/com.tudor.statuscolors_1.0.0_iphoneos-arm64e.deb
-Size: 51780
-MD5sum: a1053558c8255f2e0551cfd5ae45210f
-SHA1: 76fb2740cddd6d286d1b684a5965be64991e9e63
-SHA256: dc6b4d1a65cfff510994d6c1ce0d99484f6f2ba643df09fcdaca497d50d197bc
-
 Package: com.tudor.netspeed
 Name: Net Speed
 Description: Download and upload speed in the status bar
@@ -1014,63 +672,6 @@ Size: 45324
 MD5sum: 394451519068c4d967703378eaca4edc
 SHA1: 0ab57bf08b57256f402505377e9fa79cc18ed432
 SHA256: 4c62172440b3e5b11b5bfaa99046d5bcbd69c90d4983af67dbc98d2ebe5054a8
-
-Package: com.tudor.tidy
-Name: Tidy
-Description: Hide what you never look at
- 17 switches for the Home Screen, the Lock Screen, notifications and Control Center. No respring needed.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/tidy.png
-SileoDepiction: https://tudor11pm.github.io/depictions/tidy.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 376
-Filename: debs/com.tudor.tidy_1.0.0_iphoneos-arm.deb
-Size: 33178
-MD5sum: e2b0a43cb91ffb1750981b907349d158
-SHA1: ca4caf0ab3af2d18eb99cf35b96cf1b1304ec76c
-SHA256: a1b4de1faa19dbfb5c3bdf9e1537326a2c9d7272a4ba7bf88df2823808b16de4
-
-Package: com.tudor.tidy
-Name: Tidy
-Description: Hide what you never look at
- 17 switches for the Home Screen, the Lock Screen, notifications and Control Center. No respring needed.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/tidy.png
-SileoDepiction: https://tudor11pm.github.io/depictions/tidy.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 376
-Filename: debs/com.tudor.tidy_1.0.0_iphoneos-arm64.deb
-Size: 33296
-MD5sum: d594377d3164151a6f138747a6535009
-SHA1: 606d5f650a3813714eb098adbcbe9f436c1b1d4b
-SHA256: 0e8ba4de84c42b8caeb17678bf0e165ea132f893df78bfd181676d0c7e08d9cd
-
-Package: com.tudor.tidy
-Name: Tidy
-Description: Hide what you never look at
- 17 switches for the Home Screen, the Lock Screen, notifications and Control Center. No respring needed.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/tidy.png
-SileoDepiction: https://tudor11pm.github.io/depictions/tidy.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 376
-Filename: debs/com.tudor.tidy_1.0.0_iphoneos-arm64e.deb
-Size: 33222
-MD5sum: 836d7c3d2ff1a4e8f04ca0aa30057b59
-SHA1: 8015aae393bf3447641717ba162edcd365bbcee4
-SHA256: 19aafc4a413ee324792dc0342e00575d4c971a429a174f4e78d63bec4748c2e1
 
 Package: com.tudor.clearall
 Name: Clear All
@@ -1185,63 +786,6 @@ Size: 57274
 MD5sum: ff785cff187ee42142615c25b2caec13
 SHA1: b55e2817f83cdf7d0b8b021f01bda365468334d9
 SHA256: c846523641f1678b68a0d139a75f946c78104d7419b732d0715e0200e56225ea
-
-Package: com.tudor.startup
-Name: Startup
-Description: Your own hello after every jailbreak
- Writes your text by hand, in color, with a chime.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/startup.png
-SileoDepiction: https://tudor11pm.github.io/depictions/startup.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 520
-Filename: debs/com.tudor.startup_1.0.0_iphoneos-arm.deb
-Size: 61738
-MD5sum: 6f3ba6981660c4620b3e83e76a759253
-SHA1: 56e77da5a53efa5d82e7617304eba04ef9399765
-SHA256: 4543d865d9a63f6aca9101dd390bd569d581d7232aff11f21ff197433b16eac0
-
-Package: com.tudor.startup
-Name: Startup
-Description: Your own hello after every jailbreak
- Writes your text by hand, in color, with a chime.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/startup.png
-SileoDepiction: https://tudor11pm.github.io/depictions/startup.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 520
-Filename: debs/com.tudor.startup_1.0.0_iphoneos-arm64.deb
-Size: 61924
-MD5sum: 9329265382ce1c276d848d7740c1bb4a
-SHA1: 7cfafcf9bfeca69d33ed8f14956cf299ffbb040a
-SHA256: 7eeb97212722649c6e3be675713555a640c8ed2d81262b6d010addb0e26b1c61
-
-Package: com.tudor.startup
-Name: Startup
-Description: Your own hello after every jailbreak
- Writes your text by hand, in color, with a chime.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/startup.png
-SileoDepiction: https://tudor11pm.github.io/depictions/startup.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 520
-Filename: debs/com.tudor.startup_1.0.0_iphoneos-arm64e.deb
-Size: 61758
-MD5sum: 03d69f3d1644735f5fe327c7dc5c92c5
-SHA1: 21dbde9185d5ffcddfe19fbb9cd11aa96e439c31
-SHA256: 2bb8977886a6d0a4c0da34028912463c3c2f1b814ee16e319b7bf9e8c49c1669
 
 Package: com.tudor.feel
 Name: Feel
@@ -1470,63 +1014,6 @@ Size: 71310
 MD5sum: 93feca0d665129de1317b3dd1f834aec
 SHA1: 65e71294c4c30f59f614c13bb473741d3cf23fe2
 SHA256: 73616b98712c61b38914a026583e6a7e3f1f40eb05fb80c175dbad297662e556
-
-Package: com.tudor.tally
-Name: Tally
-Description: A mark on the wall for every time you unlock
- Scratched into the Lock Screen while you look. Every day starts with a clean wall.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/tally.png
-SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 484
-Filename: debs/com.tudor.tally_1.0.0_iphoneos-arm.deb
-Size: 63492
-MD5sum: 9ec058120346160092667153557aeec8
-SHA1: 988c7d35753508aa34e6e8d56ee35850b0be41dc
-SHA256: 20e2ccdb46f2b4f7acae6fc1e2b6cf57e6dec98f1065c98b05961bd75630e28b
-
-Package: com.tudor.tally
-Name: Tally
-Description: A mark on the wall for every time you unlock
- Scratched into the Lock Screen while you look. Every day starts with a clean wall.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/tally.png
-SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 484
-Filename: debs/com.tudor.tally_1.0.0_iphoneos-arm64.deb
-Size: 63410
-MD5sum: 2a896e5fca9f156f6fcb20f2344963b8
-SHA1: 19b4ede0da1e48460d28a009e9bd47b8e5af0f3b
-SHA256: 5af2509a5adb5968ea7b3984e8a8647a16016f0642cdd2fa9ae53cd34c9162e1
-
-Package: com.tudor.tally
-Name: Tally
-Description: A mark on the wall for every time you unlock
- Scratched into the Lock Screen while you look. Every day starts with a clean wall.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/tally.png
-SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 484
-Filename: debs/com.tudor.tally_1.0.0_iphoneos-arm64e.deb
-Size: 63404
-MD5sum: 325b681454ac22ddbdea2a6d93a1b953
-SHA1: b57715f0bc63973f23844b29c60bf71baa0c4503
-SHA256: 4d7efa2847c5accb073ccd58d5aa9f37bb47c5a74ffb772e4978fa43e85f2429
 
 Package: com.tudor.candle
 Name: Candle
@@ -2544,3 +2031,573 @@ Size: 54480
 MD5sum: 0b5b68e0d42676df382593d30ebbf539
 SHA1: 04a43d4a6f3722ac523b71a17ef7c9b4753bc5bb
 SHA256: dd931519d28e148f2239ad2afcda43a763d575258ba5c1515a8d7eacac78ba4e
+
+Package: com.tudor.postage
+Name: Postage
+Description: Notifications with a stamp on them
+ The icon of the app becomes a postage stamp, with today's postmark. The edge is striped like airmail.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/postage.png
+SileoDepiction: https://tudor11pm.github.io/depictions/postage.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 456
+Filename: debs/com.tudor.postage_1.0.0_iphoneos-arm.deb
+Size: 56990
+MD5sum: 260326608ed9b07005562fe3bd9d80ca
+SHA1: f8786f12e2ba29a6c2fc28ea675c8e5974ee8be1
+SHA256: 7a89c1e1d8b89b24a271d1a7d3d7029975a091b6ab315bba7909b83c9abd5f39
+
+Package: com.tudor.postage
+Name: Postage
+Description: Notifications with a stamp on them
+ The icon of the app becomes a postage stamp, with today's postmark. The edge is striped like airmail.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/postage.png
+SileoDepiction: https://tudor11pm.github.io/depictions/postage.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 456
+Filename: debs/com.tudor.postage_1.0.0_iphoneos-arm64.deb
+Size: 57034
+MD5sum: 7468fba5aaa19e2b4267ff512d053af4
+SHA1: 07500d16fa85c2c0202df4a5a476b8451f3e20ac
+SHA256: b0606965b0c573274ed4dc033fa9064b318263ce27fbe1c1d7609a1859018f90
+
+Package: com.tudor.postage
+Name: Postage
+Description: Notifications with a stamp on them
+ The icon of the app becomes a postage stamp, with today's postmark. The edge is striped like airmail.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/postage.png
+SileoDepiction: https://tudor11pm.github.io/depictions/postage.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 456
+Filename: debs/com.tudor.postage_1.0.0_iphoneos-arm64e.deb
+Size: 57064
+MD5sum: f1c6fe31c472e7ad5480bd1a7d3b8ae9
+SHA1: daf2727abc05f4759760a8fc44af042152189abf
+SHA256: 70bc8ab76a85413cffb8cf23fc8eddbd20a176243c5aadc5157dcf538647633e
+
+Package: com.tudor.iconstyle
+Name: Icon Style
+Description: Dark, tinted, clear and neon app icons
+ Restyles every icon by itself, no theme needed. Your icons stay as they are.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/iconstyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 548
+Filename: debs/com.tudor.iconstyle_1.0.1_iphoneos-arm.deb
+Size: 76464
+MD5sum: bd70e1cbcc47a690534278a1bf4fd29e
+SHA1: 841da46f1681b2feb3c3d8acbbb73b701f8b2f04
+SHA256: f69b86eac2f86b4bd4e3931c66d9b188b46dc0e732037319f4f81956834ce56b
+
+Package: com.tudor.iconstyle
+Name: Icon Style
+Description: Dark, tinted, clear and neon app icons
+ Restyles every icon by itself, no theme needed. Your icons stay as they are.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/iconstyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 548
+Filename: debs/com.tudor.iconstyle_1.0.1_iphoneos-arm64.deb
+Size: 76478
+MD5sum: 196dc4d020d1a4f94cb45e7839ae4db7
+SHA1: bd9a7208bd6f913a3ccf6e025d21f39478083bb8
+SHA256: 059a5c8bdb77bbd7687864062e5ffd4049fee7d578e7badbf3244af25fefdfa5
+
+Package: com.tudor.iconstyle
+Name: Icon Style
+Description: Dark, tinted, clear and neon app icons
+ Restyles every icon by itself, no theme needed. Your icons stay as they are.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/iconstyle.png
+SileoDepiction: https://tudor11pm.github.io/depictions/iconstyle.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 548
+Filename: debs/com.tudor.iconstyle_1.0.1_iphoneos-arm64e.deb
+Size: 76468
+MD5sum: 5b4b40ba399a475290ba9e0e73b32a45
+SHA1: 985fc1a6de6d0940fa387a8cca675c09a06fecf7
+SHA256: c768122d85e7070ed8da6477fa11b503af81cd262ec9387ca3699b7c43ff3d3c
+
+Package: com.tudor.dockpets
+Name: Dock Pets
+Description: Little animals that live on your dock
+ Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dockpets.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
+Architecture: iphoneos-arm
+Version: 0.9.1
+Installed-Size: 652
+Filename: debs/com.tudor.dockpets_0.9.1_iphoneos-arm.deb
+Size: 94694
+MD5sum: d7da8b1a31df97f5d513c945919c0b60
+SHA1: c8d985ec32176421e469de1ec89cc502a0ee857e
+SHA256: 0eb159ec9d5330f03e17366d8423b510733ff6c7754385f392d6f1ef8b870d76
+
+Package: com.tudor.dockpets
+Name: Dock Pets
+Description: Little animals that live on your dock
+ Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dockpets.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
+Architecture: iphoneos-arm64
+Version: 0.9.1
+Installed-Size: 652
+Filename: debs/com.tudor.dockpets_0.9.1_iphoneos-arm64.deb
+Size: 94592
+MD5sum: 893b3bcf5495a1ed4aa15252036b1d6f
+SHA1: 5c8cea451d71dbbfe06aac17752a5689dc85e43f
+SHA256: 2493abdee0126ba899a3878742cc64d079062366d507bfddd50734237d36604c
+
+Package: com.tudor.dockpets
+Name: Dock Pets
+Description: Little animals that live on your dock
+ Ten pets that walk, sleep, dance to your music and visit each other. Pet them, or pick them up.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dockpets.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dockpets.json
+Architecture: iphoneos-arm64e
+Version: 0.9.1
+Installed-Size: 652
+Filename: debs/com.tudor.dockpets_0.9.1_iphoneos-arm64e.deb
+Size: 94694
+MD5sum: 168fbd66cdd0c57519f348127474a05f
+SHA1: 572f1d902e72d9e99cd2d1a45f4dd9e4d660ea15
+SHA256: 21379b485e9b4c450d5073ae04d4ced4a5d331f4c18683dc412dfaf3c7ccdf79
+
+Package: com.tudor.chargeup
+Name: Charge Up
+Description: A full screen animation when you plug in
+ Liquid, ring, lightning or vortex, with percentage and charger watts.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/chargeup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 592
+Filename: debs/com.tudor.chargeup_1.0.1_iphoneos-arm.deb
+Size: 91380
+MD5sum: 47ed3c2d0ce0a01a76cb6441aca99d1d
+SHA1: 501730a5eec94814bb00b5f7917f204a3af0fc7e
+SHA256: 6b1d9741db4b874b1bca2e0f8cb266df42961e2f719b02365c1b4f96ddd4b21b
+
+Package: com.tudor.chargeup
+Name: Charge Up
+Description: A full screen animation when you plug in
+ Liquid, ring, lightning or vortex, with percentage and charger watts.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/chargeup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 592
+Filename: debs/com.tudor.chargeup_1.0.1_iphoneos-arm64.deb
+Size: 91430
+MD5sum: 020abe02a551f65b747701cfcec2518f
+SHA1: 0dd56c62aa24e228ffa94cd525cb01dbd2668da2
+SHA256: 4e145fcf644e7242e4fcb613b1dab2b9d96be68e3bd9b26c09d81d8b46743532
+
+Package: com.tudor.chargeup
+Name: Charge Up
+Description: A full screen animation when you plug in
+ Liquid, ring, lightning or vortex, with percentage and charger watts.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/chargeup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/chargeup.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 592
+Filename: debs/com.tudor.chargeup_1.0.1_iphoneos-arm64e.deb
+Size: 91492
+MD5sum: ef6e1fdcc8f56085dd34b6929114ad7b
+SHA1: 028d27dc956eb629aee23d6246f0072646e1680f
+SHA256: cd2aa45d02f9fae3afbf8f7badca25bee2a24d600d08e9f3b27a5706c99dbdd1
+
+Package: com.tudor.edgeglow
+Name: Edge Glow
+Description: The edges of the screen light up for notifications and calls
+ In the color of the app, on the Lock Screen and in apps. Five styles.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/edgeglow.png
+SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 616
+Filename: debs/com.tudor.edgeglow_1.0.1_iphoneos-arm.deb
+Size: 87248
+MD5sum: a5e4ead37207131c3d09ad2e3d501d61
+SHA1: 8d7cb6db1fe931d8748769fa5fe31d45ad46b82d
+SHA256: 60a5d2f02c7d8a393fc9b4f6a03c3a6ddc83be84833c4d281d7b774ee47a1a2e
+
+Package: com.tudor.edgeglow
+Name: Edge Glow
+Description: The edges of the screen light up for notifications and calls
+ In the color of the app, on the Lock Screen and in apps. Five styles.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/edgeglow.png
+SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 616
+Filename: debs/com.tudor.edgeglow_1.0.1_iphoneos-arm64.deb
+Size: 87324
+MD5sum: 9f41911f62d7402e647ad2d15965f6f1
+SHA1: 06470b01477bf8d8c37199de8ab843cd77bfa438
+SHA256: 014c0568d6f195cf5149ca4513650ad1218a02c7623adc5509efb1788ab079f9
+
+Package: com.tudor.edgeglow
+Name: Edge Glow
+Description: The edges of the screen light up for notifications and calls
+ In the color of the app, on the Lock Screen and in apps. Five styles.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/edgeglow.png
+SileoDepiction: https://tudor11pm.github.io/depictions/edgeglow.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 616
+Filename: debs/com.tudor.edgeglow_1.0.1_iphoneos-arm64e.deb
+Size: 87082
+MD5sum: 536e452703e78ec36daa8c060c13809d
+SHA1: 25c9e2a816cdb9a0949ed7499f4a2f8d5614808c
+SHA256: 13efbc3b0667cfe434c9b04bc70efe166297ac6450336009154208c783757fdc
+
+Package: com.tudor.startup
+Name: Startup
+Description: Your own hello after every jailbreak
+ Writes your text by hand, in color, with a chime.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/startup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/startup.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 504
+Filename: debs/com.tudor.startup_1.0.1_iphoneos-arm.deb
+Size: 62322
+MD5sum: 27d7cf85f4c233ac1c1b5981f257ff96
+SHA1: ab7a7c8cf57ed414ef20dc1eeb5413313c7e4c91
+SHA256: 6bf1db10a9ea2b8e19a4528428d2a847b2ea7969f22328ec93b8778c942412be
+
+Package: com.tudor.startup
+Name: Startup
+Description: Your own hello after every jailbreak
+ Writes your text by hand, in color, with a chime.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/startup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/startup.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 504
+Filename: debs/com.tudor.startup_1.0.1_iphoneos-arm64.deb
+Size: 62336
+MD5sum: 9ff7878fe7ef751c9ba8ebf1a06ab32a
+SHA1: de2ca1924085626274808e747efd34da84de091e
+SHA256: 4e70394186846ad995d7b3f8c1b32140154fb9160f3d92eca15440b43705541c
+
+Package: com.tudor.startup
+Name: Startup
+Description: Your own hello after every jailbreak
+ Writes your text by hand, in color, with a chime.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/startup.png
+SileoDepiction: https://tudor11pm.github.io/depictions/startup.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 504
+Filename: debs/com.tudor.startup_1.0.1_iphoneos-arm64e.deb
+Size: 62322
+MD5sum: b925885c9e0eb684adf1daff24084266
+SHA1: 477d206c18ff58c5766c8d6ab73983a28efac83a
+SHA256: 2dbc8afeb03b020688597c1b4bff370d12751979a960728c5650be04ca9a358f
+
+Package: com.tudor.statuscolors
+Name: Status Colors
+Description: Color for the status bar
+ A color for each icon, gradients, waves, a rainbow, or the color of your battery level.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/statuscolors.png
+SileoDepiction: https://tudor11pm.github.io/depictions/statuscolors.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 444
+Filename: debs/com.tudor.statuscolors_1.0.1_iphoneos-arm.deb
+Size: 51812
+MD5sum: aa9cb90b11c744df4b47a78d932498c8
+SHA1: 2e0bc21533db5322bc6ad00025a1cdba3ba56f7f
+SHA256: e35fb3c6ed2fda566fb63ddbace4678a5d97e4bbfa7ea9179b634554caa3a352
+
+Package: com.tudor.statuscolors
+Name: Status Colors
+Description: Color for the status bar
+ A color for each icon, gradients, waves, a rainbow, or the color of your battery level.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/statuscolors.png
+SileoDepiction: https://tudor11pm.github.io/depictions/statuscolors.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 444
+Filename: debs/com.tudor.statuscolors_1.0.1_iphoneos-arm64.deb
+Size: 51862
+MD5sum: dbb293665ce65c4d0eae24761ec458c2
+SHA1: 54b06f58ce1bd460d2a018ad97664852daff5a33
+SHA256: 90a85b8c7259bb3d2595872e0a1bfbbc252ce893bbb4b0bc0d4aca6c90df8543
+
+Package: com.tudor.statuscolors
+Name: Status Colors
+Description: Color for the status bar
+ A color for each icon, gradients, waves, a rainbow, or the color of your battery level.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/statuscolors.png
+SileoDepiction: https://tudor11pm.github.io/depictions/statuscolors.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 444
+Filename: debs/com.tudor.statuscolors_1.0.1_iphoneos-arm64e.deb
+Size: 51856
+MD5sum: 24ef0c91624ac294cb062f6e9b8cc927
+SHA1: fe25fdf76aa00de9e74220e967469974d0474973
+SHA256: 45ae0d1d717da8005de181dbb59c127c44df1e301928066b473b66d887d7620b
+
+Package: com.tudor.perapp
+Name: Per App
+Description: Brightness, volume and more for each app
+ Rotation, dark mode, Low Power Mode, Night Shift and never dim as well. Everything goes back when you leave the app.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/perapp.png
+SileoDepiction: https://tudor11pm.github.io/depictions/perapp.json
+Architecture: iphoneos-arm
+Version: 0.9.1
+Installed-Size: 472
+Filename: debs/com.tudor.perapp_0.9.1_iphoneos-arm.deb
+Size: 54652
+MD5sum: 6937f986e8cfa259a78f5440e58f4566
+SHA1: 957b21e08306ecfdb1b1bbc51c4ac511512bd193
+SHA256: c0d105b6c673d5877a81c2acc777804484a2b4f212190fbd53bbcda2495ab71a
+
+Package: com.tudor.perapp
+Name: Per App
+Description: Brightness, volume and more for each app
+ Rotation, dark mode, Low Power Mode, Night Shift and never dim as well. Everything goes back when you leave the app.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/perapp.png
+SileoDepiction: https://tudor11pm.github.io/depictions/perapp.json
+Architecture: iphoneos-arm64
+Version: 0.9.1
+Installed-Size: 472
+Filename: debs/com.tudor.perapp_0.9.1_iphoneos-arm64.deb
+Size: 54678
+MD5sum: 536001e3c92e49760954e769c4a271e0
+SHA1: 4d54af8930bfe22c41ba2d47527b63d009c69676
+SHA256: 83f2dad6cd4a011989377e616ae8185de29fdbd8de3ddbe97fd93c6d33840008
+
+Package: com.tudor.perapp
+Name: Per App
+Description: Brightness, volume and more for each app
+ Rotation, dark mode, Low Power Mode, Night Shift and never dim as well. Everything goes back when you leave the app.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/perapp.png
+SileoDepiction: https://tudor11pm.github.io/depictions/perapp.json
+Architecture: iphoneos-arm64e
+Version: 0.9.1
+Installed-Size: 472
+Filename: debs/com.tudor.perapp_0.9.1_iphoneos-arm64e.deb
+Size: 54658
+MD5sum: ad2819a7cd0be4f381a0a0cd26f60831
+SHA1: 030a17a976bc4a4f22d13c5012d8496ad4b82046
+SHA256: 772edab1ce25d2431b5569aa66e98fd63391c249c93c95859ea4756b3b4d9f8c
+
+Package: com.tudor.tally
+Name: Tally
+Description: A mark on the wall for every time you unlock
+ Scratched into the Lock Screen while you look. Every day starts with a clean wall.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tally.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 484
+Filename: debs/com.tudor.tally_1.0.1_iphoneos-arm.deb
+Size: 63322
+MD5sum: cabb055f8f5586386b0e13079ade6422
+SHA1: 584cf5c63c76496e054fbc69625b5d3ea6a6ef22
+SHA256: 957ed2e36fc370be617c20ef8d94b49e5c2d1b5bf27f2c971509e9d473718e83
+
+Package: com.tudor.tally
+Name: Tally
+Description: A mark on the wall for every time you unlock
+ Scratched into the Lock Screen while you look. Every day starts with a clean wall.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tally.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 484
+Filename: debs/com.tudor.tally_1.0.1_iphoneos-arm64.deb
+Size: 63384
+MD5sum: 3aa8eedf0e5bf008e94db20462d235fe
+SHA1: 6cfa3c4fd40b9ad68210d8e97a1c43801df09c42
+SHA256: b5a590e888ee3a013f407c7a911f09a9fdd8f52cd89d3d616b4ad9db9747ed55
+
+Package: com.tudor.tally
+Name: Tally
+Description: A mark on the wall for every time you unlock
+ Scratched into the Lock Screen while you look. Every day starts with a clean wall.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tally.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tally.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 484
+Filename: debs/com.tudor.tally_1.0.1_iphoneos-arm64e.deb
+Size: 63322
+MD5sum: bfe2bff94f20a41980c0617517909907
+SHA1: e51d3822afa2c4ae602e1214a6da3f47cb19262b
+SHA256: 4de14b7beaf7ae429363b07c5029b65eac964ec669e07de4394b7d47a0b67d81
+
+Package: com.tudor.tidy
+Name: Tidy
+Description: Hide what you never look at
+ 17 switches for the Home Screen, the Lock Screen, notifications and Control Center. No respring needed.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tidy.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tidy.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 376
+Filename: debs/com.tudor.tidy_1.0.1_iphoneos-arm.deb
+Size: 33222
+MD5sum: f9dacf4d11349f19f16ac073500ae6c4
+SHA1: 68a78799bd41f41dea8a857793d901537e16edc6
+SHA256: f5ad1663ca6aa0849cb4f529e884e9f6ec743ca53cf82dd521da14ab175f7965
+
+Package: com.tudor.tidy
+Name: Tidy
+Description: Hide what you never look at
+ 17 switches for the Home Screen, the Lock Screen, notifications and Control Center. No respring needed.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tidy.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tidy.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 376
+Filename: debs/com.tudor.tidy_1.0.1_iphoneos-arm64.deb
+Size: 33332
+MD5sum: 0862f9d3ab6a5695b7066b07cdcb839f
+SHA1: f725748570f4a56b2d7b643818f1ad3cc58329e8
+SHA256: 57cac15f2d604fca319056b1826cd10d70c4e7a434e764ef776303dccb301350
+
+Package: com.tudor.tidy
+Name: Tidy
+Description: Hide what you never look at
+ 17 switches for the Home Screen, the Lock Screen, notifications and Control Center. No respring needed.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/tidy.png
+SileoDepiction: https://tudor11pm.github.io/depictions/tidy.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 376
+Filename: debs/com.tudor.tidy_1.0.1_iphoneos-arm64e.deb
+Size: 33250
+MD5sum: 031dcd54b41f990fc2af146d02f639b6
+SHA1: 39ecda5dc2517f690c4998eaf87f551f5016acb2
+SHA256: 7f67653eb31bade5489b5ce7f7ca9a1eec85d91331549643255a65b3f24c01f2
