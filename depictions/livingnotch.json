@@ -13,16 +13,20 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-1.jpg?5",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-1.jpg?6",
               "accessibilityText": "Living Notch 1"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-2.jpg?5",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-2.jpg?6",
               "accessibilityText": "Living Notch 2"
             },
             {
-              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-3.jpg?5",
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-3.jpg?6",
               "accessibilityText": "Living Notch 3"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/livingnotch-4.jpg?6",
+              "accessibilityText": "Living Notch 4"
             }
           ]
         },
