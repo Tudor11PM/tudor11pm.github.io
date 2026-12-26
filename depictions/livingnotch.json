@@ -68,7 +68,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "0.9.7",
+              "text": "0.9.8",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -121,7 +121,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**0.9.7**\n\n- The padlock of the Lock Screen stands beside the notch, not half behind it\n- A timer beside another thing has its place as well\n- When Face ID tries again, the shape stays closed at the top edge\n- The status bar makes room exactly where the shape ends\n\n**0.9.6**\n\n- Charging and low battery: the number and the battery have their place beside the notch\n- Notch and wings are one shape now, without a step at the edge\n- Face ID opens exactly as wide as the notch, and no letter hides behind it\n- The display goes off at your ear during a call as it always did\n- A finished timer or an alarm always shows itself\n\n**0.9.5**\n\n- iOS 17: Apple's own Dynamic Island around the notch, with its pictures and animations\n- Face ID in apps moves up into the notch\n- The volume of the ringer is in the notch, and nothing of iOS shows up a second time\n- Time and moving bars during a call\n- Every part can be switched off\n\n**0.9.4**\n\n- Directions from Apple Maps, timers, Live Activities (iOS 17), screen and voice recordings\n- Two things at the same time, one on each side\n- A touch on the call opens the call\n- No second pill of iOS behind the clock\n- An island of its own on iPhones that only pretend to have a notch\n\n**0.9.3**\n\n- Apps open at once"
+          "markdown": "**0.9.8**\n\n- Sign in with Apple and passkeys: Face ID comes up into the notch here as well\n- The same in the App Store and with Apple Pay\n\n**0.9.7**\n\n- The padlock of the Lock Screen stands beside the notch, not half behind it\n- A timer beside another thing has its place as well\n- When Face ID tries again, the shape stays closed at the top edge\n- The status bar makes room exactly where the shape ends\n\n**0.9.6**\n\n- Charging and low battery: the number and the battery have their place beside the notch\n- Notch and wings are one shape now, without a step at the edge\n- Face ID opens exactly as wide as the notch, and no letter hides behind it\n- The display goes off at your ear during a call as it always did\n- A finished timer or an alarm always shows itself\n\n**0.9.5**\n\n- iOS 17: Apple's own Dynamic Island around the notch, with its pictures and animations\n- Face ID in apps moves up into the notch\n- The volume of the ringer is in the notch, and nothing of iOS shows up a second time\n- Time and moving bars during a call\n- Every part can be switched off\n\n**0.9.4**\n\n- Directions from Apple Maps, timers, Live Activities (iOS 17), screen and voice recordings\n- Two things at the same time, one on each side\n- A touch on the call opens the call\n- No second pill of iOS behind the clock\n- An island of its own on iPhones that only pretend to have a notch\n\n**0.9.3**\n\n- Apps open at once"
         }
       ]
     }
