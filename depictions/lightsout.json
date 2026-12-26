@@ -28,7 +28,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Press the side button and the screen goes off like an old television: a line, a dot, dark.\n\nOr it ends like a cartoon, behind a red curtain, through the blades of a camera, behind blinds or in pixels. When the iPhone wakes up, the same film runs backwards.\n\nThis is a test version and works without a key. Later it will cost $1.49, once."
+          "markdown": "Press the side button and the screen goes off like an old television: a line, a dot, dark.\n\nOr it ends like a cartoon, behind a red curtain, through the blades of a camera, behind blinds or in pixels. When the iPhone wakes up, the same film runs backwards. With an Always-On Display there is nothing to switch off, then it stays out of the way.\n\nThis is a test version and works without a key. Later it will cost $1.49, once."
         },
         {
           "class": "DepictionSeparatorView"
@@ -64,7 +64,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "0.9.0",
+              "text": "0.9.1",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -108,6 +108,16 @@
               "margins": "{12, 16, 12, 16}"
             }
           ]
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**0.9.1**\n\n- Works again as soon as the Always-On Display is switched off"
         }
       ]
     }
