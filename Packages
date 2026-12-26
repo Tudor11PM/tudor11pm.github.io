@@ -2886,3 +2886,402 @@ Size: 48400
 MD5sum: 49746225c2652ee86e2c0904d346ae1b
 SHA1: 318b501d47c2f966d2bd2cce76880911975a0a1d
 SHA256: a32e5eb1def1433565da365a067d0b72f3172de9dfde7b627240b1e825b8c93f
+
+Package: com.tudor.buzz
+Name: Buzz
+Description: SOS when someone calls, and every haptic at full strength
+ Fourteen signals for calls, messages, other notifications, the cable and an empty battery. With the light on the back, if you like.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/buzz.png
+SileoDepiction: https://tudor11pm.github.io/depictions/buzz.json
+Architecture: iphoneos-arm
+Version: 0.9.0
+Installed-Size: 696
+Filename: debs/com.tudor.buzz_0.9.0_iphoneos-arm.deb
+Size: 78638
+MD5sum: 7b91c774b45cf265b15f5756b8fa4dda
+SHA1: bacb1cdb14743af1363920ef2957eef1fd23f272
+SHA256: f150fbc20ea3021be27e7f7f6aa5741b01d04a80240e493a702442e34341dd8c
+
+Package: com.tudor.buzz
+Name: Buzz
+Description: SOS when someone calls, and every haptic at full strength
+ Fourteen signals for calls, messages, other notifications, the cable and an empty battery. With the light on the back, if you like.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/buzz.png
+SileoDepiction: https://tudor11pm.github.io/depictions/buzz.json
+Architecture: iphoneos-arm64
+Version: 0.9.0
+Installed-Size: 696
+Filename: debs/com.tudor.buzz_0.9.0_iphoneos-arm64.deb
+Size: 78656
+MD5sum: 3e2282d06462886b6125b2ab3ab3d369
+SHA1: 590adf75a3f22752e0046f059c1a3f99f7338c31
+SHA256: b8ba45c5642797a8a445475b51d2a5b5d6b973540416f1a0cc937447041fd89d
+
+Package: com.tudor.buzz
+Name: Buzz
+Description: SOS when someone calls, and every haptic at full strength
+ Fourteen signals for calls, messages, other notifications, the cable and an empty battery. With the light on the back, if you like.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/buzz.png
+SileoDepiction: https://tudor11pm.github.io/depictions/buzz.json
+Architecture: iphoneos-arm64e
+Version: 0.9.0
+Installed-Size: 696
+Filename: debs/com.tudor.buzz_0.9.0_iphoneos-arm64e.deb
+Size: 78716
+MD5sum: 7884c1e0834902a74d1a9f343507cd9a
+SHA1: 8ea96b53ddaf1493274267d6b47ae2f358a7ed12
+SHA256: b3be3115449c08b4d1990e6d386d7066749ca2d5c6484f1a903619ef0490a84a
+
+Package: com.tudor.doubleat
+Name: Double @
+Description: Type @@ and your e-mail address is there
+ One more @ and it becomes your second address. Works in every app and on web pages, also where you sign in.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doubleat.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doubleat.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 456
+Filename: debs/com.tudor.doubleat_1.0.0_iphoneos-arm.deb
+Size: 59680
+MD5sum: e1f331a1a1fa99bc14626c898080acc4
+SHA1: 5b15fcb2240940d7f84692dd32d539adbd3cfa79
+SHA256: 6e666490f5df549d7a39feb852cf750780b68faf173dd3ca110afbb980bbb3b2
+
+Package: com.tudor.doubleat
+Name: Double @
+Description: Type @@ and your e-mail address is there
+ One more @ and it becomes your second address. Works in every app and on web pages, also where you sign in.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doubleat.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doubleat.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 456
+Filename: debs/com.tudor.doubleat_1.0.0_iphoneos-arm64.deb
+Size: 59892
+MD5sum: 0a8b83fd94761c1dcc6336a8f1acac2f
+SHA1: f150d4eab566062cc48f02a722817b7cdf32fb22
+SHA256: 1dce1e6a69bf87bf3c14b435d03b958c82892fe90af46a3fa960fa1fd42fd373
+
+Package: com.tudor.doubleat
+Name: Double @
+Description: Type @@ and your e-mail address is there
+ One more @ and it becomes your second address. Works in every app and on web pages, also where you sign in.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doubleat.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doubleat.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 456
+Filename: debs/com.tudor.doubleat_1.0.0_iphoneos-arm64e.deb
+Size: 59792
+MD5sum: a4d64b50ed67b966457bc6dd2265bdf6
+SHA1: 774c9c60dfd7bd1e27044e98ee413728bf978c55
+SHA256: 7d85c058912b219809a60fddf0d5c072dfcbbd37ef109874df600b0bb7d6ce85
+
+Package: com.tudor.dust
+Name: Dust
+Description: Apps that you never open gather dust
+ First a thin film, then lint, at last a cobweb. Open the app and it flies off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dust.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dust.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.dust_1.0.0_iphoneos-arm.deb
+Size: 68068
+MD5sum: 3313b43af112d6a3a0982924d11a7d97
+SHA1: 876df334bf65c622dc9dd8d27ca8414f616cb6d6
+SHA256: 2ad84dacc332457283cb3dd6b478c1db5f5bff828fafa322c35e568bef246eee
+
+Package: com.tudor.dust
+Name: Dust
+Description: Apps that you never open gather dust
+ First a thin film, then lint, at last a cobweb. Open the app and it flies off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dust.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dust.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.dust_1.0.0_iphoneos-arm64.deb
+Size: 68138
+MD5sum: e285360d11d7babffaa53c28d2b4bbc2
+SHA1: c746823df645731fe9d607ddc3d2c9fedb346021
+SHA256: a3a6216ab211cc6929d5e69f40c76479e6a3f3679ecea724c6c185e9346bad04
+
+Package: com.tudor.dust
+Name: Dust
+Description: Apps that you never open gather dust
+ First a thin film, then lint, at last a cobweb. Open the app and it flies off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/dust.png
+SileoDepiction: https://tudor11pm.github.io/depictions/dust.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.dust_1.0.0_iphoneos-arm64e.deb
+Size: 68090
+MD5sum: c990338603093e027f33b733ce7d8c5a
+SHA1: e35098541f63391430cd27d0cf14f99f2f7fbb17
+SHA256: 3d6188d5615678a5578f734a7d932e2b79675807b6d1065e6f577e250bd3755b
+
+Package: com.tudor.lightsout
+Name: Lights Out
+Description: Your screen goes off like an old television
+ Or like the end of a cartoon, behind a red curtain, through the blades of a camera, behind blinds or in pixels. And it comes back the same way.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/lightsout.png
+SileoDepiction: https://tudor11pm.github.io/depictions/lightsout.json
+Architecture: iphoneos-arm
+Version: 0.9.0
+Installed-Size: 524
+Filename: debs/com.tudor.lightsout_0.9.0_iphoneos-arm.deb
+Size: 75734
+MD5sum: 78743027c9ccbc26cea75fe4cd0d6a84
+SHA1: 7f6790de6ac4421554c85e9d196fd7178362492a
+SHA256: ad38e75fcf7b6be6ad2b013d4ba749fa80db53e7ee0b64ba2110c4a36308cdb4
+
+Package: com.tudor.lightsout
+Name: Lights Out
+Description: Your screen goes off like an old television
+ Or like the end of a cartoon, behind a red curtain, through the blades of a camera, behind blinds or in pixels. And it comes back the same way.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/lightsout.png
+SileoDepiction: https://tudor11pm.github.io/depictions/lightsout.json
+Architecture: iphoneos-arm64
+Version: 0.9.0
+Installed-Size: 524
+Filename: debs/com.tudor.lightsout_0.9.0_iphoneos-arm64.deb
+Size: 75746
+MD5sum: 60e613ef1df5f23ef15ec06cc554b57e
+SHA1: 6a9ab6ed86db7708424bfd80de301326fd1c1d43
+SHA256: 29b8e06655cdd0bff6a3f720656a2cff917ce5ba0b0385e0c991a7e514cff480
+
+Package: com.tudor.lightsout
+Name: Lights Out
+Description: Your screen goes off like an old television
+ Or like the end of a cartoon, behind a red curtain, through the blades of a camera, behind blinds or in pixels. And it comes back the same way.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/lightsout.png
+SileoDepiction: https://tudor11pm.github.io/depictions/lightsout.json
+Architecture: iphoneos-arm64e
+Version: 0.9.0
+Installed-Size: 524
+Filename: debs/com.tudor.lightsout_0.9.0_iphoneos-arm64e.deb
+Size: 75796
+MD5sum: 9e8f5281b430b873dec58d3951a05cf5
+SHA1: 7e9335b2283c2fb45b733aed62b9bd2335ac8144
+SHA256: a972f297891616246c3298ef2bb510010b5a40c40f00e522fdb923d8faa9462c
+
+Package: com.tudor.doorsign
+Name: Door Sign
+Description: Do Not Disturb, like in a hotel
+ A sign hangs on the Lock Screen. Turn it around and Do Not Disturb is on, turn it back and it is off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doorsign.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doorsign.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 560
+Filename: debs/com.tudor.doorsign_1.0.0_iphoneos-arm.deb
+Size: 76004
+MD5sum: 1c6732f10337598707160b10a1a962ff
+SHA1: fb5b60381f2b753966e3671c0f6760ba3f486161
+SHA256: c5508e21dc0c6ec0a817744f13324d33e511ea6f44651ff768a75a0c1b50d442
+
+Package: com.tudor.doorsign
+Name: Door Sign
+Description: Do Not Disturb, like in a hotel
+ A sign hangs on the Lock Screen. Turn it around and Do Not Disturb is on, turn it back and it is off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doorsign.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doorsign.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 560
+Filename: debs/com.tudor.doorsign_1.0.0_iphoneos-arm64.deb
+Size: 76036
+MD5sum: 7cfe731300870413fb483cf939c5b6b5
+SHA1: adc46e993508f1e98e59ab9d2332a10b5e273fb7
+SHA256: 8da3878dd19482dd3801736dacb45cb9b6dcc717634ef27ba7da0a001d2fc7f5
+
+Package: com.tudor.doorsign
+Name: Door Sign
+Description: Do Not Disturb, like in a hotel
+ A sign hangs on the Lock Screen. Turn it around and Do Not Disturb is on, turn it back and it is off.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/doorsign.png
+SileoDepiction: https://tudor11pm.github.io/depictions/doorsign.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 560
+Filename: debs/com.tudor.doorsign_1.0.0_iphoneos-arm64e.deb
+Size: 76032
+MD5sum: d612d0bcd00ad4a4a6f840e35df6af8e
+SHA1: e0f3ddf7569f564c106fcd742bcb03f3c3e37ca3
+SHA256: 0be1d736cda1a8b7653b95f3a53cc3c70383d025356e4882b93f08746936754b
+
+Package: com.tudor.elevator
+Name: Elevator
+Description: The page dots become the dial above a lift
+ The hand follows your finger from floor to floor. T is Today, L is the App Library.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/elevator.png
+SileoDepiction: https://tudor11pm.github.io/depictions/elevator.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.elevator_1.0.0_iphoneos-arm.deb
+Size: 62098
+MD5sum: bd0f8373d3c7d64ac23877fffbbd996d
+SHA1: 74702f7daac94bc18537296dc9ff37ad12f4be59
+SHA256: 562d8044f03b99a76c5561df3b4c07166d50e60d7062f6fdf565cfd5ad5776d0
+
+Package: com.tudor.elevator
+Name: Elevator
+Description: The page dots become the dial above a lift
+ The hand follows your finger from floor to floor. T is Today, L is the App Library.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/elevator.png
+SileoDepiction: https://tudor11pm.github.io/depictions/elevator.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.elevator_1.0.0_iphoneos-arm64.deb
+Size: 62068
+MD5sum: 025aee7fe681633ad5e0f8195a5fd006
+SHA1: c3e3068cea7d1a0bd6b3ee04eb95aa77fcd8289f
+SHA256: 67c095f24d432d7718a89ba818cb88970cf238ab0ba2fefb8da0b1c31599bb6f
+
+Package: com.tudor.elevator
+Name: Elevator
+Description: The page dots become the dial above a lift
+ The hand follows your finger from floor to floor. T is Today, L is the App Library.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/elevator.png
+SileoDepiction: https://tudor11pm.github.io/depictions/elevator.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 488
+Filename: debs/com.tudor.elevator_1.0.0_iphoneos-arm64e.deb
+Size: 62028
+MD5sum: 56c30bf525e92ba3726d685fbc301683
+SHA1: c7a5e94811daa7f972f127472ab39e0b4a071c7b
+SHA256: c8fd8ff7540342e9e7168583dd0f0edb5bb554dd6b466f85f5563674eb173d01
+
+Package: com.tudor.fuse
+Name: Fuse
+Description: Your timer is a burning fuse around the screen
+ It runs along the edge and gets shorter with the time. When the timer is over it reaches the notch, and the notch is the bomb.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fuse.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fuse.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.fuse_1.0.0_iphoneos-arm.deb
+Size: 66848
+MD5sum: 857e098bd0c9cf43526b9323f90cb3d5
+SHA1: d99d3df75c6e83b5a3cf2175bf73838a5adc3187
+SHA256: c3827f357125c71a68cdd61c115a457a916b580efaf133672fe579ec3ef2ba6d
+
+Package: com.tudor.fuse
+Name: Fuse
+Description: Your timer is a burning fuse around the screen
+ It runs along the edge and gets shorter with the time. When the timer is over it reaches the notch, and the notch is the bomb.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fuse.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fuse.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.fuse_1.0.0_iphoneos-arm64.deb
+Size: 66932
+MD5sum: 7e3290538b760c514367d9bbf0972cda
+SHA1: 20ffee66dab842ed05bbbbaa9deba3a0ba17b408
+SHA256: 24bcc9062dfab4cca7970fdff5fe800027f9e82ac9478ac92810c185006feeab
+
+Package: com.tudor.fuse
+Name: Fuse
+Description: Your timer is a burning fuse around the screen
+ It runs along the edge and gets shorter with the time. When the timer is over it reaches the notch, and the notch is the bomb.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/fuse.png
+SileoDepiction: https://tudor11pm.github.io/depictions/fuse.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 484
+Filename: debs/com.tudor.fuse_1.0.0_iphoneos-arm64e.deb
+Size: 66862
+MD5sum: bd4c814eed3c9cf1ff3ddb343bb1b192
+SHA1: 985a0b0f6256f6d9121783ec72d862fd62296f0c
+SHA256: 18c072fc91ba40ed36404000e1cf80e2b62e9faf420b935f00a92b1a8746775b

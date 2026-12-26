@@ -4,15 +4,39 @@
   "itemCornerRadius": 10,
   "banners": [
     {
+      "url": "https://tudor11pm.github.io/banners/livingnotch.jpg",
+      "title": "Living Notch",
+      "package": "com.tudor.livingnotch",
+      "repoName": "Tudor 69"
+    },
+    {
       "url": "https://tudor11pm.github.io/banners/aod.jpg",
       "title": "AOD",
       "package": "com.tudor.aod",
       "repoName": "Tudor 69"
     },
     {
-      "url": "https://tudor11pm.github.io/banners/livingnotch.jpg",
-      "title": "Living Notch",
-      "package": "com.tudor.livingnotch",
+      "url": "https://tudor11pm.github.io/banners/dust.jpg",
+      "title": "Dust",
+      "package": "com.tudor.dust",
+      "repoName": "Tudor 69"
+    },
+    {
+      "url": "https://tudor11pm.github.io/banners/lightsout.jpg",
+      "title": "Lights Out",
+      "package": "com.tudor.lightsout",
+      "repoName": "Tudor 69"
+    },
+    {
+      "url": "https://tudor11pm.github.io/banners/buzz.jpg",
+      "title": "Buzz",
+      "package": "com.tudor.buzz",
+      "repoName": "Tudor 69"
+    },
+    {
+      "url": "https://tudor11pm.github.io/banners/doorsign.jpg",
+      "title": "Door Sign",
+      "package": "com.tudor.doorsign",
       "repoName": "Tudor 69"
     },
     {
