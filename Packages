@@ -3240,13 +3240,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm
-Version: 0.9.9
-Installed-Size: 1136
-Filename: debs/com.tudor.livingnotch_0.9.9_iphoneos-arm.deb
-Size: 165956
-MD5sum: f634c01a03ad4e99f7b2e754b91a8065
-SHA1: 5b3fb8984a49ac5b226dd96daf971e140079af1b
-SHA256: 9b7086fe7a2fa844033031704d29df9cf749690361dd79f12aef5cc5db465013
+Version: 0.9.10
+Installed-Size: 1176
+Filename: debs/com.tudor.livingnotch_0.9.10_iphoneos-arm.deb
+Size: 173134
+MD5sum: 76d95fcccca8468aebf8f48a9361fe61
+SHA1: 1407be4d702122d912eef24169f1162394d8a68e
+SHA256: 62b680a479979994b42d52733979482925225ba80453c9a9595a0d2badb36543
 
 Package: com.tudor.livingnotch
 Name: Living Notch
@@ -3259,13 +3259,13 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm64
-Version: 0.9.9
-Installed-Size: 1136
-Filename: debs/com.tudor.livingnotch_0.9.9_iphoneos-arm64.deb
-Size: 166002
-MD5sum: 838db76bc3e6ffee6f4116b9483a1f80
-SHA1: e2ebe5dc625aa20b0a41f7603ac6181390f2e4a7
-SHA256: 9d481d2887da124d842a39808cfa1e4999cd6451d6f083481316a2c34e137306
+Version: 0.9.10
+Installed-Size: 1176
+Filename: debs/com.tudor.livingnotch_0.9.10_iphoneos-arm64.deb
+Size: 173566
+MD5sum: e05c301db55e0d2501fec59228f88995
+SHA1: 8c8833dc7a56a5e3e8c9e0a906fcbd02325400a3
+SHA256: cdf6eaad03d0979e8ff65e3cecb552abd9d3fa390ec6557fb5ea1eeb742ef78d
 
 Package: com.tudor.livingnotch
 Name: Living Notch
@@ -3278,10 +3278,10 @@ Section: Tweaks
 Icon: https://tudor11pm.github.io/icons/livingnotch.png
 SileoDepiction: https://tudor11pm.github.io/depictions/livingnotch.json
 Architecture: iphoneos-arm64e
-Version: 0.9.9
-Installed-Size: 1136
-Filename: debs/com.tudor.livingnotch_0.9.9_iphoneos-arm64e.deb
-Size: 166190
-MD5sum: f67c802d1f69231177169a65d256bbd5
-SHA1: 604f7501f8a45d29fdf8db5b33c5961a25fef287
-SHA256: 6625b3d09da175c26b1bf2a1db82c8af4f02f785b10e11e1f4167d28783f43e1
+Version: 0.9.10
+Installed-Size: 1176
+Filename: debs/com.tudor.livingnotch_0.9.10_iphoneos-arm64e.deb
+Size: 173260
+MD5sum: b90a2c42430233c900723ed4f41e15c3
+SHA1: b8f6e6b017c77fbc23857cd0da81a2bfd7c54481
+SHA256: 8f354352400a783136db2dbcba97c01188adbee485a124c0d2874d9852b71971
