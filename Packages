@@ -3285,3 +3285,108 @@ Size: 173260
 MD5sum: b90a2c42430233c900723ed4f41e15c3
 SHA1: b8f6e6b017c77fbc23857cd0da81a2bfd7c54481
 SHA256: 8f354352400a783136db2dbcba97c01188adbee485a124c0d2874d9852b71971
+
+Package: com.tudor.faceunlock
+Name: Face Unlock
+Description: Unlock your phone by looking at it, on the front camera
+ Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/faceunlock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 396
+Filename: debs/com.tudor.faceunlock_1.0.0_iphoneos-arm.deb
+Size: 33728
+MD5sum: 3d7c9fc9224a2f08f8ab85e80bfe9486
+SHA1: 18737922e8dbd1424df850bbf6cbd86c5de7c2c7
+SHA256: 6b398229d6d1c1d92bdbf43b0612f91262dc6944387266e71e25ca2a801f1377
+
+Package: com.tudor.faceunlock
+Name: Face Unlock
+Description: Unlock your phone by looking at it, on the front camera
+ Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/faceunlock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 396
+Filename: debs/com.tudor.faceunlock_1.0.0_iphoneos-arm64.deb
+Size: 33786
+MD5sum: 20f2609c1ec1e409072fe858dcd0c886
+SHA1: 414e362faf7bb0b57df6d4a50f331575543db7e0
+SHA256: b5e330f0737c650bf73cec35c7845a98a2c9dce3d17d770ab60ae26f7b1c3e3e
+
+Package: com.tudor.faceunlock
+Name: Face Unlock
+Description: Unlock your phone by looking at it, on the front camera
+ Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/faceunlock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 396
+Filename: debs/com.tudor.faceunlock_1.0.0_iphoneos-arm64e.deb
+Size: 33764
+MD5sum: d1d50bf92c6d0991492aabf7ab58b407
+SHA1: 53bdc437c0f29f5ca30c05d86ece7249b9b78859
+SHA256: 1d24602282910fc11a04984cf1426b0cc2a3a63337e9ce838e650998347781e6
+
+Package: com.tudor.fyhaptic
+Name: Fuck Your Haptic Touch
+Description: Turn Haptic Touch all the way up and make fun of it
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 632
+Filename: debs/com.tudor.fyhaptic_1.0.0_iphoneos-arm.deb
+Size: 47952
+MD5sum: 653f56474c08bd26d500e1a53c224c17
+SHA1: 37db0b43bf24f08ed5b799eddf71dfc72e6b5dee
+SHA256: 0d1d26fafd7630acf0e4ca05ce5cadc94d1f667fca217f743fa2d8426fccccce
+
+Package: com.tudor.fyhaptic
+Name: Fuck Your Haptic Touch
+Description: Turn Haptic Touch all the way up and make fun of it
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 632
+Filename: debs/com.tudor.fyhaptic_1.0.0_iphoneos-arm64.deb
+Size: 48072
+MD5sum: d0d9bb88aec53da8e0e352ed1c944f76
+SHA1: 5165f43784cbf0d71deb583f6f9d2194a8d3912f
+SHA256: 7078153f856fb3535c1d77ec5de8275686668a2d621d41c9ba37c46e4f2a37d2
+
+Package: com.tudor.fyhaptic
+Name: Fuck Your Haptic Touch
+Description: Turn Haptic Touch all the way up and make fun of it
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 632
+Filename: debs/com.tudor.fyhaptic_1.0.0_iphoneos-arm64e.deb
+Size: 47890
+MD5sum: e3c153caadb99260faed74c1d258c992
+SHA1: 737ecc5174b509ce4ce77dd7f6e57a06ed7ddd1b
+SHA256: 8390c229688ff59491aa8bf57ec5701109881f5cb94d04d0b5a222c28d38cbec
