@@ -3447,3 +3447,231 @@ Size: 48492
 MD5sum: 113cd2d23e847450ca90106c52179e1c
 SHA1: c5b446af6078683b00f7a70cae477b5de71590d6
 SHA256: 2d1bfeab86851d7fd41f340ca1fc05d56a049555967895bb6ad2b9bd29f6e4b3
+
+Package: com.tudor.ogvolume
+Name: OG Volume
+Description: The big volume box in the middle of the screen
+ The square with the speaker and the sixteen blocks, as it was until iOS 12. For the ringer and the silent switch too.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/ogvolume.png
+SileoDepiction: https://tudor11pm.github.io/depictions/ogvolume.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 408
+Filename: debs/com.tudor.ogvolume_1.0.0_iphoneos-arm.deb
+Size: 32920
+MD5sum: 147ee252f59be5dd39d3ca85ecfd83d7
+SHA1: b3cbab99695fbc9e8563ca56a73adca28636f51e
+SHA256: 0b0387c8ddd3d90ef51debc64f2a22ba1a29f3070efb2ea8c691ef42a7a9d402
+
+Package: com.tudor.ogvolume
+Name: OG Volume
+Description: The big volume box in the middle of the screen
+ The square with the speaker and the sixteen blocks, as it was until iOS 12. For the ringer and the silent switch too.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/ogvolume.png
+SileoDepiction: https://tudor11pm.github.io/depictions/ogvolume.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 408
+Filename: debs/com.tudor.ogvolume_1.0.0_iphoneos-arm64.deb
+Size: 32990
+MD5sum: f82461204a6ae044caa2d8c72bd597cd
+SHA1: 40ba75ff948c29691b4ccb80ef64ccbd0d290d2f
+SHA256: 31c8013a517c4c40a1a695b41bfc947cc28e986fddd96d41c2d01e548061e21b
+
+Package: com.tudor.ogvolume
+Name: OG Volume
+Description: The big volume box in the middle of the screen
+ The square with the speaker and the sixteen blocks, as it was until iOS 12. For the ringer and the silent switch too.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/ogvolume.png
+SileoDepiction: https://tudor11pm.github.io/depictions/ogvolume.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 408
+Filename: debs/com.tudor.ogvolume_1.0.0_iphoneos-arm64e.deb
+Size: 32912
+MD5sum: 4d7b899892d4265b3fd41314933ad4b0
+SHA1: c64d3ae01436b7fa21496579da5934e9cb36a149
+SHA256: 010184da2d7918c9b262e6301058d91dabdb8127a3e73dfaafdc74c2f27de761
+
+Package: com.tudor.ogslide
+Name: Slide to Unlock
+Description: The slider that opened every iPhone until iOS 9
+ The shimmering words of iOS 7, or the track with the arrow from before. Swiping up still works.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/ogslide.png
+SileoDepiction: https://tudor11pm.github.io/depictions/ogslide.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 424
+Filename: debs/com.tudor.ogslide_1.0.0_iphoneos-arm.deb
+Size: 35228
+MD5sum: 076bbfc195c0e0534d07e2d2d0f947dc
+SHA1: 1286b39e9126993219d76f552f11af90c42a89fd
+SHA256: 2bb16af9e5d9efef6320066537ed2802e07e7a67b3cd1f5f9e84de24ae02a0e7
+
+Package: com.tudor.ogslide
+Name: Slide to Unlock
+Description: The slider that opened every iPhone until iOS 9
+ The shimmering words of iOS 7, or the track with the arrow from before. Swiping up still works.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/ogslide.png
+SileoDepiction: https://tudor11pm.github.io/depictions/ogslide.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 424
+Filename: debs/com.tudor.ogslide_1.0.0_iphoneos-arm64.deb
+Size: 35246
+MD5sum: 931d6ecf916fcdda8cc26769c7e83c59
+SHA1: 39caa99ca186cd22cf6e184011059d679db40178
+SHA256: 527c6dd48549b9b3937e8f61067c5a0da587fabb88e6bee38cc4f0ca8f572126
+
+Package: com.tudor.ogslide
+Name: Slide to Unlock
+Description: The slider that opened every iPhone until iOS 9
+ The shimmering words of iOS 7, or the track with the arrow from before. Swiping up still works.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/ogslide.png
+SileoDepiction: https://tudor11pm.github.io/depictions/ogslide.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 424
+Filename: debs/com.tudor.ogslide_1.0.0_iphoneos-arm64e.deb
+Size: 35262
+MD5sum: 04c144186f684f202f7ab4f87d2ca28e
+SHA1: 32236997ce3ce404d0a26482b57b542337bfcf97
+SHA256: 3bb066d8a6b694f74e8f100b5a36371b4c5d2ef808e96ea8e8c796cd6670b57e
+
+Package: com.tudor.steam
+Name: Steam
+Description: Your Lock Screen is steamed up. Wipe it
+ Write on the wet glass with a finger, and drops run down from it. After a while it steams up again.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/steam.png
+SileoDepiction: https://tudor11pm.github.io/depictions/steam.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 424
+Filename: debs/com.tudor.steam_1.0.0_iphoneos-arm.deb
+Size: 33864
+MD5sum: 02f513e706f692d7413796c8a27a2626
+SHA1: 8c725da8ce635314253ba41c5ae3a2f19e7d19ae
+SHA256: 0b677217a0373d9f6f6ccae1e58cf4809289b852fb9decefc6f6419a2585e84f
+
+Package: com.tudor.steam
+Name: Steam
+Description: Your Lock Screen is steamed up. Wipe it
+ Write on the wet glass with a finger, and drops run down from it. After a while it steams up again.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/steam.png
+SileoDepiction: https://tudor11pm.github.io/depictions/steam.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 424
+Filename: debs/com.tudor.steam_1.0.0_iphoneos-arm64.deb
+Size: 33846
+MD5sum: 7d05e84f5d940832a4db1dd5ae11a972
+SHA1: 7cdb709e31304f3eb37d36fd5ff777cf6c5cec7a
+SHA256: 1d8d7edd41addfe631a3863a00e2595311c3b6af7503bce1875cc4ce31c0733b
+
+Package: com.tudor.steam
+Name: Steam
+Description: Your Lock Screen is steamed up. Wipe it
+ Write on the wet glass with a finger, and drops run down from it. After a while it steams up again.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/steam.png
+SileoDepiction: https://tudor11pm.github.io/depictions/steam.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 424
+Filename: debs/com.tudor.steam_1.0.0_iphoneos-arm64e.deb
+Size: 33782
+MD5sum: db43b800c29812b56320612deffd72d0
+SHA1: 34bd7120c271960f11d0828e7ebd8dd0f9d05844
+SHA256: a46ecf49a907a3c4ca4632131ba028279c7ea713ee971d5538c4915ce5b44e94
+
+Package: com.tudor.insertcoin
+Name: Insert Coin
+Description: Your apps cost a coin, like in an arcade
+ A few coins a day, and each one buys some minutes. When they are over it says CONTINUE? and counts down.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/insertcoin.png
+SileoDepiction: https://tudor11pm.github.io/depictions/insertcoin.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 492
+Filename: debs/com.tudor.insertcoin_1.0.0_iphoneos-arm.deb
+Size: 46106
+MD5sum: 7c5e4750069f64fff5998a162c93be65
+SHA1: 6bcac5c086b7be748c40d222649a354d5d876a0b
+SHA256: 9c83244695c850cf51f6108acdfa5e8102cdce2e5d30f8c37b85c2f75c20baa7
+
+Package: com.tudor.insertcoin
+Name: Insert Coin
+Description: Your apps cost a coin, like in an arcade
+ A few coins a day, and each one buys some minutes. When they are over it says CONTINUE? and counts down.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/insertcoin.png
+SileoDepiction: https://tudor11pm.github.io/depictions/insertcoin.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 492
+Filename: debs/com.tudor.insertcoin_1.0.0_iphoneos-arm64.deb
+Size: 46308
+MD5sum: 1b3b04d74145867d96cb94bff960ecca
+SHA1: 2188a201c9d2a1e5e6645c0023a56f3e4af1d7b5
+SHA256: 8b7dd9a1045557936627db9f362170e488bba681b3b86b2aec21b57aec00edbf
+
+Package: com.tudor.insertcoin
+Name: Insert Coin
+Description: Your apps cost a coin, like in an arcade
+ A few coins a day, and each one buys some minutes. When they are over it says CONTINUE? and counts down.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/insertcoin.png
+SileoDepiction: https://tudor11pm.github.io/depictions/insertcoin.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 492
+Filename: debs/com.tudor.insertcoin_1.0.0_iphoneos-arm64e.deb
+Size: 46214
+MD5sum: 0093c709feb269a7d08cdf580cc004e8
+SHA1: e63f44dd956fbfe5797b437ae251b4f7ceacc6c6
+SHA256: b9cf8de3a8b11b89d0984523e3910e6e9dfa64bc7ae636ada222d5d9b8008ca9
