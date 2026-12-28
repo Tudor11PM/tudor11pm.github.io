@@ -3675,3 +3675,54 @@ Size: 86080
 MD5sum: f7fd43ba182fc7a40ff6b9996eee93d1
 SHA1: ee6ab7fea5ae61eba72efd59e69405749e32b85c
 SHA256: 775258ae477a92cda98ae8fbfcb11db50a8644cdb79d61e19d34b38d434dbdfb
+
+Package: com.tudor.equalizer
+Name: Equalizer
+Description: An equalizer for the whole phone
+ Six bands and 22 presets, in Settings.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 560
+Filename: debs/com.tudor.equalizer_1.0.0_iphoneos-arm.deb
+Size: 39090
+MD5sum: 25083b8330c5cac7be83d836f63c9a3d
+SHA1: 7847f16c44ba3f918eac3b23d8e0fa6ec8206b33
+SHA256: 13fcdeb99e4aa76801a59e09a29e1e1139e443293f0f7e364875d2ba9d16450a
+
+Package: com.tudor.equalizer
+Name: Equalizer
+Description: An equalizer for the whole phone
+ Six bands and 22 presets, in Settings.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 560
+Filename: debs/com.tudor.equalizer_1.0.0_iphoneos-arm64.deb
+Size: 39146
+MD5sum: 33998a1035af5fa0be07f967caf41d49
+SHA1: be9ddf4025d5cc30bb8a7bc62dbbd64cfd5dc4af
+SHA256: 3edcaf7ecc3cd77ef525520703f7de45f895f2c2f3431153ec17db6c4b191f05
+
+Package: com.tudor.equalizer
+Name: Equalizer
+Description: An equalizer for the whole phone
+ Six bands and 22 presets, in Settings.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 560
+Filename: debs/com.tudor.equalizer_1.0.0_iphoneos-arm64e.deb
+Size: 39090
+MD5sum: 467d4af6b99f449a6dba8d939f2412a8
+SHA1: 3c5b423990214e1587245aa5ea3f513875e97acb
+SHA256: e299c9debf26b9607ecbcec5a6ccb010b9fa183a364057c699cd43632f3a7d6e
