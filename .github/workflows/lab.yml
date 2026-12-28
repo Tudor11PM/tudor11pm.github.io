@@ -7,7 +7,11 @@ permissions:
 concurrency: { group: lab, cancel-in-progress: true }
 jobs:
   build:
-    runs-on: macos-15-intel
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-14, macos-15-intel]
     timeout-minutes: 175
     steps:
       - uses: actions/checkout@v4

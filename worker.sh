@@ -6,6 +6,9 @@
 set -u
 O="$(brew --prefix openssl@3)/bin/openssl"; root="$PWD"; run="$(cat run.txt)"; export W="$RUNNER_TEMP/w"; mkdir -p "$W/answer" "$W/keep"
 git config user.name lab; git config user.email lab@localhost
+# several kinds of Mac are asked for, the first one that is free does the work
+taken() { git fetch -q --depth 1 origin +lab-out:refs/remotes/origin/lab-out 2>/dev/null; case "$(git show origin/lab-out:state.txt 2>/dev/null)" in "$run "*|"$run-"*) return 0;; esac; return 1; }
+taken && { echo "another one is at work"; exit 0; }
 "$O" req -x509 -newkey rsa:3072 -nodes -keyout "$W/key" -out "$W/answer/cert.pem" -days 2 -subj /CN=runner 2>/dev/null
 answer() {
   rm -rf "$W/out"; git worktree prune; git branch -D lab-out 2>/dev/null >/dev/null
