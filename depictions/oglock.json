@@ -1,0 +1,96 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#3C6FA8",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/oglock-1.jpg",
+              "accessibilityText": "OG Lock Screen 1"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/oglock-2.jpg",
+              "accessibilityText": "OG Lock Screen 2"
+            },
+            {
+              "url": "https://tudor11pm.github.io/depictions/images/oglock-3.jpg",
+              "accessibilityText": "OG Lock Screen 3"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The Lock Screen as it was, from iOS 11 to iOS 15.\n\nThe thin clock with the date under it, the big lock that opens when Face ID knows you, the old flashlight and camera, and the notifications in a list under the date. Pick the version in the settings: up to iOS 13 the lock turns open, from iOS 14 on it has the newer drawing, and iOS 15 has the rounder camera.\n\nEvery version keeps its own wallpaper from your photos. The original ones belong to Apple and are not included. iPhones with a Home button get the lock and the two buttons too."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Compatibility",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "Rootful, Rootless, RootHide",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Version",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "Released",
+              "fontSize": 15,
+              "textColor": "#AFAFAF",
+              "margins": "{12, 16, 12, 16}"
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 28, 2026",
+              "fontSize": 15,
+              "alignment": 2,
+              "margins": "{12, 16, 12, 16}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

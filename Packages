@@ -3343,50 +3343,107 @@ MD5sum: d1d50bf92c6d0991492aabf7ab58b407
 SHA1: 53bdc437c0f29f5ca30c05d86ece7249b9b78859
 SHA256: 1d24602282910fc11a04984cf1426b0cc2a3a63337e9ce838e650998347781e6
 
+Package: com.tudor.oglock
+Name: OG Lock Screen
+Description: The Lock Screen of iOS 11 to iOS 15
+ The thin clock with the date under it, the big lock and the old camera and flashlight, as they were from iOS 11 to iOS 15.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/oglock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 636
+Filename: debs/com.tudor.oglock_1.0.0_iphoneos-arm.deb
+Size: 46490
+MD5sum: 451403b309d1ba4d08e0703b60803f38
+SHA1: 742b2d27ab9027a879a03faeab9c3b7ce1680c27
+SHA256: f9d463d750a8caed2a811024ed5d79d9e96b41a77faa8d2a80dac32af66f8b46
+
+Package: com.tudor.oglock
+Name: OG Lock Screen
+Description: The Lock Screen of iOS 11 to iOS 15
+ The thin clock with the date under it, the big lock and the old camera and flashlight, as they were from iOS 11 to iOS 15.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/oglock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 636
+Filename: debs/com.tudor.oglock_1.0.0_iphoneos-arm64.deb
+Size: 46632
+MD5sum: 8950ecfa198b87a4dd4452541ea3af7b
+SHA1: d150fad118bdb9ebbdf4427a2cc176a47ef494e1
+SHA256: 166b7d5cab7e176566f941dfe9dda80adff7cb418a744ce9d3dc472bc886c4e7
+
+Package: com.tudor.oglock
+Name: OG Lock Screen
+Description: The Lock Screen of iOS 11 to iOS 15
+ The thin clock with the date under it, the big lock and the old camera and flashlight, as they were from iOS 11 to iOS 15.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/oglock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 636
+Filename: debs/com.tudor.oglock_1.0.0_iphoneos-arm64e.deb
+Size: 46694
+MD5sum: c45d4374104605ba65c1b3711c250a79
+SHA1: 306894071e367c849abc423a0746babec8cad140
+SHA256: 9ae2ef1ae95acd41384affaa96d569f17bf5dc26b48751ed77926d999638dff7
+
 Package: com.tudor.fyhaptic
 Name: Fuck Your Haptic Touch
-Description: Turn Haptic Touch all the way up and make fun of it
+Description: Haptic Touch as strong as the motor goes. WARNING: running it at the limit for long heats and wears the Taptic Engine and drains the battery.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
 Architecture: iphoneos-arm
-Version: 1.0.0
+Version: 1.0.1
 Installed-Size: 632
-Filename: debs/com.tudor.fyhaptic_1.0.0_iphoneos-arm.deb
-Size: 47952
-MD5sum: 653f56474c08bd26d500e1a53c224c17
-SHA1: 37db0b43bf24f08ed5b799eddf71dfc72e6b5dee
-SHA256: 0d1d26fafd7630acf0e4ca05ce5cadc94d1f667fca217f743fa2d8426fccccce
+Filename: debs/com.tudor.fyhaptic_1.0.1_iphoneos-arm.deb
+Size: 48486
+MD5sum: e8b4583058057be6c26977fc16e33a94
+SHA1: eeca4845eb6a8f61ea441e257d4962f810b69034
+SHA256: 0716cdc91bf379e0c71c52547415e45b1387c8ca4ac600f9982cdb4bebc0a9bc
 
 Package: com.tudor.fyhaptic
 Name: Fuck Your Haptic Touch
-Description: Turn Haptic Touch all the way up and make fun of it
+Description: Haptic Touch as strong as the motor goes. WARNING: running it at the limit for long heats and wears the Taptic Engine and drains the battery.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 1.0.0
+Version: 1.0.1
 Installed-Size: 632
-Filename: debs/com.tudor.fyhaptic_1.0.0_iphoneos-arm64.deb
-Size: 48072
-MD5sum: d0d9bb88aec53da8e0e352ed1c944f76
-SHA1: 5165f43784cbf0d71deb583f6f9d2194a8d3912f
-SHA256: 7078153f856fb3535c1d77ec5de8275686668a2d621d41c9ba37c46e4f2a37d2
+Filename: debs/com.tudor.fyhaptic_1.0.1_iphoneos-arm64.deb
+Size: 48512
+MD5sum: 557b0e5f6d86a23caac0780a9d58a2ea
+SHA1: 712e0e45b4a23ed4c7fbb95b9c24dde00db1a529
+SHA256: 0a7f8d571f61f1d1ca3d130e1817c302f07dd3319b328faf28250c0b03c98ecb
 
 Package: com.tudor.fyhaptic
 Name: Fuck Your Haptic Touch
-Description: Turn Haptic Touch all the way up and make fun of it
+Description: Haptic Touch as strong as the motor goes. WARNING: running it at the limit for long heats and wears the Taptic Engine and drains the battery.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
 Section: Tweaks
 Architecture: iphoneos-arm64e
-Version: 1.0.0
+Version: 1.0.1
 Installed-Size: 632
-Filename: debs/com.tudor.fyhaptic_1.0.0_iphoneos-arm64e.deb
-Size: 47890
-MD5sum: e3c153caadb99260faed74c1d258c992
-SHA1: 737ecc5174b509ce4ce77dd7f6e57a06ed7ddd1b
-SHA256: 8390c229688ff59491aa8bf57ec5701109881f5cb94d04d0b5a222c28d38cbec
+Filename: debs/com.tudor.fyhaptic_1.0.1_iphoneos-arm64e.deb
+Size: 48492
+MD5sum: 113cd2d23e847450ca90106c52179e1c
+SHA1: c5b446af6078683b00f7a70cae477b5de71590d6
+SHA256: 2d1bfeab86851d7fd41f340ca1fc05d56a049555967895bb6ad2b9bd29f6e4b3
