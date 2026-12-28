@@ -3286,63 +3286,6 @@ MD5sum: b90a2c42430233c900723ed4f41e15c3
 SHA1: b8f6e6b017c77fbc23857cd0da81a2bfd7c54481
 SHA256: 8f354352400a783136db2dbcba97c01188adbee485a124c0d2874d9852b71971
 
-Package: com.tudor.faceunlock
-Name: Face Unlock
-Description: Unlock your phone by looking at it, on the front camera
- Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/faceunlock.png
-SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 396
-Filename: debs/com.tudor.faceunlock_1.0.0_iphoneos-arm.deb
-Size: 33728
-MD5sum: 3d7c9fc9224a2f08f8ab85e80bfe9486
-SHA1: 18737922e8dbd1424df850bbf6cbd86c5de7c2c7
-SHA256: 6b398229d6d1c1d92bdbf43b0612f91262dc6944387266e71e25ca2a801f1377
-
-Package: com.tudor.faceunlock
-Name: Face Unlock
-Description: Unlock your phone by looking at it, on the front camera
- Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/faceunlock.png
-SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 396
-Filename: debs/com.tudor.faceunlock_1.0.0_iphoneos-arm64.deb
-Size: 33786
-MD5sum: 20f2609c1ec1e409072fe858dcd0c886
-SHA1: 414e362faf7bb0b57df6d4a50f331575543db7e0
-SHA256: b5e330f0737c650bf73cec35c7845a98a2c9dce3d17d770ab60ae26f7b1c3e3e
-
-Package: com.tudor.faceunlock
-Name: Face Unlock
-Description: Unlock your phone by looking at it, on the front camera
- Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/faceunlock.png
-SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 396
-Filename: debs/com.tudor.faceunlock_1.0.0_iphoneos-arm64e.deb
-Size: 33764
-MD5sum: d1d50bf92c6d0991492aabf7ab58b407
-SHA1: 53bdc437c0f29f5ca30c05d86ece7249b9b78859
-SHA256: 1d24602282910fc11a04984cf1426b0cc2a3a63337e9ce838e650998347781e6
-
 Package: com.tudor.oglock
 Name: OG Lock Screen
 Description: The Lock Screen of iOS 11 to iOS 15
@@ -3675,3 +3618,60 @@ Size: 46214
 MD5sum: 0093c709feb269a7d08cdf580cc004e8
 SHA1: e63f44dd956fbfe5797b437ae251b4f7ceacc6c6
 SHA256: b9cf8de3a8b11b89d0984523e3910e6e9dfa64bc7ae636ada222d5d9b8008ca9
+
+Package: com.tudor.faceunlock
+Name: Face Unlock
+Description: Unlock your phone by looking at it, on the front camera
+ Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/faceunlock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 412
+Filename: debs/com.tudor.faceunlock_1.0.1_iphoneos-arm.deb
+Size: 35108
+MD5sum: e615ac579de2bd76fa4b95945fd656bf
+SHA1: c6793c424f799cad7f225a13e4db8755d27ab6d2
+SHA256: 4c966453e1eb0e4d231549c058c52fcc041d7e49a685a6e2a1213ecf27cdecdd
+
+Package: com.tudor.faceunlock
+Name: Face Unlock
+Description: Unlock your phone by looking at it, on the front camera
+ Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/faceunlock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 412
+Filename: debs/com.tudor.faceunlock_1.0.1_iphoneos-arm64.deb
+Size: 35112
+MD5sum: 78595016bdb14d003199771749221d47
+SHA1: 636622792dd34d3d211514138a9a9062e2eb1d00
+SHA256: 30ce4e94433552d50e64942ca86728911d0f1a37db35c3dfa2e581e0ca7ba939
+
+Package: com.tudor.faceunlock
+Name: Face Unlock
+Description: Unlock your phone by looking at it, on the front camera
+ Point the front camera at your face on the Lock Screen and it lets you in. Keeps only number prints of your face in the keychain, never photos. A 2D camera is weaker than Face ID or Touch ID, so a photo of you can fool it.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/faceunlock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/faceunlock.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 412
+Filename: debs/com.tudor.faceunlock_1.0.1_iphoneos-arm64e.deb
+Size: 35064
+MD5sum: 908faedd70a12d9124ef2637262f7222
+SHA1: 3237ce1606631279efb1455b6f46a4f99fa8ee9d
+SHA256: e39478e9e09b921aec271558b04a7494d470be2e0f246f329074a353ba474d4b
