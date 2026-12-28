@@ -28,7 +28,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "The Lock Screen as it was, from iOS 11 to iOS 15.\n\nThe thin clock with the date under it, the big lock that opens when Face ID knows you, the old flashlight and camera, and the notifications in a list under the date. Pick the version in the settings: up to iOS 13 the lock turns open, from iOS 14 on it has the newer drawing, and iOS 15 has the rounder camera.\n\nEvery version keeps its own wallpaper from your photos. The original ones belong to Apple and are not included. iPhones with a Home button get the lock and the two buttons too."
+          "markdown": "The Lock Screen as it was, from iOS 11 to iOS 15.\n\nThe old clock with the date under it, the big lock that opens when Face ID knows you and stays while you type the passcode, the old flashlight and camera, and the notifications in a list under the date.\n\nPick the version in the settings and its original wallpaper comes along. There are 64 of them, many with a dark one for the night. Your iPhone gets the picture from Apple, once. A photo of your own works too.\n\niPhones with a Home button get the lock and the two buttons as well."
         },
         {
           "class": "DepictionSeparatorView"
@@ -64,7 +64,7 @@
             },
             {
               "class": "DepictionLabelView",
-              "text": "1.0.0",
+              "text": "1.1.0",
               "fontSize": 15,
               "alignment": 2,
               "margins": "{12, 16, 12, 16}"
@@ -89,6 +89,16 @@
               "margins": "{12, 16, 12, 16}"
             }
           ]
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.1.0**\n\n- The clock is as thick as it was. On iOS 16 and later it came out too thin\n- The lock has its real size in every version and opens the way that iOS opened it\n- The lock stays on the passcode screen, and it no longer goes away after it has opened\n- The original wallpapers of iOS 11 to 15, light and dark\n- A preview in the settings\n\n**1.0.0**\n\n- First release"
         }
       ]
     }

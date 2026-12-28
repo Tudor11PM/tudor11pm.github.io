@@ -3286,63 +3286,6 @@ MD5sum: b90a2c42430233c900723ed4f41e15c3
 SHA1: b8f6e6b017c77fbc23857cd0da81a2bfd7c54481
 SHA256: 8f354352400a783136db2dbcba97c01188adbee485a124c0d2874d9852b71971
 
-Package: com.tudor.oglock
-Name: OG Lock Screen
-Description: The Lock Screen of iOS 11 to iOS 15
- The thin clock with the date under it, the big lock and the old camera and flashlight, as they were from iOS 11 to iOS 15.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/oglock.png
-SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
-Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 636
-Filename: debs/com.tudor.oglock_1.0.0_iphoneos-arm.deb
-Size: 46490
-MD5sum: 451403b309d1ba4d08e0703b60803f38
-SHA1: 742b2d27ab9027a879a03faeab9c3b7ce1680c27
-SHA256: f9d463d750a8caed2a811024ed5d79d9e96b41a77faa8d2a80dac32af66f8b46
-
-Package: com.tudor.oglock
-Name: OG Lock Screen
-Description: The Lock Screen of iOS 11 to iOS 15
- The thin clock with the date under it, the big lock and the old camera and flashlight, as they were from iOS 11 to iOS 15.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/oglock.png
-SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 636
-Filename: debs/com.tudor.oglock_1.0.0_iphoneos-arm64.deb
-Size: 46632
-MD5sum: 8950ecfa198b87a4dd4452541ea3af7b
-SHA1: d150fad118bdb9ebbdf4427a2cc176a47ef494e1
-SHA256: 166b7d5cab7e176566f941dfe9dda80adff7cb418a744ce9d3dc472bc886c4e7
-
-Package: com.tudor.oglock
-Name: OG Lock Screen
-Description: The Lock Screen of iOS 11 to iOS 15
- The thin clock with the date under it, the big lock and the old camera and flashlight, as they were from iOS 11 to iOS 15.
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Maintainer: Tudor Stefan
-Author: Tudor Stefan
-Section: Tweaks
-Icon: https://tudor11pm.github.io/icons/oglock.png
-SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 636
-Filename: debs/com.tudor.oglock_1.0.0_iphoneos-arm64e.deb
-Size: 46694
-MD5sum: c45d4374104605ba65c1b3711c250a79
-SHA1: 306894071e367c849abc423a0746babec8cad140
-SHA256: 9ae2ef1ae95acd41384affaa96d569f17bf5dc26b48751ed77926d999638dff7
-
 Package: com.tudor.fyhaptic
 Name: Fuck Your Haptic Touch
 Description: Haptic Touch as strong as the motor goes. WARNING: running it at the limit for long heats and wears the Taptic Engine and drains the battery.
@@ -3675,3 +3618,60 @@ Size: 35064
 MD5sum: 908faedd70a12d9124ef2637262f7222
 SHA1: 3237ce1606631279efb1455b6f46a4f99fa8ee9d
 SHA256: e39478e9e09b921aec271558b04a7494d470be2e0f246f329074a353ba474d4b
+
+Package: com.tudor.oglock
+Name: OG Lock Screen
+Description: The Lock Screen of iOS 11 to iOS 15
+ The old clock with the date under it, the big lock, the camera and flashlight and the wallpaper, as they were from iOS 11 to iOS 15.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/oglock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
+Architecture: iphoneos-arm
+Version: 1.1.0
+Installed-Size: 764
+Filename: debs/com.tudor.oglock_1.1.0_iphoneos-arm.deb
+Size: 88892
+MD5sum: e9723a564661a09cbf269d5aee794032
+SHA1: 591304801cc2978849fbaa4a098a0d056f87e918
+SHA256: bb9fc7af8fe3905c9947384c4bdcd4fe55dccc28965cc9c64d3b7ffe37c53a8d
+
+Package: com.tudor.oglock
+Name: OG Lock Screen
+Description: The Lock Screen of iOS 11 to iOS 15
+ The old clock with the date under it, the big lock, the camera and flashlight and the wallpaper, as they were from iOS 11 to iOS 15.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/oglock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 764
+Filename: debs/com.tudor.oglock_1.1.0_iphoneos-arm64.deb
+Size: 86308
+MD5sum: 67f46501614330733fd734ce455922c2
+SHA1: c1e0c51dd35a6be45861e6bde95c14d493ba3e74
+SHA256: 3606396d3a1b45e5cb1b65a2fea56b9df6e939ff72df29538524c27f11d45dde
+
+Package: com.tudor.oglock
+Name: OG Lock Screen
+Description: The Lock Screen of iOS 11 to iOS 15
+ The old clock with the date under it, the big lock, the camera and flashlight and the wallpaper, as they were from iOS 11 to iOS 15.
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Icon: https://tudor11pm.github.io/icons/oglock.png
+SileoDepiction: https://tudor11pm.github.io/depictions/oglock.json
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 764
+Filename: debs/com.tudor.oglock_1.1.0_iphoneos-arm64e.deb
+Size: 86080
+MD5sum: f7fd43ba182fc7a40ff6b9996eee93d1
+SHA1: ee6ab7fea5ae61eba72efd59e69405749e32b85c
+SHA256: 775258ae477a92cda98ae8fbfcb11db50a8644cdb79d61e19d34b38d434dbdfb
