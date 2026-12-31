@@ -3774,3 +3774,51 @@ Size: 27622
 MD5sum: d0f317dd9df6ff8ea030a66f910b783c
 SHA1: 270277cbea79f3206dd3c5d699e75b2c78bd2f33
 SHA256: 2bd1fca86db07c483786d67734897284839255d3d13083220aeb22f0b7ef1fa8
+
+Package: com.tudor.voicechanger
+Name: Voice Changer
+Version: 0.9.3
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Installed-Size: 365
+Description: Voice changer
+Filename: debs/com.tudor.voicechanger_0.9.3_iphoneos-arm.deb
+Size: 28466
+MD5sum: 0016b97162c7f5028b345d8a1d3c9a59
+SHA1: e0ae994af584e9de54ff4df9928352fd76431927
+SHA256: 510c128c5b0ee8cf1577e371a855c34e9c1d3808fd57397db463f8b2aa4c6d8c
+
+Package: com.tudor.voicechanger
+Name: Voice Changer
+Version: 0.9.3
+Architecture: iphoneos-arm64
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Installed-Size: 365
+Description: Voice changer
+Filename: debs/com.tudor.voicechanger_0.9.3_iphoneos-arm64.deb
+Size: 28500
+MD5sum: 977691f0fceb58f72fcc174d535ceaa8
+SHA1: 5ba404220226171fcf79a64f59bb4085987b851b
+SHA256: d6485e251b720927784049de43814114f73234abc4cafee20af492f5d468dd63
+
+Package: com.tudor.voicechanger
+Name: Voice Changer
+Version: 0.9.3
+Architecture: iphoneos-arm64e
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Installed-Size: 365
+Description: Voice changer
+Filename: debs/com.tudor.voicechanger_0.9.3_iphoneos-arm64e.deb
+Size: 28466
+MD5sum: 2cb344e4bafaebb8b1f8ec37a99b8366
+SHA1: 7b36f0d6a36a230b22c247213d27f1b809efe069
+SHA256: 094087806c745a6e916d8f4f14acc67c9ad8e3d58fb0e1f2a9e13ac29277548f
